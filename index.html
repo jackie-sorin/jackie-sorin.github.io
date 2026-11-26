@@ -66,6 +66,27 @@
           "availability": "https://schema.org/InStock",
           "url": "https://sorinlit.gumroad.com/l/ten-nights-he"
         }
+      },
+      {
+        "@type": "Book",
+        "name": "תחת פריחת עצי הדובדבן",
+        "alternateName": "In the Forest, Under Cherries in Full Bloom & Princess Yonaga and Mimio",
+        "author": {
+          "@type": "Person",
+          "name": "Ango Sakaguchi"
+        },
+        "translator": {
+          "@type": "Person",
+          "name": "ג'קי סורין"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "הוצאת חוט הארגמן"
+        },
+        "inLanguage": "he",
+        "bookFormat": "https://schema.org/EBook",
+        "image": "https://jackie-sorin.github.io/assets/cover-under-the-cherry-blossoms-he.jpg",
+        "url": "https://jackie-sorin.github.io/samples/under-the-cherry-blossoms-he.html"
       }
     ]
   }
@@ -414,6 +435,10 @@
       transform: translateY(-4px);
     }
 
+    .exhibition-card + .exhibition-card {
+      margin-top: 32px;
+    }
+
     .book-info { position: relative; z-index: 1; }
     .badge-edition {
       display: inline-block;
@@ -427,6 +452,52 @@
       border-radius: 999px;
       margin-bottom: 14px;
     }
+    .badge-wip {
+      color: #F4EDE0;
+      background: var(--crimson-glow);
+      border-color: var(--crimson-line);
+    }
+    [data-theme="washi"] .badge-wip {
+      color: var(--crimson-deep);
+    }
+    .wip-notice {
+      background: var(--crimson-glow);
+      border: 1px solid var(--crimson-line);
+      border-right: 3px solid var(--crimson);
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: var(--ink);
+    }
+    .foreword-details {
+      background: var(--surface-elevated);
+      border: 1px solid var(--gold-dim);
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+    }
+    .foreword-details summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 14.5px;
+      color: var(--gold);
+      list-style-position: inside;
+    }
+    .foreword-details[open] summary {
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--gold-dim);
+    }
+    .foreword-details p {
+      font-family: 'Frank Ruhl Libre', serif;
+      font-size: 1.06rem;
+      line-height: 1.72;
+      color: var(--ink);
+      margin: 0 0 10px;
+    }
+    .foreword-details p:last-child { margin-bottom: 0; }
     .book-info h3 {
       margin: 0 0 6px;
       font-size: clamp(1.9rem, 3.2vw, 2.45rem);
@@ -728,9 +799,44 @@
           </div>
         </article>
 
+        <article class="exhibition-card" id="book-02">
+          <div class="cover-stage">
+            <img class="book-cover" src="assets/cover-under-the-cherry-blossoms-he.jpg" alt="כריכת הספר תחת פריחת עצי הדובדבן מאת אנגו סאקאגוצ'י בהוצאת חוט הארגמן" />
+          </div>
+          <div class="book-info">
+            <span class="badge-edition badge-wip">כותר מס' 2 • אינו זמין בחנויות עדיין • התרגום בתהליך</span>
+            <h3>תחת פריחת עצי הדובדבן</h3>
+            <div class="book-meta">
+              אנגו סאקאגוצ'י (<span class="jp-tag" lang="ja">桜の森の満開の下・夜長姫と耳男</span>, 1947–1952) • מיפנית, הערות ואחרית דבר: <strong>ג'קי סורין</strong>
+            </div>
+            <p class="book-blurb">
+              שתי אגדות פנטזיה אפלות ומהפנטות מאת אנגו סאקאגוצ'י, מן הקולות החריפים והחתרניים של ספרות יפן המודרנית: שודד הרים המתעמת עם אימת יער הדובדבנים הפורח ועם גחמותיה הקטלניות של שבויתו, וגלף עץ צעיר הנשאב אל עולמה המכושף והאכזר של נסיכה בהרי הידה. מהדורה עברית מוערת ראשונה בתרגום ישיר מיפנית.
+            </p>
+            <div class="wip-notice" role="note">
+              <strong>שימו לב:</strong> ספר זה <strong>אינו זמין עדיין בחנויות</strong> — התרגום והעריכה עדיין נמצאים בתהליך. ניתן לקרוא כעת את המבוא וטעימת פתיחה מתוך הנובלה הראשונה.
+            </div>
+            <details class="foreword-details">
+              <summary>קריאת המבוא כאן (על הספר והמחבר)</summary>
+              <p>אנגו סאקאגוצ'י (1906–1955) היה מן הקולות החריפים, הנועזים והבלתי מתפשרים של הספרות היפנית המודרנית. לצד אוסאמו דאזאי נמנה סאקאגוצ'י עם בכירי הסופרים המרדנים של השנים שלאחר מלחמת העולם השנייה, אלה שהסירו את מסכות המוסר הממלכתי וחזרו אל היצרים האנושיים החשופים, אל הפחד ואל הפיתוי האפל שבנפש.</p>
+              <p>בקובץ זה מוגשות שתי יצירות הפנטזיה האפלות הידועות ביותר שלו, שנכתבו זו מול זו כמראה כפולה. בנובלה הראשונה, "תחת פריחת עצי הדובדבן" (1947), פוגש שודד הרים אכזרי ממעבר סוזוקה אישה נאווה מן הבירה, ונאלץ להתמודד עם אובדן אחיזתו מול גחמותיה המתרבות ומול אימת היער הפורח. בנובלה השנייה, "הנסיכה יונאגה ומימיו" (1952), נקרא גלף עץ צעיר וגאוותן מחבל הידה אל אחוזה נידחת כדי לגלף פסל קדוש לנסיכה בת שלוש־עשרה, שחיוכה הילדותי מסתיר מעמקים מסוכנים מכל מפלץ.</p>
+              <p>שתי הנובלות מוגשות במהדורה זו לראשונה בעברית בתרגום ישיר מן המקור היפני, בלוויית הערות תרבות קצרות ואחרית דבר בסוף הספר.</p>
+            </details>
+            <div class="spec-line">
+              <span class="spec-item">שתי נובלות אפלות בקובץ אחד</span>
+              <span class="spec-item">תרגום ישיר מ־Aozora Bunko</span>
+              <span class="spec-item">מבוא, הערות תרבות ואחרית דבר</span>
+              <span class="spec-item">אינו זמין בחנויות עדיין (בתהליך)</span>
+            </div>
+            <div class="book-cta-row">
+              <a class="btn-crimson" href="samples/under-the-cherry-blossoms-he.html">קריאת המבוא וטעימת פתיחה (+ הצצה ליפנית)</a>
+              <a class="btn-gold-outline" href="mailto:jackie.sorin.lit@gmail.com?subject=%D7%A2%D7%93%D7%9B%D7%95%D7%9F%20%D7%A2%D7%9C%20%D7%A6%D7%90%D7%AA%20%D7%AA%D7%97%D7%AA%20%D7%A4%D7%A8%D7%99%D7%97%D7%AA%20%D7%A2%D7%A6%D7%99%20%D7%94%D7%93%D7%95%D7%91%D7%93%D7%91%D7%9F">עדכנו אותי כשהספר ייצא</a>
+            </div>
+          </div>
+        </article>
+
         <div class="upcoming-band">
           <div>
-            <strong>בקרוב בסדרת "קלאסיקה קצרה מיפן":</strong>
+            <strong>בהמשך בסדרת "קלאסיקה קצרה מיפן":</strong>
             כותרים נוספים של גדולי הספרות היפנית מתקופות מייג'י, טאישו ושואוואה נמצאים בימים אלה בתרגום ובעריכה.
           </div>
           <a class="btn-gold-outline" href="https://sorinlit.gumroad.com" target="_blank" rel="noopener">לחנות Gumroad של ההוצאה</a>
@@ -801,7 +907,7 @@
         <div class="en-card" lang="en" dir="ltr">
           <h3>About Crimson Thread Press (Jackie Sorin)</h3>
           <p>
-            <strong>Crimson Thread Press</strong> is an independent digital publishing imprint dedicated to annotated literary translations of classic Japanese fiction, translated directly from verified Aozora Bunko editions. Our inaugural Hebrew release, <em>Ten Nights of Dreams</em> (夢十夜) by Natsume Sōseki, translated with cultural endnotes and an afterword by <strong>Jackie Sorin</strong>, is available now via <a href="https://sorinlit.gumroad.com/l/ten-nights-he" target="_blank" rel="noopener">Gumroad</a>.
+            <strong>Crimson Thread Press</strong> is an independent digital publishing imprint dedicated to annotated literary translations of classic Japanese fiction, translated directly from verified Aozora Bunko editions. Our inaugural Hebrew release, <em>Ten Nights of Dreams</em> (夢十夜) by Natsume Sōseki, translated with cultural endnotes and an afterword by <strong>Jackie Sorin</strong>, is available now via <a href="https://sorinlit.gumroad.com/l/ten-nights-he" target="_blank" rel="noopener">Gumroad</a>. Our upcoming second Hebrew edition, <em>Under the Cherry Blossoms</em> by Ango Sakaguchi, is currently in translation and not yet available in stores — read the foreword and opening sample <a href="samples/under-the-cherry-blossoms-he.html">here</a>.
           </p>
         </div>
       </div>
@@ -815,7 +921,9 @@
         <span>&#8226;</span>
         <a href="https://sorinlit.gumroad.com" target="_blank" rel="noopener">חנות Gumroad הרשמית</a>
         <span>&#8226;</span>
-        <a href="samples/ten-nights-he.html">פרק ראשון לקריאה חינם</a>
+        <a href="samples/ten-nights-he.html">פרק ראשון: עשרה לילות של חלומות</a>
+        <span>&#8226;</span>
+        <a href="samples/under-the-cherry-blossoms-he.html">טעימה ומבוא: תחת פריחת עצי הדובדבן</a>
       </div>
       <div>&copy; 2026 הוצאת חוט הארגמן (Crimson Thread Press) &#8226; תרגום מיפנית: ג'קי סורין</div>
     </div>
