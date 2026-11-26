@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" data-theme="lacquer">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>הוצאת חוט הארגמן | Crimson Thread Press – קלאסיקה יפנית בתרגום ישיר מיפנית לעברית</title>
+  <meta name="description" content="הוצאת חוט הארגמן (Crimson Thread Press) – הוצאה דיגיטלית עצמאית לתרגום מוער של קלאסיקה יפנית ישירות מיפנית לעברית בתרגום ג'קי סורין." />
+  <link rel="canonical" href="https://jackie-sorin.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jackie-sorin.github.io/" />
+  <meta property="og:locale" content="he_IL" />
+  <meta property="og:site_name" content="הוצאת חוט הארגמן | Crimson Thread Press" />
+  <meta property="og:title" content="הוצאת חוט הארגמן – קלאסיקה יפנית בתרגום ישיר ומוער מיפנית לעברית" />
+  <meta property="og:description" content="סדרת הבוטיק &quot;קלאסיקה קצרה מיפן&quot; בתרגום ג'קי סורין. כותר בכורה זמין כעת: &quot;עשרה לילות של חלומות&quot; מאת נאטסומה סוסקי." />
+  <meta property="og:image" content="https://jackie-sorin.github.io/assets/og-banner.jpg" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="720" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Heebo:wght@300;400;500;600;700&family=Noto+Serif+JP:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "הוצאת חוט הארגמן",
+        "alternateName": "Crimson Thread Press",
+        "url": "https://jackie-sorin.github.io/",
+        "email": "mailto:jackie.sorin.lit@gmail.com",
+        "logo": "https://jackie-sorin.github.io/assets/hanko_avatar_512.png",
+        "sameAs": [
+          "https://sorinlit.gumroad.com"
+        ],
+        "description": "הוצאה דיגיטלית עצמאית המתמחה בתרגום ספרותי מוער של קלאסיקה יפנית ישירות מיפנית לעברית בתרגום ג'קי סורין."
+      },
+      {
+        "@type": "Book",
+        "name": "עשרה לילות של חלומות",
+        "alternateName": "Ten Nights of Dreams",
+        "author": {
+          "@type": "Person",
+          "name": "Natsume Sōseki"
+        },
+        "translator": {
+          "@type": "Person",
+          "name": "ג'קי סורין"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "הוצאת חוט הארגמן"
+        },
+        "inLanguage": "he",
+        "bookFormat": "https://schema.org/EBook",
+        "image": "https://jackie-sorin.github.io/assets/cover-ten-nights-he.jpg",
+        "url": "https://jackie-sorin.github.io/samples/ten-nights-he.html",
+        "offers": {
+          "@type": "Offer",
+          "price": "4.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://sorinlit.gumroad.com/l/ten-nights-he"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root, [data-theme="lacquer"] {
+      --bg: #090A10;
+      --surface: #11131C;
+      --surface-elevated: #171A26;
+      --topbar-bg: rgba(11, 12, 18, 0.86);
+      --ink: #F4EDE0;
+      --muted: #B8AA95;
+      --gold: #D5B77E;
+      --gold-dim: rgba(213, 183, 126, 0.24);
+      --gold-faint: rgba(213, 183, 126, 0.10);
+      --crimson: #B82337;
+      --crimson-deep: #8E1728;
+      --crimson-glow: rgba(184, 35, 55, 0.28);
+      --crimson-line: rgba(184, 35, 55, 0.42);
+      --btn-ink: #FAF4E8;
+      --shadow: 0 24px 56px rgba(0, 0, 0, 0.62);
+      --cover-shadow: 0 26px 52px rgba(0, 0, 0, 0.72), 0 0 42px rgba(184, 35, 55, 0.22);
+    }
+
+    [data-theme="washi"] {
+      --bg: #F6EFE2;
+      --surface: #FDF9F1;
+      --surface-elevated: #F1E7D5;
+      --topbar-bg: rgba(253, 249, 241, 0.90);
+      --ink: #1B1614;
+      --muted: #6A5849;
+      --gold: #9E7B42;
+      --gold-dim: rgba(158, 123, 66, 0.30);
+      --gold-faint: rgba(158, 123, 66, 0.11);
+      --crimson: #9B1B2E;
+      --crimson-deep: #781221;
+      --crimson-glow: rgba(155, 27, 46, 0.14);
+      --crimson-line: rgba(155, 27, 46, 0.28);
+      --btn-ink: #FDF9F1;
+      --shadow: 0 18px 42px rgba(27, 22, 20, 0.09);
+      --cover-shadow: 0 22px 44px rgba(27, 22, 20, 0.24), 0 0 26px rgba(155, 27, 46, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      position: relative;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Heebo', system-ui, -apple-system, sans-serif;
+      font-size: 17px;
+      line-height: 1.75;
+      overflow-x: hidden;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    /* Atmospheric subtle grain + ambient crimson-moon glow */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-image:
+        radial-gradient(ellipse 68% 42% at 50% 8%, var(--crimson-glow), transparent 72%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.026'/%3E%3C/svg%3E");
+    }
+
+    header, main, footer { position: relative; z-index: 1; }
+    h1, h2, h3, .serif { font-family: 'Frank Ruhl Libre', Georgia, serif; }
+    a { color: var(--gold); }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Topbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--topbar-bg);
+      border-bottom: 1px solid var(--gold-dim);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .topbar-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 13px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .brand-title {
+      font-family: 'Frank Ruhl Libre', serif;
+      font-size: 21px;
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: 0.01em;
+    }
+    .brand-sub {
+      font-size: 11.5px;
+      color: var(--gold);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 14.5px;
+      font-weight: 500;
+      transition: color 0.15s ease;
+    }
+    .nav-links a:hover { color: var(--gold); }
+
+    .theme-btn {
+      background: var(--gold-faint);
+      border: 1px solid var(--gold-dim);
+      color: var(--gold);
+      padding: 7px 14px;
+      border-radius: 7px;
+      cursor: pointer;
+      font-family: 'Heebo', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+    .theme-btn:hover {
+      background: rgba(213, 183, 126, 0.18);
+      border-color: var(--gold);
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      padding: 86px 0 68px;
+      text-align: center;
+      border-bottom: 1px solid var(--gold-dim);
+      overflow: hidden;
+    }
+    .jp-watermark {
+      position: absolute;
+      left: 38px;
+      top: 50%;
+      transform: translateY(-50%);
+      writing-mode: vertical-rl;
+      font-family: 'Noto Serif JP', serif;
+      font-size: 62px;
+      font-weight: 700;
+      letter-spacing: 0.24em;
+      color: var(--gold);
+      opacity: 0.055;
+      pointer-events: none;
+      user-select: none;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--gold);
+      border: 1px solid var(--gold-dim);
+      background: var(--gold-faint);
+      padding: 5px 18px;
+      border-radius: 999px;
+      letter-spacing: 0.08em;
+      margin-bottom: 22px;
+    }
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(2.55rem, 5.2vw, 4.05rem);
+      line-height: 1.08;
+      font-weight: 900;
+      letter-spacing: -0.01em;
+    }
+    .hero-latin {
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+    .thread-knot {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      max-width: 300px;
+      margin: 0 auto 26px;
+    }
+    .thread-knot::before,
+    .thread-knot::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(to left, transparent, var(--crimson), var(--gold-dim), transparent);
+    }
+    .knot-diamond {
+      width: 8px;
+      height: 8px;
+      background: var(--gold);
+      transform: rotate(45deg);
+      box-shadow: 0 0 12px var(--crimson-glow);
+    }
+    .hero-lead {
+      max-width: 690px;
+      margin: 0 auto 34px;
+      font-family: 'Frank Ruhl Libre', serif;
+      font-size: clamp(1.22rem, 2.2vw, 1.44rem);
+      line-height: 1.72;
+      color: var(--ink);
+    }
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn-crimson, .btn-gold-outline {
+      display: inline-block;
+      text-decoration: none;
+      padding: 13px 28px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 15.5px;
+      letter-spacing: 0.02em;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
+    }
+    .btn-crimson {
+      background: linear-gradient(135deg, var(--crimson) 0%, var(--crimson-deep) 100%);
+      color: var(--btn-ink);
+      border: 1px solid rgba(213, 183, 126, 0.42);
+      box-shadow: 0 10px 26px var(--crimson-glow);
+    }
+    .btn-crimson:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px rgba(184, 35, 55, 0.42);
+      border-color: var(--gold);
+    }
+    .btn-gold-outline {
+      background: transparent;
+      color: var(--gold);
+      border: 1px solid var(--gold-dim);
+    }
+    .btn-gold-outline:hover {
+      background: var(--gold-faint);
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    /* Section Headers */
+    section { padding: 66px 0; }
+    .sec-head { margin-bottom: 34px; }
+    .sec-kicker {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: var(--crimson);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .sec-head h2 {
+      margin: 0 0 8px;
+      font-size: clamp(1.75rem, 3vw, 2.25rem);
+      line-height: 1.18;
+      color: var(--ink);
+    }
+    .sec-head p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15.5px;
+    }
+
+    /* Featured Exhibition Book Card */
+    .exhibition-card {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--gold-dim);
+      border-radius: 14px;
+      padding: 42px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 270px 1fr;
+      gap: 42px;
+      align-items: center;
+    }
+    .exhibition-card::before {
+      content: "";
+      position: absolute;
+      inset: 10px;
+      border: 1px solid var(--crimson-line);
+      border-radius: 8px;
+      pointer-events: none;
+    }
+    .cover-stage {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 1;
+    }
+    .cover-stage::before {
+      content: "";
+      position: absolute;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--crimson-glow) 0%, transparent 72%);
+      filter: blur(18px);
+      z-index: 0;
+    }
+    .book-cover {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 256px;
+      border-radius: 6px;
+      border: 1px solid rgba(213, 183, 126, 0.52);
+      box-shadow: var(--cover-shadow);
+      display: block;
+      transition: transform 0.28s ease;
+    }
+    .exhibition-card:hover .book-cover {
+      transform: translateY(-4px);
+    }
+
+    .book-info { position: relative; z-index: 1; }
+    .badge-edition {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: var(--gold);
+      border: 1px solid var(--gold-dim);
+      background: var(--gold-faint);
+      padding: 4px 13px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .book-info h3 {
+      margin: 0 0 6px;
+      font-size: clamp(1.9rem, 3.2vw, 2.45rem);
+      line-height: 1.12;
+      color: var(--ink);
+    }
+    .book-meta {
+      color: var(--muted);
+      font-size: 15.5px;
+      margin-bottom: 18px;
+    }
+    .book-meta strong { color: var(--gold); font-weight: 600; }
+    .jp-tag { font-family: 'Noto Serif JP', serif; font-weight: 600; color: var(--gold); }
+    .book-blurb {
+      font-family: 'Frank Ruhl Libre', serif;
+      font-size: 1.18rem;
+      line-height: 1.78;
+      color: var(--ink);
+      margin: 0 0 22px;
+    }
+
+    .spec-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 0;
+      padding: 12px 0;
+      margin-bottom: 24px;
+      border-top: 1px solid var(--gold-dim);
+      border-bottom: 1px solid var(--gold-dim);
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .spec-item {
+      padding-left: 14px;
+      margin-left: 14px;
+      border-left: 1px solid var(--gold-dim);
+    }
+    .spec-item:last-child {
+      padding-left: 0;
+      margin-left: 0;
+      border-left: none;
+    }
+
+    .book-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    /* Upcoming Series Bar */
+    .upcoming-band {
+      margin-top: 24px;
+      background: var(--surface);
+      border: 1px dashed var(--gold-dim);
+      border-radius: 12px;
+      padding: 20px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .upcoming-band strong { color: var(--gold); }
+
+    /* Pull-Quote Interlude */
+    .quote-interlude {
+      position: relative;
+      padding: 64px 24px;
+      text-align: center;
+      background: linear-gradient(180deg, transparent 0%, var(--surface) 22%, var(--surface) 78%, transparent 100%);
+      border-top: 1px solid var(--gold-dim);
+      border-bottom: 1px solid var(--gold-dim);
+    }
+    .quote-jp-bg {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 20px;
+      letter-spacing: 0.45em;
+      color: var(--crimson);
+      opacity: 0.72;
+      margin-bottom: 18px;
+    }
+    .quote-text {
+      max-width: 740px;
+      margin: 0 auto 18px;
+      font-family: 'Frank Ruhl Libre', serif;
+      font-size: clamp(1.32rem, 2.5vw, 1.68rem);
+      line-height: 1.75;
+      color: var(--ink);
+      font-weight: 500;
+    }
+    .quote-cite {
+      font-size: 14px;
+      color: var(--gold);
+      letter-spacing: 0.04em;
+    }
+
+    /* Craft Cards */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .craft-card {
+      background: var(--surface);
+      border: 1px solid var(--gold-dim);
+      border-top: 3px solid var(--crimson);
+      border-radius: 12px;
+      padding: 28px 26px;
+      box-shadow: var(--shadow);
+    }
+    .kanji-num {
+      display: inline-block;
+      font-family: 'Noto Serif JP', serif;
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+    .craft-card h3 {
+      margin: 0 0 10px;
+      font-size: 1.38rem;
+      color: var(--ink);
+    }
+    .craft-card p {
+      margin: 0;
+      font-size: 15px;
+      color: var(--muted);
+      line-height: 1.72;
+    }
+
+    /* Colophon & About */
+    .colophon-card {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--gold-dim);
+      border-radius: 14px;
+      padding: 40px 38px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+    .colophon-seal {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 22px;
+    }
+    .colophon-card p {
+      max-width: 820px;
+      margin: 0 auto 14px;
+      font-family: 'Frank Ruhl Libre', serif;
+      font-size: 1.2rem;
+      line-height: 1.82;
+      text-align: center;
+    }
+    .colophon-card p:last-child { margin-bottom: 0; }
+    .colophon-card strong { color: var(--gold); }
+
+    .en-card {
+      background: var(--surface-elevated);
+      border: 1px solid var(--gold-dim);
+      border-left: 3px solid var(--crimson);
+      border-radius: 12px;
+      padding: 26px 30px;
+      text-align: left;
+    }
+    .en-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.24rem;
+      color: var(--gold);
+    }
+    .en-card p {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--gold-dim);
+      background: var(--surface);
+      padding: 42px 0;
+      text-align: center;
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .footer-links a {
+      color: var(--gold);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .footer-links a:hover { text-decoration: underline; }
+
+    @media (max-width: 900px) {
+      .jp-watermark { display: none; }
+      .exhibition-card {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 28px 22px;
+        gap: 28px;
+      }
+      .spec-line, .book-cta-row { justify-content: center; }
+      .grid-3 { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 680px) {
+      .nav-links { display: none; }
+      .hero { padding: 62px 0 50px; }
+      .colophon-card { padding: 30px 22px; }
+      .spec-item { border-left: none; padding-left: 0; margin-left: 0; width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#">
+        <svg viewBox="0 0 100 100" width="42" height="42" aria-hidden="true">
+          <rect x="4" y="4" width="92" height="92" rx="10" fill="#AE1E2E" stroke="#F8EEDC" stroke-width="2.5"/>
+          <rect x="11" y="11" width="78" height="78" fill="none" stroke="#F8EEDC" stroke-opacity="0.72" stroke-width="1.2"/>
+          <line x1="50" y1="16" x2="50" y2="84" stroke="#F8EEDC" stroke-opacity="0.35" stroke-width="1"/>
+          <line x1="16" y1="50" x2="84" y2="50" stroke="#F8EEDC" stroke-opacity="0.35" stroke-width="1"/>
+          <text x="68" y="41" text-anchor="middle" fill="#F8EEDC" font-family="'Noto Serif JP','Yu Mincho',serif" font-size="26" font-weight="700">緋</text>
+          <text x="68" y="79" text-anchor="middle" fill="#F8EEDC" font-family="'Noto Serif JP','Yu Mincho',serif" font-size="26" font-weight="700">糸</text>
+          <text x="32" y="41" text-anchor="middle" fill="#F8EEDC" font-family="'Noto Serif JP','Yu Mincho',serif" font-size="26" font-weight="700">文</text>
+          <text x="32" y="79" text-anchor="middle" fill="#F8EEDC" font-family="'Noto Serif JP','Yu Mincho',serif" font-size="26" font-weight="700">庫</text>
+        </svg>
+        <div>
+          <div class="brand-title">הוצאת חוט הארגמן</div>
+          <div class="brand-sub">Crimson Thread Press • ג'קי סורין</div>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="ניווט ראשי">
+        <a href="#catalog">הקטלוג</a>
+        <a href="#craft">אומנות ההוצאה</a>
+        <a href="#about">על ההוצאה</a>
+        <a href="#contact">יצירת קשר</a>
+      </nav>
+      <button class="theme-btn" id="themeToggle" type="button">נייר יפני / לכה כהה</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="jp-watermark" aria-hidden="true">緋糸文庫</div>
+      <div class="container">
+        <span class="eyebrow">סדרת הבוטיק • קלאסיקה קצרה מיפן</span>
+        <h1>הוצאת חוט הארגמן</h1>
+        <div class="hero-latin">Crimson Thread Press • Jackie Sorin</div>
+        <div class="thread-knot" aria-hidden="true"><span class="knot-diamond"></span></div>
+        <p class="hero-lead">
+          הוצאה דיגיטלית עצמאית המגישה לקוראי העברית יצירות מופת יפניות קצרות בתרגום ישיר מן המקור היפני, בלוויית הערות תרבות בהירות ואחרית דבר מקורית.
+        </p>
+        <div class="hero-actions">
+          <a class="btn-crimson" href="#catalog">לכותר הבכורה בקטלוג</a>
+          <a class="btn-gold-outline" href="samples/ten-nights-he.html">קריאת פרק ראשון חינם</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">הקטלוג</div>
+          <h2>מהדורות הוצאת חוט הארגמן</h2>
+          <p>קובצי <code>EPUB 3.0</code> תקניים, נטולי DRM ומעומדים בעברית ספרותית מימין לשמאל.</p>
+        </div>
+
+        <article class="exhibition-card">
+          <div class="cover-stage">
+            <img class="book-cover" src="assets/cover-ten-nights-he.jpg" alt="כריכת הספר עשרה לילות של חלומות מאת נאטסומה סוסקי בהוצאת חוט הארגמן" />
+          </div>
+          <div class="book-info">
+            <span class="badge-edition">כותר מס' 1 • זמין כעת לרכישה</span>
+            <h3>עשרה לילות של חלומות</h3>
+            <div class="book-meta">
+              נאטסומה סוסקי (<span class="jp-tag" lang="ja">夢十夜</span>, 1908) • מיפנית, הערות ואחרית דבר: <strong>ג'קי סורין</strong>
+            </div>
+            <p class="book-blurb">
+              בקיץ 1908 הפתיע אבי הספרות היפנית המודרנית את קוראי העיתון "אסאהי שימבון" בעשרה חלומות קצרים, מסתוריים ומהפנטים: מאה שנות המתנה לצד קבר שנכרה בצדף אם פנינה, סמוראי הנאבק בחידת זן בחשכת המנזר, ופסל החושף מתוך העץ את אלי השער החבויים בו.
+            </p>
+            <div class="spec-line">
+              <span class="spec-item">EPUB 3.0 ללא DRM</span>
+              <span class="spec-item">תרגום ישיר מ־Aozora Bunko</span>
+              <span class="spec-item">26 הערות תרבות ואחרית דבר</span>
+              <span class="spec-item">Kindle, Apple Books &amp; BOOX</span>
+            </div>
+            <div class="book-cta-row">
+              <a class="btn-crimson" href="https://sorinlit.gumroad.com/l/ten-nights-he" target="_blank" rel="noopener">לרכישת המהדורה הדיגיטלית ($4.99)</a>
+              <a class="btn-gold-outline" href="samples/ten-nights-he.html">קריאת פרק ראשון + הצצה ליפנית</a>
+            </div>
+          </div>
+        </article>
+
+        <div class="upcoming-band">
+          <div>
+            <strong>בקרוב בסדרת "קלאסיקה קצרה מיפן":</strong>
+            כותרים נוספים של גדולי הספרות היפנית מתקופות מייג'י, טאישו ושואוואה נמצאים בימים אלה בתרגום ובעריכה.
+          </div>
+          <a class="btn-gold-outline" href="https://sorinlit.gumroad.com" target="_blank" rel="noopener">לחנות Gumroad של ההוצאה</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="quote-interlude">
+      <div class="container">
+        <div class="quote-jp-bg" lang="ja" aria-hidden="true">夢 十 夜</div>
+        <blockquote class="quote-text">
+          "כשאמות, קבור אותי נא. חפור לי בור בצדף גדול של אם פנינה. את שבר הכוכב שיצנח מן השמיים הנח למצבה על קברי. ושב נא לצד הקבר וחכה לי. עוד אשוב לפגוש אותך."
+        </blockquote>
+        <div class="quote-cite">מתוך "הלילה הראשון" • עשרה לילות של חלומות • נאטסומה סוסקי (1908)</div>
+      </div>
+    </div>
+
+    <section id="craft">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">שיטת העבודה</div>
+          <h2>אומנות המהדורה</h2>
+          <p>כל כותר נבנה מן היסוד מתוך מחויבות לטקסט היפני המקורי ולחוויית הקריאה בעברית.</p>
+        </div>
+        <div class="grid-3">
+          <div class="craft-card">
+            <span class="kanji-num" lang="ja">一</span>
+            <h3>תרגום ישיר מיפנית</h3>
+            <p>ללא תיווך של תרגומים באנגלית או בשפות שלישיות. כל יצירה משוחזרת ישירות מן המקור היפני המאומת בארכיון הספרות הקלאסית Aozora Bunko.</p>
+          </div>
+          <div class="craft-card">
+            <span class="kanji-num" lang="ja">二</span>
+            <h3>מהדורות מוערות בחוכמה</h3>
+            <p>שמירה על פרוזה חיה, צלולה ונאמנה למשקל היפני המקורי, בליווי הערות תרבות תמציתיות המאירות לבוש, אדריכלות, מנהגים ורוחניות.</p>
+          </div>
+          <div class="craft-card">
+            <span class="kanji-num" lang="ja">三</span>
+            <h3>עימוד דיגיטלי מוקפד</h3>
+            <p>קובצי EPUB 3.0 נטולי DRM בגופן Frank Ruhl Libre, ביישור RTL מלא ועם הערות קופצות הנבדקות בקינדל ובקוראים אלקטרוניים.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" style="padding-top: 8px;">
+      <div class="container">
+        <div class="colophon-card">
+          <div class="colophon-seal">
+            <svg viewBox="0 0 100 100" width="54" height="54" aria-label="חותם הוצאת חוט הארגמן">
+              <rect x="4" y="4" width="92" height="92" rx="10" fill="#AE1E2E" stroke="#F8EEDC" stroke-width="2.5"/>
+              <rect x="11" y="11" width="78" height="78" fill="none" stroke="#F8EEDC" stroke-opacity="0.72" stroke-width="1.2"/>
+              <line x1="50" y1="16" x2="50" y2="84" stroke="#F8EEDC" stroke-opacity="0.35" stroke-width="1"/>
+              <line x1="16" y1="50" x2="84" y2="50" stroke="#F8EEDC" stroke-opacity="0.35" stroke-width="1"/>
+              <text x="68" y="41" text-anchor="middle" fill="#F8EEDC" font-family="'Noto Serif JP','Yu Mincho',serif" font-size="26" font-weight="700">緋</text>
+              <text x="68" y="79" text-anchor="middle" fill="#F8EEDC" font-family="'Noto Serif JP','Yu Mincho',serif" font-size="26" font-weight="700">糸</text>
+              <text x="32" y="41" text-anchor="middle" fill="#F8EEDC" font-family="'Noto Serif JP','Yu Mincho',serif" font-size="26" font-weight="700">文</text>
+              <text x="32" y="79" text-anchor="middle" fill="#F8EEDC" font-family="'Noto Serif JP','Yu Mincho',serif" font-size="26" font-weight="700">庫</text>
+            </svg>
+          </div>
+          <p>
+            <strong>הוצאת חוט הארגמן (Crimson Thread Press)</strong> היא בית הוצאה דיגיטלי עצמאי שהוקם מתוך אהבה לספרות היפנית של מפנה המאות ה־19 וה־20. ההוצאה מתמקדת בנובלות קצרות ובאסופות סיפורים שטרם ראו אור בעברית במהדורות מוערות ומוקפדות.
+          </p>
+          <p>
+            מאחורי התרגום, הערות התרבות ואחרית הדבר: <strong>ג'קי סורין (Jackie Sorin)</strong> – מתוך גישה של נאמנות לאיפוק החושי של הטקסט היפני וצלצולה הטבעי של העברית הספרותית.
+          </p>
+        </div>
+
+        <div class="en-card" lang="en" dir="ltr">
+          <h3>About Crimson Thread Press (Jackie Sorin)</h3>
+          <p>
+            <strong>Crimson Thread Press</strong> is an independent digital publishing imprint dedicated to annotated literary translations of classic Japanese fiction, translated directly from verified Aozora Bunko editions. Our inaugural Hebrew release, <em>Ten Nights of Dreams</em> (夢十夜) by Natsume Sōseki, translated with cultural endnotes and an afterword by <strong>Jackie Sorin</strong>, is available now via <a href="https://sorinlit.gumroad.com/l/ten-nights-he" target="_blank" rel="noopener">Gumroad</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-links">
+        <a href="mailto:jackie.sorin.lit@gmail.com">jackie.sorin.lit@gmail.com</a>
+        <span>&#8226;</span>
+        <a href="https://sorinlit.gumroad.com" target="_blank" rel="noopener">חנות Gumroad הרשמית</a>
+        <span>&#8226;</span>
+        <a href="samples/ten-nights-he.html">פרק ראשון לקריאה חינם</a>
+      </div>
+      <div>&copy; 2026 הוצאת חוט הארגמן (Crimson Thread Press) &#8226; תרגום מיפנית: ג'קי סורין</div>
+    </div>
+  </footer>
+
+  <script>
+    const root = document.documentElement;
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      const next = root.getAttribute("data-theme") === "lacquer" ? "washi" : "lacquer";
+      root.setAttribute("data-theme", next);
+    });
+  </script>
+</body>
+</html>
