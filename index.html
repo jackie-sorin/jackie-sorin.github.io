@@ -61,7 +61,7 @@
         "url": "https://jackie-sorin.github.io/samples/ten-nights-he.html",
         "offers": {
           "@type": "Offer",
-          "price": "4.99",
+          "price": "3.99",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
           "url": "https://sorinlit.gumroad.com/l/ten-nights-he"
@@ -87,6 +87,27 @@
         "bookFormat": "https://schema.org/EBook",
         "image": "https://jackie-sorin.github.io/assets/cover-under-the-cherry-blossoms-he.jpg",
         "url": "https://jackie-sorin.github.io/samples/under-the-cherry-blossoms-he.html"
+      },
+      {
+        "@type": "Book",
+        "name": "Princess Yonaga and Mimio",
+        "alternateName": "夜長姫と耳男",
+        "author": {
+          "@type": "Person",
+          "name": "Ango Sakaguchi"
+        },
+        "translator": {
+          "@type": "Person",
+          "name": "Jackie Sorin"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Crimson Thread Press"
+        },
+        "inLanguage": "en",
+        "bookFormat": "https://schema.org/EBook",
+        "image": "https://jackie-sorin.github.io/assets/cover-princess-yonaga-en.jpg",
+        "url": "https://jackie-sorin.github.io/samples/princess-yonaga-en.html"
       }
     ]
   }
@@ -498,6 +519,30 @@
       margin: 0 0 10px;
     }
     .foreword-details p:last-child { margin-bottom: 0; }
+    .book-info-ltr {
+      text-align: left;
+    }
+    .book-info-ltr .wip-notice {
+      border-right: 1px solid var(--crimson-line);
+      border-left: 3px solid var(--crimson);
+    }
+    .book-info-ltr .spec-item {
+      padding-left: 0;
+      margin-left: 0;
+      border-left: none;
+      padding-right: 14px;
+      margin-right: 14px;
+      border-right: 1px solid var(--gold-dim);
+    }
+    .book-info-ltr .spec-item:last-child {
+      padding-right: 0;
+      margin-right: 0;
+      border-right: none;
+    }
+    .book-info-ltr .book-blurb,
+    .book-info-ltr .foreword-details p {
+      font-family: Georgia, 'Times New Roman', serif;
+    }
     .book-info h3 {
       margin: 0 0 6px;
       font-size: clamp(1.9rem, 3.2vw, 2.45rem);
@@ -714,6 +759,7 @@
       .hero { padding: 62px 0 50px; }
       .colophon-card { padding: 30px 22px; }
       .spec-item { border-left: none; padding-left: 0; margin-left: 0; width: 100%; }
+      .book-info-ltr .spec-item { border-right: none; padding-right: 0; margin-right: 0; }
     }
   </style>
 </head>
@@ -793,7 +839,7 @@
               <span class="spec-item">Kindle, Apple Books &amp; BOOX</span>
             </div>
             <div class="book-cta-row">
-              <a class="btn-crimson" href="https://sorinlit.gumroad.com/l/ten-nights-he" target="_blank" rel="noopener">לרכישת המהדורה הדיגיטלית ($4.99)</a>
+              <a class="btn-crimson" href="https://sorinlit.gumroad.com/l/ten-nights-he" target="_blank" rel="noopener">לרכישת המהדורה הדיגיטלית ($3.99)</a>
               <a class="btn-gold-outline" href="samples/ten-nights-he.html">קריאת פרק ראשון חינם</a>
             </div>
           </div>
@@ -804,7 +850,7 @@
             <img class="book-cover" src="assets/cover-under-the-cherry-blossoms-he.jpg" alt="כריכת הספר תחת פריחת עצי הדובדבן מאת אנגו סאקאגוצ'י בהוצאת חוט הארגמן" />
           </div>
           <div class="book-info">
-            <span class="badge-edition badge-wip">כותר מס' 2 • אינו זמין בחנויות עדיין • התרגום בתהליך</span>
+            <span class="badge-edition badge-wip">כותר מס' 2 • מהדורה עברית מוערת • בקרוב בחנויות בישראל</span>
             <h3>תחת פריחת עצי הדובדבן</h3>
             <div class="book-meta">
               אנגו סאקאגוצ'י (<span class="jp-tag" lang="ja">桜の森の満開の下・夜長姫と耳男</span>, 1947–1952) • מיפנית, הערות ואחרית דבר: <strong>ג'קי סורין</strong>
@@ -813,7 +859,7 @@
               שתי אגדות פנטזיה אפלות ומהפנטות מאת אנגו סאקאגוצ'י, מן הקולות החריפים והחתרניים של ספרות יפן המודרנית: שודד הרים המתעמת עם אימת יער הדובדבנים הפורח ועם גחמותיה הקטלניות של שבויתו, וגלף עץ צעיר הנשאב אל עולמה המכושף והאכזר של נסיכה בהרי הידה. מהדורה עברית מוערת ראשונה בתרגום ישיר מיפנית.
             </p>
             <div class="wip-notice" role="note">
-              <strong>שימו לב:</strong> ספר זה <strong>אינו זמין עדיין בחנויות</strong> — התרגום והעריכה עדיין נמצאים בתהליך. ניתן לקרוא כעת את המבוא וטעימת פתיחה מתוך הנובלה הראשונה.
+              <strong>בקרוב בחנויות הספרים בישראל:</strong> התרגום המוער של שתי הנובלות, 17 הערות התרבות ואחרית הדבר הושלם, והמהדורה אינה זמינה לרכישה בחנויות עדיין. ניתן לקרוא כעת את המבוא וטעימת פתיחה מתוך הנובלה הראשונה.
             </div>
             <details class="foreword-details">
               <summary>קריאת המבוא כאן (על הספר והמחבר)</summary>
@@ -824,12 +870,47 @@
             <div class="spec-line">
               <span class="spec-item">שתי נובלות אפלות בקובץ אחד</span>
               <span class="spec-item">תרגום ישיר מ־Aozora Bunko</span>
-              <span class="spec-item">מבוא, הערות תרבות ואחרית דבר</span>
-              <span class="spec-item">אינו זמין בחנויות עדיין (בתהליך)</span>
+              <span class="spec-item">17 הערות תרבות ואחרית דבר</span>
+              <span class="spec-item">בקרוב בחנויות בישראל</span>
             </div>
             <div class="book-cta-row">
               <a class="btn-crimson" href="samples/under-the-cherry-blossoms-he.html">קריאת המבוא וטעימת פתיחה</a>
               <a class="btn-gold-outline" href="mailto:jackie.sorin.lit@gmail.com?subject=%D7%A2%D7%93%D7%9B%D7%95%D7%9F%20%D7%A2%D7%9C%20%D7%A6%D7%90%D7%AA%20%D7%AA%D7%97%D7%AA%20%D7%A4%D7%A8%D7%99%D7%97%D7%AA%20%D7%A2%D7%A6%D7%99%20%D7%94%D7%93%D7%95%D7%91%D7%93%D7%91%D7%9F">עדכנו אותי כשהספר ייצא</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="exhibition-card" id="book-02-en" dir="ltr" lang="en">
+          <div class="cover-stage">
+            <img class="book-cover" src="assets/cover-princess-yonaga-en.jpg" alt="Cover of Princess Yonaga and Mimio by Ango Sakaguchi, Crimson Thread Press" />
+          </div>
+          <div class="book-info book-info-ltr">
+            <span class="badge-edition badge-wip">Book #2 • English Annotated Edition • Coming Soon (Kindle Ex-US)</span>
+            <h3>Princess Yonaga and Mimio</h3>
+            <div class="book-meta">
+              Ango Sakaguchi (<span class="jp-tag" lang="ja">夜長姫と耳男</span>, 1952) • Translated from the Japanese, Notes &amp; Afterword: <strong>Jackie Sorin</strong>
+            </div>
+            <p class="book-blurb">
+              An obsessive young woodcarver from Hida is summoned to sculpt a sacred Miroku Buddha for a luminous thirteen-year-old princess—whose guileless smile conceals an abyss darker than any monster. First annotated commercial English edition translated directly from the Japanese by Jackie Sorin.
+            </p>
+            <div class="wip-notice" role="note">
+              <strong>Coming Soon to Amazon Kindle (Ex-US):</strong> The complete annotated English edition is finalized and awaiting release in Life+50 and Life+70 public-domain territories (UK, Canada, EU, Australia, Japan &amp; India; not offered in the United States). Read the introduction and opening scene below.
+            </div>
+            <details class="foreword-details">
+              <summary>Read Introduction Here (About the Author &amp; Work)</summary>
+              <p>Ango Sakaguchi (1906–1955) was one of the sharpest, most uncompromising voices of postwar Japanese literature. Alongside Osamu Dazai and Sakunosuke Oda, he stood at the forefront of the <em>Buraiha</em> ("Decadent School"), a circle of writers who stripped away wartime sanctities and aesthetic illusions to confront raw human desire, terror, and artistic obsession.</p>
+              <p>First published in <em>Shinchō</em> in June 1952, <em>Princess Yonaga and Mimio</em> stands as Sakaguchi's most haunting dark fairy tale. An arrogant twenty-year-old master woodcarver from the mountain province of Hida, mocked for his protruding, horse-like ears, is summoned to carve a sacred Miroku Buddha for a thirteen-year-old noblewoman. Behind the girl's radiant, golden-scented innocence lies an abyss colder than any demon an artist can invent.</p>
+              <p>Despite its renown in Japan, <em>Princess Yonaga and Mimio</em> has long awaited an unabridged commercial book edition in English. This Crimson Thread Press edition is translated directly from the verified Japanese text in Aozora Bunko and accompanied by brief cultural notes and an afterword.</p>
+            </details>
+            <div class="spec-line">
+              <span class="spec-item">EPUB 3.0 Annotated Edition</span>
+              <span class="spec-item">Direct from Aozora Bunko (#42614)</span>
+              <span class="spec-item">12 Cultural Notes &amp; Afterword</span>
+              <span class="spec-item">Kindle Ex-US: UK, CA, EU, AU, JP &amp; IN</span>
+            </div>
+            <div class="book-cta-row">
+              <a class="btn-crimson" href="samples/princess-yonaga-en.html">Read Introduction &amp; Opening Sample</a>
+              <a class="btn-gold-outline" href="mailto:jackie.sorin.lit@gmail.com?subject=Release%20Notification%3A%20Princess%20Yonaga%20and%20Mimio">Notify Me on Release</a>
             </div>
           </div>
         </article>
@@ -907,7 +988,7 @@
         <div class="en-card" lang="en" dir="ltr">
           <h3>About Crimson Thread Press (Jackie Sorin)</h3>
           <p>
-            <strong>Crimson Thread Press</strong> is an independent digital publishing imprint dedicated to annotated literary translations of classic Japanese fiction, translated directly from verified Aozora Bunko editions. Our inaugural Hebrew release, <em>Ten Nights of Dreams</em> (夢十夜) by Natsume Sōseki, translated with cultural endnotes and an afterword by <strong>Jackie Sorin</strong>, is available now via <a href="https://sorinlit.gumroad.com/l/ten-nights-he" target="_blank" rel="noopener">Gumroad</a>. Our upcoming second Hebrew edition, <em>Under the Cherry Blossoms</em> by Ango Sakaguchi, is currently in translation and not yet available in stores — read the foreword and opening sample <a href="samples/under-the-cherry-blossoms-he.html">here</a>.
+            <strong>Crimson Thread Press</strong> is an independent digital publishing imprint dedicated to annotated literary translations of classic Japanese fiction, translated directly from verified Aozora Bunko editions. Our inaugural Hebrew release, <em>Ten Nights of Dreams</em> (夢十夜) by Natsume Sōseki, translated with cultural endnotes and an afterword by <strong>Jackie Sorin</strong>, is available now via <a href="https://sorinlit.gumroad.com/l/ten-nights-he" target="_blank" rel="noopener">Gumroad</a>. Our upcoming second volume by Ango Sakaguchi is finalized and opening soon—read the <a href="samples/under-the-cherry-blossoms-he.html">Hebrew double-novella sample</a> or the <a href="samples/princess-yonaga-en.html">standalone English sample of <em>Princess Yonaga and Mimio</em></a> (coming to Amazon Kindle Ex-US).
           </p>
         </div>
       </div>
@@ -924,6 +1005,8 @@
         <a href="samples/ten-nights-he.html">פרק ראשון: עשרה לילות של חלומות</a>
         <span>&#8226;</span>
         <a href="samples/under-the-cherry-blossoms-he.html">טעימה ומבוא: תחת פריחת עצי הדובדבן</a>
+        <span>&#8226;</span>
+        <a href="samples/princess-yonaga-en.html" lang="en" dir="ltr">Sample: Princess Yonaga and Mimio (EN)</a>
       </div>
       <div>&copy; 2026 הוצאת חוט הארגמן (Crimson Thread Press) &#8226; תרגום מיפנית: ג'קי סורין</div>
     </div>
