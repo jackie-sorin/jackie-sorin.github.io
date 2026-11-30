@@ -6,11 +6,15 @@
   <title>הוצאת חוט הארגמן | Crimson Thread Press – קלאסיקה יפנית בתרגום ישיר מיפנית לעברית</title>
   <meta name="description" content="הוצאת חוט הארגמן (Crimson Thread Press) – הוצאה דיגיטלית עצמאית לתרגום מוער של קלאסיקה יפנית ישירות מיפנית לעברית בתרגום ג'קי סורין." />
   <link rel="canonical" href="https://jackie-sorin.github.io/" />
+  <link rel="alternate" hreflang="he" href="https://jackie-sorin.github.io/" />
+  <link rel="alternate" hreflang="en" href="https://jackie-sorin.github.io/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://jackie-sorin.github.io/en/" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://jackie-sorin.github.io/" />
   <meta property="og:locale" content="he_IL" />
+  <meta property="og:locale:alternate" content="en_US" />
   <meta property="og:site_name" content="הוצאת חוט הארגמן | Crimson Thread Press" />
   <meta property="og:title" content="הוצאת חוט הארגמן – קלאסיקה יפנית בתרגום ישיר ומוער מיפנית לעברית" />
   <meta property="og:description" content="סדרת הבוטיק &quot;קלאסיקה קצרה מיפן&quot; בתרגום ג'קי סורין. כותר בכורה זמין כעת: &quot;עשרה לילות של חלומות&quot; מאת נאטסומה סוסקי." />
@@ -18,6 +22,30 @@
   <meta property="og:image:width" content="1280" />
   <meta property="og:image:height" content="720" />
   <meta name="twitter:card" content="summary_large_image" />
+
+  <script>
+    (function () {
+      try {
+        var ua = navigator.userAgent || "";
+        if (/bot|crawl|spider|slurp|bingpreview|facebookexternalhit|whatsapp|twitterbot|linkedinbot|telegrambot|google/i.test(ua)) return;
+        var enTarget = location.protocol === "file:" ? "en/index.html" : "en/";
+        var params = new URLSearchParams(location.search);
+        var qLang = params.get("lang");
+        if (qLang === "he") { localStorage.setItem("ctp_lang", "he"); return; }
+        if (qLang === "en") { localStorage.setItem("ctp_lang", "en"); location.replace(enTarget + location.hash); return; }
+        var saved = localStorage.getItem("ctp_lang");
+        if (saved === "he") return;
+        if (saved === "en") { location.replace(enTarget + location.hash); return; }
+        var tz = (Intl.DateTimeFormat().resolvedOptions().timeZone || "");
+        var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+        var isIsraelTz = tz === "Asia/Jerusalem" || tz === "Asia/Tel_Aviv";
+        var hasHebrew = langs.some(function (l) { return /^(he|iw)(-|$)/i.test(String(l)); });
+        if (!isIsraelTz && !hasHebrew) {
+          location.replace(enTarget + location.hash);
+        }
+      } catch (e) {}
+    })();
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -59,6 +87,9 @@
         "bookFormat": "https://schema.org/EBook",
         "image": "https://jackie-sorin.github.io/assets/cover-ten-nights-he.jpg",
         "url": "https://jackie-sorin.github.io/samples/ten-nights-he.html",
+        "sameAs": [
+          "https://simania.co.il/bookdetails.php?item_id=1029440"
+        ],
         "offers": {
           "@type": "Offer",
           "price": "3.99",
@@ -243,7 +274,13 @@
     }
     .nav-links a:hover { color: var(--gold); }
 
-    .theme-btn {
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+    .lang-btn, .theme-btn {
       background: var(--gold-faint);
       border: 1px solid var(--gold-dim);
       color: var(--gold);
@@ -254,9 +291,11 @@
       font-size: 13px;
       font-weight: 600;
       letter-spacing: 0.02em;
+      text-decoration: none;
+      line-height: 1.3;
       transition: background-color 0.15s ease, border-color 0.15s ease;
     }
-    .theme-btn:hover {
+    .lang-btn:hover, .theme-btn:hover {
       background: rgba(213, 183, 126, 0.18);
       border-color: var(--gold);
     }
@@ -789,7 +828,10 @@
         <a href="#about">על ההוצאה</a>
         <a href="#contact">יצירת קשר</a>
       </nav>
-      <button class="theme-btn" id="themeToggle" type="button">נייר יפני / לכה כהה</button>
+      <div class="topbar-actions">
+        <a class="lang-btn" id="langSwitch" data-set-lang="en" href="en/" hreflang="en" lang="en" aria-label="Switch to English version">EN</a>
+        <button class="theme-btn" id="themeToggle" type="button">נייר יפני / לכה כהה</button>
+      </div>
     </div>
   </header>
 
@@ -841,6 +883,7 @@
             <div class="book-cta-row">
               <a class="btn-crimson" href="https://sorinlit.gumroad.com/l/ten-nights-he" target="_blank" rel="noopener">לרכישת המהדורה הדיגיטלית ($3.99)</a>
               <a class="btn-gold-outline" href="samples/ten-nights-he.html">קריאת פרק ראשון חינם</a>
+              <a class="btn-gold-outline" href="https://simania.co.il/bookdetails.php?item_id=1029440" target="_blank" rel="noopener">עמוד הספר בסימניה</a>
             </div>
           </div>
         </article>
@@ -851,21 +894,22 @@
           </div>
           <div class="book-info">
             <span class="badge-edition badge-wip">כותר מס' 2 • מהדורה עברית מוערת • בקרוב בחנויות בישראל</span>
-            <h3>תחת פריחת עצי הדובדבן</h3>
+            <h3>תחת פריחת עצי הדובדבן <span style="display:block;font-size:0.6em;font-weight:500;color:var(--muted);margin-top:4px">כולל הנובלה "הנסיכה יונאגה ומימיו"</span></h3>
             <div class="book-meta">
               אנגו סאקאגוצ'י (<span class="jp-tag" lang="ja">桜の森の満開の下・夜長姫と耳男</span>, 1947–1952) • מיפנית, הערות ואחרית דבר: <strong>ג'קי סורין</strong>
             </div>
             <p class="book-blurb">
-              שתי אגדות פנטזיה אפלות ומהפנטות מאת אנגו סאקאגוצ'י, מן הקולות החריפים והחתרניים של ספרות יפן המודרנית: שודד הרים המתעמת עם אימת יער הדובדבנים הפורח ועם גחמותיה הקטלניות של שבויתו, וגלף עץ צעיר הנשאב אל עולמה המכושף והאכזר של נסיכה בהרי הידה. מהדורה עברית מוערת ראשונה בתרגום ישיר מיפנית.
+              שתי מעשיות אפלות ומצמררות מאת אנגו סאקאגוצ'י, מן הקולות החריפים והחתרניים של ספרות יפן המודרנית: שודד הרים המתעמת עם אימת יער הדובדבנים הפורח ועם גחמותיה הקטלניות של האישה שחטף, וגלף עץ צעיר מהרי הידה הנשאב אל עולמה האכזר של נסיכה שחיוכה התמים מסתיר תהום. מהדורה עברית מוערת ראשונה בתרגום ישיר מיפנית.
             </p>
             <div class="wip-notice" role="note">
               <strong>בקרוב בחנויות הספרים בישראל:</strong> התרגום המוער של שתי הנובלות, 17 הערות התרבות ואחרית הדבר הושלם, והמהדורה אינה זמינה לרכישה בחנויות עדיין. ניתן לקרוא כעת את המבוא וטעימת פתיחה מתוך הנובלה הראשונה.
             </div>
             <details class="foreword-details">
-              <summary>קריאת המבוא כאן (על הספר והמחבר)</summary>
-              <p>אנגו סאקאגוצ'י (1906–1955) פרץ לתודעה ביפן של סוף שנות הארבעים כקול מרדני וחסר מנוחה. לצד אוסאמו דאזאי השתייך לחבורת ה"בוראיהה", סופרים שמאסו בנימוס הספרותי ובמוסר הרשמי של שנות המלחמה, ובחרו לכתוב מקרוב על חולשות הגוף ועל תהומות הנפש.</p>
-              <p>הכרך שלפנינו מפגיש שתי נובלות אפלות שנכתבו בהפרש של חמש שנים. ב"תחת פריחת עצי הדובדבן" (1947), שודד הרים ממעבר סוזוקה לוקח על גבו אישה יפה מן הבירה, ומגלה עד מהרה שגחמותיה ושקט היער הפורח מטילים עליו אימה גדולה בהרבה מכל צרה שידע בהרים. ב"הנסיכה יונאגה ומימיו" (1952), גלף עץ צעיר וגאוותן מהרי הידה נקרא לעצב פסל קדוש לנסיכה בת שלוש־עשרה, שחיוכה התמים מעורר בו פחד שאינו מצליח להסביר.</p>
-              <p>שתי היצירות מתפרסמות כאן לראשונה בעברית בתרגום ישיר מן המקור היפני, לצד הערות תרבות קצרות ואחרית דבר בסוף הספר.</p>
+              <summary>קריאת פתח הדבר כאן (אחרי האפר)</summary>
+              <p>באפריל 1946, כשערים שלמות ביפן עדיין שכבו באפר הפצצות, פרסם אנגו סאקאגוצ'י (1906–1955) את המסה הקצרה "על ההתדרדרות", "דאראקורון". מול מדינה מוכה והמומה הוא ביקש בקול בוטה לוותר על הקדושה המאולצת של השלטון הקיסרי, להפסיק לעשות מגיבורי המלחמה ומאלמנותיה סמלים טהורים של הקרבה, ולחזור אל מה שנותר באמת: בשר ודם, תשוקה, פחד וחולשה אנושית. המסה טלטלה את יפן שאחרי המלחמה והפכה בן־לילה למניפסט של דור שלם שמאס בנימוס הרשמי ובאשליות.</p>
+              <p>אבל סאקאגוצ'י לא הסתפק בוויכוח עיתונאי. בשנים הבאות הוא לקח את הסמלים המקודשים ביותר של התרבות היפנית ופירק אותם מבפנים. פריחת עצי הדובדבן, שהייתה בתקופת אדו זירה לפיקניקים שמחים של סאקה ודנגו, והפכה במלחמה לסמל תעמולה של הקרבה אצילית וטייסי קמיקאזה, מקבלת אצלו פנים אחרות לגמרי: סלקו את ההמון מתחת לענפים, והיופי הפורח הופך לאימה קרה וגופנית. באותה רוח הוא נוטל את תבנית האגדה היפנית העתיקה על הנסיכה השמימית, בנוסח "מעשה חותך הבמבוק", והופך אותה על פיה, בלי מוסר השכל ובלי תמימות שמבטיחה גאולה.</p>
+              <p>הכרך שלפנינו מפגיש שתי נובלות אפלות שנולדו מן המהלך הזה ונכתבו בהפרש של חמש שנים. ב"תחת פריחת עצי הדובדבן" (1947), שודד הרים ממעבר סוזוקה לוקח על גבו אישה יפה מן הבירה, ומגלה עד מהרה שגחמותיה ושקט היער הפורח מטילים עליו פחד גדול בהרבה מכל צרה שידע בהרים. ב"הנסיכה יונאגה ומימיו" (1952), גלף עץ צעיר וגאוותן מהרי הידה נקרא לאחוזה אצילית כדי לגלף פסל קדוש לנסיכה בת שלוש־עשרה, שחיוכה התמים מעורר בו חרדה שאינו מצליח להסביר.</p>
+              <p>שתי היצירות מובאות כאן לראשונה בעברית בתרגום ישיר מן המקור היפני, לצד הערות תרבות קצרות ואחרית דבר בסוף הספר על דמותו הסוערת של אנגו סאקאגוצ'י.</p>
             </details>
             <div class="spec-line">
               <span class="spec-item">שתי נובלות אפלות בקובץ אחד</span>
@@ -891,16 +935,16 @@
               Ango Sakaguchi (<span class="jp-tag" lang="ja">夜長姫と耳男</span>, 1952) • Translated from the Japanese, Notes &amp; Afterword: <strong>Jackie Sorin</strong>
             </div>
             <p class="book-blurb">
-              An obsessive young woodcarver from Hida is summoned to sculpt a sacred Miroku Buddha for a luminous thirteen-year-old princess—whose guileless smile conceals an abyss darker than any monster. First annotated commercial English edition translated directly from the Japanese by Jackie Sorin.
+              Three master carvers are summoned to a remote mountain estate to carve a sacred Miroku Buddha for Princess Yonaga, a radiant thirteen-year-old said to have been bathed at birth in dew wrung from gold. The youngest, a proud twenty-year-old from Hida mocked for his towering ears, vows to carve not a Buddha but a monster that will wipe the smile from her face. He has no idea what that guileless smile conceals. Ango Sakaguchi's 1952 masterpiece of dark fable, in a new annotated translation made directly from the Japanese by Jackie Sorin.
             </p>
             <div class="wip-notice" role="note">
               <strong>Coming Soon to Amazon Kindle (Ex-US):</strong> The complete annotated English edition is finalized and awaiting release in Life+50 and Life+70 public-domain territories (UK, Canada, EU, Australia, Japan &amp; India; not offered in the United States). Read the introduction and opening scene below.
             </div>
             <details class="foreword-details">
               <summary>Read Introduction Here (About the Author &amp; Work)</summary>
-              <p>Ango Sakaguchi (1906–1955) was one of the sharpest, most uncompromising voices of postwar Japanese literature. Alongside Osamu Dazai and Sakunosuke Oda, he stood at the forefront of the <em>Buraiha</em> ("Decadent School"), a circle of writers who stripped away wartime sanctities and aesthetic illusions to confront raw human desire, terror, and artistic obsession.</p>
-              <p>First published in <em>Shinchō</em> in June 1952, <em>Princess Yonaga and Mimio</em> stands as Sakaguchi's most haunting dark fairy tale. An arrogant twenty-year-old master woodcarver from the mountain province of Hida, mocked for his protruding, horse-like ears, is summoned to carve a sacred Miroku Buddha for a thirteen-year-old noblewoman. Behind the girl's radiant, golden-scented innocence lies an abyss colder than any demon an artist can invent.</p>
-              <p>Despite its renown in Japan, <em>Princess Yonaga and Mimio</em> has long awaited an unabridged commercial book edition in English. This Crimson Thread Press edition is translated directly from the verified Japanese text in Aozora Bunko and accompanied by brief cultural notes and an afterword.</p>
+              <p>Ango Sakaguchi (1906–1955) was one of the sharpest, most uncompromising voices of postwar Japanese literature. Alongside Osamu Dazai and Sakunosuke Oda, he stood at the forefront of the <em>Buraiha</em> ("Decadent School"), a loose group of writers who stripped away wartime sanctities and aesthetic illusions to confront raw human desire, terror, and artistic obsession.</p>
+              <p>First published in <em>Shinchō</em> in June 1952, <em>Princess Yonaga and Mimio</em> stands as Sakaguchi's most haunting dark fairy tale. A proud, thin-skinned twenty-year-old woodcarver from the mountain province of Hida, mocked for his towering ears and horse-like face, is summoned to carve a sacred Miroku Buddha for a thirteen-year-old princess. Behind the girl's radiant, golden-scented innocence lies an abyss colder than any demon an artist can invent.</p>
+              <p>Despite its renown in Japan, <em>Princess Yonaga and Mimio</em> remains little known to English-language readers. This Crimson Thread Press edition is translated directly from the Japanese text preserved by Aozora Bunko, Japan's public-domain digital library, and is accompanied by brief cultural notes and an afterword.</p>
             </details>
             <div class="spec-line">
               <span class="spec-item">EPUB 3.0 Annotated Edition</span>
@@ -1002,11 +1046,15 @@
         <span>&#8226;</span>
         <a href="https://sorinlit.gumroad.com" target="_blank" rel="noopener">חנות Gumroad הרשמית</a>
         <span>&#8226;</span>
+        <a href="https://simania.co.il/bookdetails.php?item_id=1029440" target="_blank" rel="noopener">סימניה</a>
+        <span>&#8226;</span>
         <a href="samples/ten-nights-he.html">פרק ראשון: עשרה לילות של חלומות</a>
         <span>&#8226;</span>
         <a href="samples/under-the-cherry-blossoms-he.html">טעימה ומבוא: תחת פריחת עצי הדובדבן</a>
         <span>&#8226;</span>
         <a href="samples/princess-yonaga-en.html" lang="en" dir="ltr">Sample: Princess Yonaga and Mimio (EN)</a>
+        <span>&#8226;</span>
+        <a data-set-lang="en" href="en/" hreflang="en" lang="en" dir="ltr">English Version</a>
       </div>
       <div>&copy; 2026 הוצאת חוט הארגמן (Crimson Thread Press) &#8226; תרגום מיפנית: ג'קי סורין</div>
     </div>
@@ -1014,9 +1062,27 @@
 
   <script>
     const root = document.documentElement;
+    try {
+      const savedTheme = localStorage.getItem("ctp_theme");
+      if (savedTheme === "washi" || savedTheme === "lacquer") {
+        root.setAttribute("data-theme", savedTheme);
+      }
+    } catch (e) {}
+
     document.getElementById("themeToggle").addEventListener("click", () => {
       const next = root.getAttribute("data-theme") === "lacquer" ? "washi" : "lacquer";
       root.setAttribute("data-theme", next);
+      try { localStorage.setItem("ctp_theme", next); } catch (e) {}
+    });
+
+    document.querySelectorAll("[data-set-lang='en']").forEach(el => {
+      el.addEventListener("click", e => {
+        try { localStorage.setItem("ctp_lang", "en"); } catch (err) {}
+        if (location.protocol === "file:") {
+          e.preventDefault();
+          location.href = "en/index.html";
+        }
+      });
     });
   </script>
 </body>
