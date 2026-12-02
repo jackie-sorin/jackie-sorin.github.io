@@ -6,6 +6,7 @@
 <title>Introduction &amp; Opening Sample • Princess Yonaga and Mimio • Ango Sakaguchi | Crimson Thread Press</title>
 <meta name="description" content="Introduction and opening scene from 'Princess Yonaga and Mimio' by Ango Sakaguchi, translated directly from the Japanese by Jackie Sorin (Crimson Thread Press). Annotated English edition coming soon on Amazon Kindle (Ex-US)."/>
 <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&family=Noto+Serif+JP:wght@400;600;700&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem("ctp_theme");if(t==="lacquer"||t==="night")document.documentElement.setAttribute("data-theme","night");else if(t==="washi"||t==="sepia")document.documentElement.setAttribute("data-theme","sepia");}catch(e){}</script>
 <style>
   :root, [data-theme="sepia"] { --bg:#F6F0E4; --card:#FDFBF6; --txt:#211C19; --muted:#6D5C4F; --acc:#9E1F32; --acc-soft:rgba(158,31,50,0.08); --brd:#DFD2BC; }
   [data-theme="night"] { --bg:#131215; --card:#1C1A1F; --txt:#E5DED4; --muted:#9E9589; --acc:#E25B6D; --acc-soft:rgba(226,91,109,0.12); --brd:#2E2B33; }
@@ -128,7 +129,9 @@
 const NOTES = {"1": {"term": "Hida and Its Master Woodcarvers", "text": "Hida (modern-day northern Gifu Prefecture) is a rugged, densely forested alpine region in central Japan. From the ancient Nara period onward, its famed carpenters and sculptors (Hida no Takumi) were revered nationwide for building imperial palaces and temples."}, "2": {"term": "Mount Norikura", "text": "Mount Norikura is a broad, multi-peaked volcano rising to 3,026 meters (9,928 feet) in the Hida Mountains, Japan's Northern Alps. It is the mountain Mimio sees rising behind Princess Yonaga at their first meeting, and it stays with him long afterward."}, "3": {"term": "The Names Mimio and Yonaga", "text": "Mimio is written with the characters for 'ear' and 'man' ('Ear-Man'), a name that never lets him forget his towering ears. Yonaga ('Long Night') is the name of the Lord's house, so the Princess is, in effect, the daughter of the house of the Long Night."}};
 document.getElementById("themeBtn").onclick = () => {
   const cur = document.documentElement.getAttribute("data-theme");
-  document.documentElement.setAttribute("data-theme", cur === "sepia" ? "night" : "sepia");
+  const next = cur === "sepia" ? "night" : "sepia";
+  document.documentElement.setAttribute("data-theme", next);
+  try { localStorage.setItem("ctp_theme", next === "night" ? "lacquer" : "washi"); } catch (e) {}
 };
 document.addEventListener("click", e => {
   const a = e.target.closest("[data-fn]");

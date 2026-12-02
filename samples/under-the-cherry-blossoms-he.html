@@ -6,6 +6,7 @@
 <title>מבוא וטעימת קריאה • תחת פריחת עצי הדובדבן • אנגו סאקאגוצ&#x27;י | הוצאת חוט הארגמן</title>
 <meta name="description" content="מבוא וטעימת פתיחה מתוך 'תחת פריחת עצי הדובדבן' מאת אנגו סאקאגוצ&#x27;י בתרגום ישיר מיפנית מאת ג&#x27;קי סורין (הוצאת חוט הארגמן). התרגום המוער הושלם ובקרוב בחנויות הספרים הדיגיטליים בישראל."/>
 <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Heebo:wght@400;500;600;700&family=Noto+Serif+JP:wght@400;600;700&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem("ctp_theme");if(t==="lacquer"||t==="night")document.documentElement.setAttribute("data-theme","night");else if(t==="washi"||t==="sepia")document.documentElement.setAttribute("data-theme","sepia");}catch(e){}</script>
 <style>
   :root, [data-theme="sepia"] { --bg:#F6F0E4; --card:#FDFBF6; --txt:#211C19; --muted:#6D5C4F; --acc:#9E1F32; --acc-soft:rgba(158,31,50,0.08); --brd:#DFD2BC; }
   [data-theme="night"] { --bg:#131215; --card:#1C1A1F; --txt:#E5DED4; --muted:#9E9589; --acc:#E25B6D; --acc-soft:rgba(226,91,109,0.12); --brd:#2E2B33; }
@@ -126,7 +127,9 @@
 const NOTES = {"1": {"term": "דנגו ומנהגי הפריחה של אדו", "text": "כופתאות אורז עגולות על שיפוד, הנמכרות לצד סאקה בדוכני הרחוב. רק מתקופת אדו במאה השבע־עשרה הפכה פריחת הדובדבן לבילוי עליז ורועש, בניגוד גמור לאימת היער הקדום."}, "2": {"term": "סאקוראגאווה ורגלי נחש", "text": "האם התועה תחת העצים מזכירה את מחזה הנו הקלאסי סאקוראגאווה, נהר הדובדבן, שסופו איחוד משמח עם בנה. סאקאגוצ'י הורג אותה בטירוף וקורץ בהערה המוסגרת אל הניב דאסוקו, רגלי נחש, כלומר תוספת מיותרת ליצירה שלמה."}, "3": {"term": "מעבר סוזוקה", "text": "מעבר הרים תלול ומיוער בגבול מחוזות מיאה ושיגה, על הדרך הראשית שחיברה בין הבירה קיוטו למזרח יפן. בימי הביניים יצא למעבר שם אפל כמאורה לשודדי דרכים ולמעשיות שדים."}};
 document.getElementById("themeBtn").onclick = () => {
   const cur = document.documentElement.getAttribute("data-theme");
-  document.documentElement.setAttribute("data-theme", cur === "sepia" ? "night" : "sepia");
+  const next = cur === "sepia" ? "night" : "sepia";
+  document.documentElement.setAttribute("data-theme", next);
+  try { localStorage.setItem("ctp_theme", next === "night" ? "lacquer" : "washi"); } catch (e) {}
 };
 document.addEventListener("click", e => {
   const a = e.target.closest("[data-fn]");
