@@ -182,7 +182,7 @@
     }
 
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
     section[id], footer[id] { scroll-margin-top: 84px; }
 
     body {
@@ -300,6 +300,8 @@
       background: rgba(213, 183, 126, 0.18);
       border-color: var(--gold);
     }
+    .theme-label-short { display: none; }
+    .bidi-keep { unicode-bidi: isolate; white-space: nowrap; }
 
     /* Hero */
     .hero {
@@ -819,9 +821,21 @@
       .grid-3 { grid-template-columns: 1fr; }
     }
     @media (max-width: 680px) {
+      .topbar-inner { padding: 10px 14px; gap: 8px; }
+      .brand { gap: 9px; min-width: 0; flex-shrink: 1; }
+      .brand svg { width: 34px; height: 34px; flex-shrink: 0; }
+      .brand-title { font-size: 16px; white-space: nowrap; }
+      .brand-sub { display: none; }
+      .topbar-actions { gap: 6px; }
+      .lang-btn, .theme-btn { padding: 6px 10px; font-size: 12px; }
+      .theme-label-full { display: none; }
+      .theme-label-short { display: inline; }
       .hero { padding: 62px 0 50px; }
+      .hero-latin { font-size: 11px; letter-spacing: 0.12em; }
       .colophon-card, .contact-card { padding: 30px 22px; }
       .spec-item { border-right: none; padding-right: 0; margin-right: 0; width: 100%; }
+      .footer-links { gap: 10px 16px; }
+      .footer-sep { display: none; }
     }
   </style>
 </head>
@@ -854,7 +868,7 @@
       </nav>
       <div class="topbar-actions">
         <a class="lang-btn" id="langSwitch" data-set-lang="he" href="../?lang=he" hreflang="he" lang="he" aria-label="מעבר לגרסה העברית">עברית</a>
-        <button class="theme-btn" id="themeToggle" type="button">Washi Paper / Dark Lacquer</button>
+        <button class="theme-btn" id="themeToggle" type="button"><span class="theme-label-full">Washi Paper / Dark Lacquer</span><span class="theme-label-short">Theme</span></button>
       </div>
     </div>
   </header>
@@ -1070,7 +1084,7 @@
             </svg>
           </div>
           <p>
-            <strong>Crimson Thread Press (הוצאת חוט הארגמן)</strong> is an independent digital publishing imprint devoted to Japanese literature from the late nineteenth and mid-twentieth centuries—focusing on short novellas and neglected masterworks presented in carefully annotated editions.
+            <strong>Crimson Thread Press <bdi class="bidi-keep" dir="rtl">(הוצאת חוט הארגמן)</bdi></strong> is an independent digital publishing imprint devoted to Japanese literature from the late nineteenth and mid-twentieth centuries—focusing on short novellas and neglected masterworks presented in carefully annotated editions.
           </p>
           <p>
             Translations, cultural notes, and afterwords are crafted by <strong>Jackie Sorin</strong>, guided by fidelity to the sensory restraint of the Japanese original and natural literary cadence.
@@ -1106,16 +1120,16 @@
     <div class="container">
       <div class="footer-links">
         <a href="mailto:jackie.sorin.lit@gmail.com">jackie.sorin.lit@gmail.com</a>
-        <span>&#8226;</span>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
         <a href="https://sorinlit.gumroad.com" target="_blank" rel="noopener">Official Gumroad Store</a>
-        <span>&#8226;</span>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
         <a href="https://simania.co.il/bookdetails.php?item_id=1029440" target="_blank" rel="noopener">Simania (Ten Nights of Dreams)</a>
-        <span>&#8226;</span>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
         <a href="../samples/princess-yonaga-en.html">Sample: Princess Yonaga and Mimio</a>
-        <span>&#8226;</span>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
         <a data-set-lang="he" href="../?lang=he" hreflang="he" lang="he">עברית (Hebrew Site)</a>
       </div>
-      <div>&copy; 2026 Crimson Thread Press (הוצאת חוט הארגמן) &#8226; Translated from Japanese by Jackie Sorin</div>
+      <div>&copy; 2026 Crimson Thread Press <bdi class="bidi-keep" dir="rtl">(הוצאת חוט הארגמן)</bdi> <span class="footer-sep" aria-hidden="true">&#8226;</span> <span style="display:inline-block">Translated from Japanese by Jackie Sorin</span></div>
     </div>
   </footer>
 

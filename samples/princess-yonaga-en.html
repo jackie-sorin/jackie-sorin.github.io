@@ -42,13 +42,22 @@
   .cta-btn { text-decoration:none; padding:11px 20px; border-radius:8px; border:1px solid var(--acc); color:var(--acc); font-weight:700; font-size:14.5px; }
   .cta-main { background:var(--acc); color:#fff; }
   .fn-toast { position:fixed; bottom:20px; left:50%; transform:translateX(-50%); max-width:540px; width:calc(100vw - 32px); background:var(--card); border:1px solid var(--acc); border-left:4px solid var(--acc); padding:14px 18px; border-radius:10px; box-shadow:0 12px 32px rgba(0,0,0,0.24); font-family:'Inter',system-ui,sans-serif; font-size:14.5px; display:none; z-index:50; }
-  @media (max-width:640px) { .hero { flex-direction:column; text-align:center; } .foreword-card { padding:22px 18px; } }
+  @media (max-width:640px) {
+    .bar { padding:8px 14px; font-size:13px; flex-wrap:nowrap; }
+    .bar-imprint { display:none; }
+    .btn { padding:5px 10px; font-size:12.5px; white-space:nowrap; }
+    main { padding:24px 16px 76px; }
+    .hero { flex-direction:column; text-align:center; padding:24px 18px; gap:18px; }
+    .hero-head-row { flex-direction:column; align-items:center !important; text-align:center; }
+    .hero-head-row .hanko-svg { width:42px; height:42px; order:-1; }
+    .foreword-card { padding:22px 18px; }
+  }
 </style>
 </head>
 <body>
 <header class="bar">
   <div style="display:flex;align-items:center;gap:10px">
-    <a href="../en/" style="color:var(--acc);text-decoration:none;font-weight:700">&#8592; Back to Crimson Thread Press</a> <span style="opacity:0.45">&#8226;</span> <strong>Crimson Thread Press</strong>
+    <a href="../en/" style="color:var(--acc);text-decoration:none;font-weight:700">&#8592; Back to Crimson Thread Press</a> <span class="bar-imprint"><span style="opacity:0.45">&#8226;</span> <strong>Crimson Thread Press</strong></span>
   </div>
   <div style="display:flex;gap:8px">
     <button class="btn" id="themeBtn">Night / Paper</button>
@@ -58,7 +67,7 @@
   <section class="hero">
     <img class="cover-thumb" src="../assets/cover-princess-yonaga-en.jpg" alt="Cover of Princess Yonaga and Mimio by Ango Sakaguchi"/>
     <div class="hero-txt" style="flex:1">
-      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px">
+      <div class="hero-head-row" style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px">
         <div>
           <span class="wip-pill">Book #2 • Annotated English Edition • Coming Soon (Kindle Ex-US)</span>
           <div class="ser">Short Classics from Japan</div>

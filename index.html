@@ -206,7 +206,7 @@
     }
 
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
     section[id], footer[id] { scroll-margin-top: 84px; }
 
     body {
@@ -325,6 +325,8 @@
       background: rgba(213, 183, 126, 0.18);
       border-color: var(--gold);
     }
+    .theme-label-short { display: none; }
+    .bidi-keep { unicode-bidi: isolate; white-space: nowrap; }
 
     /* Hero */
     .hero {
@@ -865,10 +867,22 @@
       .grid-3 { grid-template-columns: 1fr; }
     }
     @media (max-width: 680px) {
+      .topbar-inner { padding: 10px 14px; gap: 8px; }
+      .brand { gap: 9px; min-width: 0; flex-shrink: 1; }
+      .brand svg { width: 34px; height: 34px; flex-shrink: 0; }
+      .brand-title { font-size: 16.5px; white-space: nowrap; }
+      .brand-sub { display: none; }
+      .topbar-actions { gap: 6px; }
+      .lang-btn, .theme-btn { padding: 6px 10px; font-size: 12px; }
+      .theme-label-full { display: none; }
+      .theme-label-short { display: inline; }
       .hero { padding: 62px 0 50px; }
+      .hero-latin { font-size: 11px; letter-spacing: 0.12em; }
       .colophon-card, .contact-card { padding: 30px 22px; }
       .spec-item { border-left: none; padding-left: 0; margin-left: 0; width: 100%; }
       .book-info-ltr .spec-item { border-right: none; padding-right: 0; margin-right: 0; }
+      .footer-links { gap: 10px 16px; }
+      .footer-sep { display: none; }
     }
   </style>
 </head>
@@ -900,7 +914,7 @@
       </nav>
       <div class="topbar-actions">
         <a class="lang-btn" id="langSwitch" data-set-lang="en" href="en/" hreflang="en" lang="en" aria-label="Switch to English version">EN</a>
-        <button class="theme-btn" id="themeToggle" type="button">נייר יפני / לכה כהה</button>
+        <button class="theme-btn" id="themeToggle" type="button"><span class="theme-label-full">נייר יפני / לכה כהה</span><span class="theme-label-short">לילה/נייר</span></button>
       </div>
     </div>
   </header>
@@ -1124,7 +1138,7 @@
             </svg>
           </div>
           <p>
-            <strong>הוצאת חוט הארגמן (Crimson Thread Press)</strong> היא בית הוצאה דיגיטלי עצמאי שהוקם מתוך אהבה לספרות היפנית של מפנה המאות ה־19 וה־20. ההוצאה מתמקדת בנובלות קצרות ובאסופות סיפורים שטרם ראו אור בעברית במהדורות מוערות ומוקפדות.
+            <strong>הוצאת חוט הארגמן <bdi class="bidi-keep" dir="ltr">(Crimson Thread Press)</bdi></strong> היא בית הוצאה דיגיטלי עצמאי שהוקם מתוך אהבה לספרות היפנית של מפנה המאות ה־19 וה־20. ההוצאה מתמקדת בנובלות קצרות ובאסופות סיפורים שטרם ראו אור בעברית במהדורות מוערות ומוקפדות.
           </p>
           <p>
             מאחורי התרגום, הערות התרבות ואחרית הדבר: <strong>ג'קי סורין (Jackie Sorin)</strong> – מתוך גישה של נאמנות לאיפוק החושי של הטקסט היפני וצלצולה הטבעי של העברית הספרותית.
@@ -1160,22 +1174,22 @@
     <div class="container">
       <div class="footer-links">
         <a href="mailto:jackie.sorin.lit@gmail.com">jackie.sorin.lit@gmail.com</a>
-        <span>&#8226;</span>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
         <a href="https://sorinlit.gumroad.com" target="_blank" rel="noopener">חנות Gumroad הרשמית</a>
-        <span>&#8226;</span>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
         <a href="https://simania.co.il/bookdetails.php?item_id=1029440" target="_blank" rel="noopener">סימניה</a>
-        <span>&#8226;</span>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
         <a href="samples/ten-nights-he.html">פרק ראשון: עשרה לילות של חלומות</a>
-        <span>&#8226;</span>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
         <a href="samples/under-the-cherry-blossoms-he.html">טעימה ומבוא: תחת פריחת עצי הדובדבן</a>
-        <span>&#8226;</span>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
         <a href="samples/moon-over-the-mountain-he.html">קריאה מלאה: ירח מעל ההר</a>
-        <span>&#8226;</span>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
         <a href="samples/princess-yonaga-en.html" lang="en" dir="ltr">Sample: Princess Yonaga and Mimio (EN)</a>
-        <span>&#8226;</span>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
         <a data-set-lang="en" href="en/" hreflang="en" lang="en" dir="ltr">English Version</a>
       </div>
-      <div>&copy; 2026 הוצאת חוט הארגמן (Crimson Thread Press) &#8226; תרגום מיפנית: ג'קי סורין</div>
+      <div>&copy; 2026 הוצאת חוט הארגמן <bdi class="bidi-keep" dir="ltr">(Crimson Thread Press)</bdi> <span class="footer-sep" aria-hidden="true">&#8226;</span> <span style="display:inline-block">תרגום מיפנית: ג'קי סורין</span></div>
     </div>
   </footer>
 
