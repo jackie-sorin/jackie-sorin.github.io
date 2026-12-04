@@ -644,6 +644,119 @@
     }
     .upcoming-band strong { color: var(--gold); }
 
+    /* Translation Workshop (Works in Progress + Voting) */
+    .workshop-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+    .workshop-grid-single {
+      grid-template-columns: 1fr;
+      max-width: 680px;
+    }
+    .workshop-card {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--gold-dim);
+      border-top: 3px solid var(--crimson);
+      border-radius: 12px;
+      padding: 26px 26px 22px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .stage-pill {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--gold);
+      background: var(--gold-faint);
+      border: 1px solid var(--gold-dim);
+      padding: 3px 11px;
+      border-radius: 999px;
+    }
+    .workshop-card h3 {
+      margin: 2px 0 0;
+      font-size: 1.52rem;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+    .workshop-sub {
+      font-size: 14px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .workshop-meta {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .workshop-pitch {
+      margin: 4px 0 6px;
+      font-size: 15px;
+      line-height: 1.68;
+      color: var(--ink);
+      flex: 1;
+    }
+    .workshop-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--gold-dim);
+    }
+    .vote-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: var(--gold-faint);
+      color: var(--gold);
+      border: 1px solid var(--gold-dim);
+      padding: 9px 16px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.16s ease, background-color 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease, color 0.16s ease;
+    }
+    .vote-btn:hover:not(:disabled) {
+      transform: translateY(-1px);
+      border-color: var(--gold);
+      background: rgba(213, 183, 126, 0.18);
+    }
+    .vote-btn.is-voted {
+      background: linear-gradient(135deg, var(--crimson) 0%, var(--crimson-deep) 100%);
+      color: var(--btn-ink);
+      border-color: rgba(213, 183, 126, 0.48);
+      box-shadow: 0 8px 20px var(--crimson-glow);
+    }
+    .vote-btn.is-voted:hover:not(:disabled) { border-color: var(--gold); }
+    .vote-btn:disabled { opacity: 0.68; cursor: wait; }
+    .vote-heart { font-size: 15px; line-height: 1; }
+    .vote-count {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 24px;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.22);
+      font-size: 13px;
+      font-variant-numeric: tabular-nums;
+    }
+    [data-theme="washi"] .vote-btn:not(.is-voted) .vote-count {
+      background: rgba(158, 123, 66, 0.14);
+    }
+    .vote-hint {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
     /* Pull-Quote Interlude */
     .quote-interlude {
       position: relative;
@@ -834,7 +947,7 @@
       .book-info { text-align: center; }
       .wip-notice { text-align: left; }
       .spec-line, .book-cta-row { justify-content: center; }
-      .grid-3 { grid-template-columns: 1fr; }
+      .grid-3, .workshop-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 680px) {
       .topbar-inner { padding: 10px 14px; gap: 8px; }
@@ -849,6 +962,7 @@
       .hero { padding: 62px 0 50px; }
       .hero-latin { font-size: 11px; letter-spacing: 0.12em; }
       .colophon-card, .contact-card { padding: 30px 22px; }
+      .workshop-card { padding: 22px 18px 18px; }
       .spec-item { border-right: none; padding-right: 0; margin-right: 0; width: 100%; }
       .footer-links { gap: 10px 16px; }
       .footer-sep { display: none; }
@@ -878,6 +992,7 @@
       <nav class="nav-links" aria-label="Main navigation">
         <a href="#catalog">Catalog</a>
         <a href="#hebrew-editions">Hebrew</a>
+        <a href="#workshop">In Progress</a>
         <a href="#craft">Craft</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
@@ -1054,6 +1169,38 @@
       </div>
     </section>
 
+    <section id="workshop" style="padding-top: 8px;">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">In the Translation Workshop</div>
+          <h2>Works in Progress — Help Us Prioritize</h2>
+          <p>Vote for the upcoming edition you want to read first. One click, anonymous, no account needed.</p>
+        </div>
+
+        <div class="workshop-grid workshop-grid-single">
+          <article class="workshop-card" data-project-card="daibosatsu-toge-en">
+            <span class="stage-pill">In Progress • Translation &amp; Editing</span>
+            <h3>The Great Bodhisattva Pass — Book I</h3>
+            <div class="workshop-sub">Scroll of the Kōgen Ittō-ryū • Daibosatsu Tōge</div>
+            <div class="workshop-meta">
+              Kaizan Nakazato (<span class="jp-tag" lang="ja">大菩薩峠</span>, 1913) • Annotated English Edition
+            </div>
+            <p class="workshop-pitch">
+              Japan's monumental samurai epic following the haunted swordsman Ryūnosuke Tsukue from the misty heights of Daibosatsu Pass into the shadowed streets of late-Edo Japan, translated directly from the Japanese.
+            </p>
+            <div class="workshop-foot">
+              <button class="vote-btn" type="button" data-project="daibosatsu-toge-en" aria-pressed="false">
+                <span class="vote-heart" aria-hidden="true">&#9829;</span>
+                <span class="vote-label">I'd read this</span>
+                <span class="vote-count" data-count-for="daibosatsu-toge-en">0</span>
+              </button>
+              <span class="vote-hint" data-hint-for="daibosatsu-toge-en"></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <div class="quote-interlude">
       <div class="container">
         <div class="quote-jp-bg" lang="ja" aria-hidden="true">夜 長 姫 と 耳 男</div>
@@ -1208,6 +1355,87 @@
           document.body.removeChild(ta);
           done();
         }
+      });
+    }
+
+    const VOTES_API = "https://votes.crimson-thread.workers.dev";
+    const voteButtons = Array.from(document.querySelectorAll(".vote-btn[data-project]"));
+    if (voteButtons.length) {
+      const readLocalVotes = () => {
+        try {
+          const parsed = JSON.parse(localStorage.getItem("ctp_votes") || "[]");
+          return new Set(Array.isArray(parsed) ? parsed : []);
+        } catch (e) {
+          return new Set();
+        }
+      };
+      const writeLocalVotes = (set) => {
+        try { localStorage.setItem("ctp_votes", JSON.stringify(Array.from(set))); } catch (e) {}
+      };
+      const applyButtonState = (btn, count, isVoted, hintText) => {
+        const pid = btn.getAttribute("data-project");
+        const countEl = btn.querySelector("[data-count-for]");
+        const labelEl = btn.querySelector(".vote-label");
+        const hintEl = document.querySelector(`[data-hint-for="${pid}"]`);
+        if (typeof count === "number" && countEl) countEl.textContent = String(count);
+        btn.classList.toggle("is-voted", !!isVoted);
+        btn.setAttribute("aria-pressed", isVoted ? "true" : "false");
+        if (labelEl) labelEl.textContent = isVoted ? "Waiting for this" : "I'd read this";
+        if (hintEl && hintText !== undefined) hintEl.textContent = hintText;
+      };
+
+      const initialLocal = readLocalVotes();
+      voteButtons.forEach((btn) => {
+        const pid = btn.getAttribute("data-project");
+        applyButtonState(btn, undefined, initialLocal.has(pid));
+      });
+
+      fetch(`${VOTES_API}/votes`, { method: "GET" })
+        .then((res) => (res.ok ? res.json() : Promise.reject(new Error(`HTTP ${res.status}`))))
+        .then((data) => {
+          const serverVoted = new Set(Array.isArray(data.voted) ? data.voted : []);
+          const localSet = readLocalVotes();
+          const counts = data.counts || {};
+          voteButtons.forEach((btn) => {
+            const pid = btn.getAttribute("data-project");
+            const voted = serverVoted.has(pid) || localSet.has(pid);
+            if (voted) localSet.add(pid);
+            applyButtonState(btn, Number(counts[pid] ?? 0), voted, serverVoted.has(pid) ? "Vote recorded — click again to undo" : "");
+          });
+          writeLocalVotes(localSet);
+        })
+        .catch(() => {});
+
+      voteButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const pid = btn.getAttribute("data-project");
+          btn.disabled = true;
+          fetch(`${VOTES_API}/vote`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ project: pid }),
+          })
+            .then((res) => (res.ok ? res.json() : Promise.reject(new Error(`HTTP ${res.status}`))))
+            .then((data) => {
+              const localSet = readLocalVotes();
+              if (data.voted) localSet.add(pid);
+              else localSet.delete(pid);
+              writeLocalVotes(localSet);
+              applyButtonState(
+                btn,
+                Number(data.count ?? 0),
+                !!data.voted,
+                data.voted ? "Vote recorded — click again to undo" : "Vote removed"
+              );
+            })
+            .catch(() => {
+              const hintEl = document.querySelector(`[data-hint-for="${pid}"]`);
+              if (hintEl) hintEl.textContent = "Could not save right now — please try again";
+            })
+            .finally(() => {
+              btn.disabled = false;
+            });
+        });
       });
     }
   </script>
