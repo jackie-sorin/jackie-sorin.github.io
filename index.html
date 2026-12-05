@@ -729,6 +729,49 @@
       line-height: 1.22;
       color: var(--ink);
     }
+    .workshop-head-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .workshop-cover {
+      width: 78px;
+      flex-shrink: 0;
+      border-radius: 6px;
+      border: 1px solid var(--gold-dim);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+      display: block;
+    }
+    .workshop-head-txt {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .workshop-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .workshop-sample-link {
+      display: inline-flex;
+      align-items: center;
+      padding: 9px 15px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      background: linear-gradient(135deg, var(--crimson) 0%, var(--crimson-deep) 100%);
+      color: var(--btn-ink);
+      border: 1px solid rgba(213, 183, 126, 0.35);
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+    .workshop-sample-link:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px var(--crimson-glow);
+    }
     .workshop-sub {
       font-size: 14px;
       color: var(--muted);
@@ -1005,6 +1048,7 @@
       .hero-latin { font-size: 11px; letter-spacing: 0.12em; }
       .colophon-card, .contact-card { padding: 30px 22px; }
       .workshop-card { padding: 22px 18px 18px; }
+      .workshop-cover { width: 68px; }
       .spec-item { border-left: none; padding-left: 0; margin-left: 0; width: 100%; }
       .book-info-ltr .spec-item { border-right: none; padding-right: 0; margin-right: 0; }
       .footer-links { gap: 10px 16px; }
@@ -1227,21 +1271,31 @@
 
         <div class="workshop-grid">
           <article class="workshop-card" data-project-card="daibosatsu-toge-he">
-            <span class="stage-pill">בעבודה • תרגום ועריכה</span>
-            <h3>מעבר הבודהיסטווה הגדול — ספר א׳</h3>
-            <div class="workshop-sub">מגילת קוגן איטו־ריו • דאיבוסאצו</div>
-            <div class="workshop-meta">
-              קאיזאן נאקאזאטו (<span class="jp-tag" lang="ja">大菩薩峠</span>, 1913) • מהדורה עברית מוערת
+            <div class="workshop-head-row">
+              <a href="samples/daibosatsu-toge-01-he.html" aria-label="קריאת פרקים א׳–ג׳ מתוך מעבר הבודהיסטווה הגדול — ספר א׳">
+                <img class="workshop-cover" src="assets/cover-daibosatsu-toge-01-he.jpg" alt="כריכת הספר מגילת קוגן איטו־ריו — מעבר הבודהיסטווה הגדול ספר א׳ מאת קאיזאן נאקאזאטו" loading="lazy" />
+              </a>
+              <div class="workshop-head-txt">
+                <span class="stage-pill">בעבודה • פרקים א׳–ג׳ לקריאה</span>
+                <h3>מעבר הבודהיסטווה הגדול — ספר א׳</h3>
+                <div class="workshop-sub">מגילת קוגן איטו־ריו • דאיבוסאצו</div>
+                <div class="workshop-meta">
+                  קאיזאן נאקאזאטו (<span class="jp-tag" lang="ja">大菩薩峠</span>, 1913) • מהדורה עברית מוערת ומאוירת
+                </div>
+              </div>
             </div>
             <p class="workshop-pitch">
               אפוס הסמוראים הגדול של יפן המודרנית: ריונוסוקה צוקואה, סייף קודר וחסר־מנוח שחרבו קוצרת שתיקה ממעבר דאיבוסאצו ועד אדו, בתרגום ישיר ראשון לעברית.
             </p>
             <div class="workshop-foot">
-              <button class="vote-btn" type="button" data-project="daibosatsu-toge-he" aria-pressed="false">
-                <span class="vote-heart" aria-hidden="true">&#9829;</span>
-                <span class="vote-label">מעניין אותי</span>
-                <span class="vote-count" data-count-for="daibosatsu-toge-he">0</span>
-              </button>
+              <div class="workshop-actions">
+                <a class="workshop-sample-link" href="samples/daibosatsu-toge-01-he.html">קריאת פרקים א׳–ג׳</a>
+                <button class="vote-btn" type="button" data-project="daibosatsu-toge-he" aria-pressed="false">
+                  <span class="vote-heart" aria-hidden="true">&#9829;</span>
+                  <span class="vote-label">מעניין אותי</span>
+                  <span class="vote-count" data-count-for="daibosatsu-toge-he">0</span>
+                </button>
+              </div>
               <span class="vote-hint" data-hint-for="daibosatsu-toge-he"></span>
             </div>
           </article>
@@ -1368,6 +1422,8 @@
         <a href="samples/under-the-cherry-blossoms-he.html">טעימה ומבוא: תחת פריחת עצי הדובדבן</a>
         <span class="footer-sep" aria-hidden="true">&#8226;</span>
         <a href="samples/moon-over-the-mountain-he.html">קריאה מלאה: ירח מעל ההר</a>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
+        <a href="samples/daibosatsu-toge-01-he.html">טעימה מסדנת התרגום: מעבר הבודהיסטווה הגדול</a>
         <span class="footer-sep" aria-hidden="true">&#8226;</span>
         <a href="samples/princess-yonaga-en.html" lang="en" dir="ltr">Sample: Princess Yonaga and Mimio (EN)</a>
         <span class="footer-sep" aria-hidden="true">&#8226;</span>

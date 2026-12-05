@@ -684,6 +684,49 @@
       line-height: 1.2;
       color: var(--ink);
     }
+    .workshop-head-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .workshop-cover {
+      width: 78px;
+      flex-shrink: 0;
+      border-radius: 6px;
+      border: 1px solid var(--gold-dim);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+      display: block;
+    }
+    .workshop-head-txt {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .workshop-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .workshop-sample-link {
+      display: inline-flex;
+      align-items: center;
+      padding: 9px 15px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      background: linear-gradient(135deg, var(--crimson) 0%, var(--crimson-deep) 100%);
+      color: var(--btn-ink);
+      border: 1px solid rgba(213, 183, 126, 0.35);
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+    .workshop-sample-link:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px var(--crimson-glow);
+    }
     .workshop-sub {
       font-size: 14px;
       color: var(--muted);
@@ -963,6 +1006,7 @@
       .hero-latin { font-size: 11px; letter-spacing: 0.12em; }
       .colophon-card, .contact-card { padding: 30px 22px; }
       .workshop-card { padding: 22px 18px 18px; }
+      .workshop-cover { width: 68px; }
       .spec-item { border-right: none; padding-right: 0; margin-right: 0; width: 100%; }
       .footer-links { gap: 10px 16px; }
       .footer-sep { display: none; }
@@ -1179,21 +1223,31 @@
 
         <div class="workshop-grid workshop-grid-single">
           <article class="workshop-card" data-project-card="daibosatsu-toge-en">
-            <span class="stage-pill">In Progress • Translation &amp; Editing</span>
-            <h3>The Great Bodhisattva Pass — Book I</h3>
-            <div class="workshop-sub">Scroll of the Kōgen Ittō-ryū • Daibosatsu Tōge</div>
-            <div class="workshop-meta">
-              Kaizan Nakazato (<span class="jp-tag" lang="ja">大菩薩峠</span>, 1913) • Annotated English Edition
+            <div class="workshop-head-row">
+              <a href="../samples/daibosatsu-toge-01-en.html" aria-label="Read Chapters I–III of The Great Bodhisattva Pass — Book I">
+                <img class="workshop-cover" src="../assets/cover-daibosatsu-toge-01-en.jpg" alt="Cover of The Great Bodhisattva Pass Book I — Scroll of the Kōgen Ittō-ryū by Kaizan Nakazato" loading="lazy" />
+              </a>
+              <div class="workshop-head-txt">
+                <span class="stage-pill">In Progress • Chapters I–III Preview</span>
+                <h3>The Great Bodhisattva Pass — Book I</h3>
+                <div class="workshop-sub">Scroll of the Kōgen Ittō-ryū • Daibosatsu Tōge</div>
+                <div class="workshop-meta">
+                  Kaizan Nakazato (<span class="jp-tag" lang="ja">大菩薩峠</span>, 1913) • Annotated &amp; Illustrated English Edition
+                </div>
+              </div>
             </div>
             <p class="workshop-pitch">
               Japan's monumental samurai epic following the haunted swordsman Ryūnosuke Tsukue from the misty heights of Daibosatsu Pass into the shadowed streets of late-Edo Japan, translated directly from the Japanese.
             </p>
             <div class="workshop-foot">
-              <button class="vote-btn" type="button" data-project="daibosatsu-toge-en" aria-pressed="false">
-                <span class="vote-heart" aria-hidden="true">&#9829;</span>
-                <span class="vote-label">I'd read this</span>
-                <span class="vote-count" data-count-for="daibosatsu-toge-en">0</span>
-              </button>
+              <div class="workshop-actions">
+                <a class="workshop-sample-link" href="../samples/daibosatsu-toge-01-en.html">Read Chapters I–III</a>
+                <button class="vote-btn" type="button" data-project="daibosatsu-toge-en" aria-pressed="false">
+                  <span class="vote-heart" aria-hidden="true">&#9829;</span>
+                  <span class="vote-label">I'd read this</span>
+                  <span class="vote-count" data-count-for="daibosatsu-toge-en">0</span>
+                </button>
+              </div>
               <span class="vote-hint" data-hint-for="daibosatsu-toge-en"></span>
             </div>
           </article>
@@ -1296,6 +1350,8 @@
         <a href="https://simania.co.il/bookdetails.php?item_id=1029440" target="_blank" rel="noopener">Simania (Ten Nights of Dreams)</a>
         <span class="footer-sep" aria-hidden="true">&#8226;</span>
         <a href="../samples/princess-yonaga-en.html">Sample: Princess Yonaga and Mimio</a>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
+        <a href="../samples/daibosatsu-toge-01-en.html">Preview: The Great Bodhisattva Pass — Book I</a>
         <span class="footer-sep" aria-hidden="true">&#8226;</span>
         <a data-set-lang="he" href="../?lang=he" hreflang="he" lang="he">עברית (Hebrew Site)</a>
       </div>
