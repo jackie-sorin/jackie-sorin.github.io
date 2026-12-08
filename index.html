@@ -32,15 +32,16 @@
         var params = new URLSearchParams(location.search);
         var qLang = params.get("lang");
         if (qLang === "he") { localStorage.setItem("ctp_lang", "he"); return; }
-        if (qLang === "en") { localStorage.setItem("ctp_lang", "en"); location.replace(enTarget + location.hash); return; }
+        if (qLang === "en") { localStorage.setItem("ctp_lang", "en"); window.__ctpRedirecting = true; location.replace(enTarget + location.hash); return; }
         var saved = localStorage.getItem("ctp_lang");
         if (saved === "he") return;
-        if (saved === "en") { location.replace(enTarget + location.hash); return; }
+        if (saved === "en") { window.__ctpRedirecting = true; location.replace(enTarget + location.hash); return; }
         var tz = (Intl.DateTimeFormat().resolvedOptions().timeZone || "");
         var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
         var isIsraelTz = tz === "Asia/Jerusalem" || tz === "Asia/Tel_Aviv";
         var hasHebrew = langs.some(function (l) { return /^(he|iw)(-|$)/i.test(String(l)); });
         if (!isIsraelTz && !hasHebrew) {
+          window.__ctpRedirecting = true;
           location.replace(enTarget + location.hash);
         }
       } catch (e) {}
@@ -1569,5 +1570,6 @@
       });
     }
   </script>
+  <script src="assets/ctp-track.js" defer></script>
 </body>
 </html>
