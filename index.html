@@ -1,0 +1,3951 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" data-theme="lacquer">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>הוצאת חוט הארגמן | ספרות יפנית וסינית בתרגום ישיר לעברית</title>
+  <meta name="description" content="ספרות יפנית וסינית קלאסית בעברית, בתרגום ישיר מן המקור: ג'קי סורין. פרקים ראשונים פתוחים לקריאה באתר." />
+  <link rel="canonical" href="https://jackie-sorin.github.io/" />
+  <link rel="alternate" hreflang="he" href="https://jackie-sorin.github.io/" />
+  <link rel="alternate" hreflang="en" href="https://jackie-sorin.github.io/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://jackie-sorin.github.io/en/" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jackie-sorin.github.io/" />
+  <meta property="og:locale" content="he_IL" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:site_name" content="הוצאת חוט הארגמן | Crimson Thread Press" />
+  <meta property="og:title" content="הוצאת חוט הארגמן | ספרות יפנית וסינית בתרגום ישיר לעברית" />
+  <meta property="og:description" content="ספרות יפנית וסינית קלאסית בעברית, בתרגום ישיר מן המקור: ג'קי סורין. פרקים ראשונים פתוחים לקריאה באתר." />
+  <meta property="og:image" content="https://jackie-sorin.github.io/assets/og-banner.jpg" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="720" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script>
+    (function () {
+      try {
+        var ua = navigator.userAgent || "";
+        if (/bot|crawl|spider|slurp|bingpreview|facebookexternalhit|whatsapp|twitterbot|linkedinbot|telegrambot|google|lighthouse|headless/i.test(ua)) return;
+        var enTarget = location.protocol === "file:" ? "en/index.html" : "en/";
+        var params = new URLSearchParams(location.search);
+        var qLang = params.get("lang");
+        if (qLang === "he") { localStorage.setItem("ctp_lang", "he"); return; }
+        function goEn() {
+          try { if (document.referrer) sessionStorage.setItem("ctp_ref", document.referrer); } catch (e) {}
+          window.__ctpRedirecting = true;
+          location.replace(enTarget + location.search + location.hash);
+        }
+        if (qLang === "en") { localStorage.setItem("ctp_lang", "en"); goEn(); return; }
+        var saved = localStorage.getItem("ctp_lang");
+        if (saved === "he") return;
+        if (saved === "en") { goEn(); return; }
+        var tz = (Intl.DateTimeFormat().resolvedOptions().timeZone || "");
+        var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+        var isIsraelTz = tz === "Asia/Jerusalem" || tz === "Asia/Tel_Aviv";
+        var hasHebrew = langs.some(function (l) { return /^(he|iw)(-|$)/i.test(String(l)); });
+        if (!isIsraelTz && !hasHebrew) {
+          goEn();
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=David+Libre:wght@400;500;700&family=IBM+Plex+Sans+Hebrew:wght@400;500;600;700&family=Noto+Serif+JP:wght@700&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://jackie-sorin.github.io/#publisher",
+      "name": "Crimson Thread Press",
+      "alternateName": "הוצאת חוט הארגמן",
+      "url": "https://jackie-sorin.github.io/",
+      "logo": "https://jackie-sorin.github.io/assets/hanko_avatar_512.png",
+      "email": "jackie.sorin.lit@gmail.com"
+    },
+    {
+      "@type": "BookSeries",
+      "@id": "https://jackie-sorin.github.io/#series-daibosatsu-he",
+      "name": "מעבר הבודהיסטווה הגדול",
+      "alternateName": "大菩薩峠",
+      "inLanguage": "he",
+      "author": {
+        "@type": "Person",
+        "name": "קאיזאן נאקאזאטו"
+      },
+      "publisher": {
+        "@id": "https://jackie-sorin.github.io/#publisher"
+      }
+    },
+    {
+      "@type": "BookSeries",
+      "@id": "https://jackie-sorin.github.io/#series-daibosatsu-en",
+      "name": "The Great Bodhisattva Pass",
+      "alternateName": "大菩薩峠",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Person",
+        "name": "Kaizan Nakazato"
+      },
+      "publisher": {
+        "@id": "https://jackie-sorin.github.io/#publisher"
+      }
+    },
+    {
+      "@type": "Book",
+      "name": "עשרה לילות של חלומות",
+      "alternateName": "Ten Nights of Dreams",
+      "author": {
+        "@type": "Person",
+        "name": "Natsume Sōseki"
+      },
+      "translator": {
+        "@type": "Person",
+        "name": "ג'קי סורין"
+      },
+      "publisher": {
+        "@id": "https://jackie-sorin.github.io/#publisher"
+      },
+      "inLanguage": "he",
+      "bookFormat": "https://schema.org/EBook",
+      "datePublished": "2026-11-27",
+      "numberOfPages": 30,
+      "image": "https://jackie-sorin.github.io/assets/cover-ten-nights-he.jpg",
+      "url": "https://jackie-sorin.github.io/samples/ten-nights-he.html",
+      "sameAs": [
+        "https://simania.co.il/bookdetails.php?item_id=1029440"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "3.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://sorinlit.gumroad.com/l/ten-nights-he"
+      },
+      "@id": "https://jackie-sorin.github.io/samples/ten-nights-he.html#book"
+    },
+    {
+      "@type": "Book",
+      "name": "תחת פריחת עצי הדובדבן",
+      "alternateName": "In the Forest, Under Cherries in Full Bloom & Princess Yonaga and Mimio",
+      "author": {
+        "@type": "Person",
+        "name": "Ango Sakaguchi"
+      },
+      "translator": {
+        "@type": "Person",
+        "name": "ג'קי סורין"
+      },
+      "publisher": {
+        "@id": "https://jackie-sorin.github.io/#publisher"
+      },
+      "inLanguage": "he",
+      "bookFormat": "https://schema.org/EBook",
+      "image": "https://jackie-sorin.github.io/assets/cover-under-the-cherry-blossoms-he.jpg",
+      "url": "https://jackie-sorin.github.io/samples/under-the-cherry-blossoms-he.html",
+      "@id": "https://jackie-sorin.github.io/samples/under-the-cherry-blossoms-he.html#book"
+    },
+    {
+      "@type": "Book",
+      "name": "ירח מעל ההר",
+      "alternateName": "Moon Over the Mountain (Sangetsuki, Meijinden, Li Ling)",
+      "author": {
+        "@type": "Person",
+        "name": "Atsushi Nakajima"
+      },
+      "translator": {
+        "@type": "Person",
+        "name": "ג'קי סורין"
+      },
+      "publisher": {
+        "@id": "https://jackie-sorin.github.io/#publisher"
+      },
+      "inLanguage": "he",
+      "bookFormat": "https://schema.org/EBook",
+      "datePublished": "2026-12-02",
+      "numberOfPages": 67,
+      "image": "https://jackie-sorin.github.io/assets/cover-moon-over-the-mountain-he.jpg",
+      "url": "https://jackie-sorin.github.io/samples/moon-over-the-mountain-he.html",
+      "offers": {
+        "@type": "Offer",
+        "price": "3.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://sorinlit.gumroad.com/l/moon-over-the-mountain-he"
+      },
+      "@id": "https://jackie-sorin.github.io/samples/moon-over-the-mountain-he.html#book"
+    },
+    {
+      "@type": "Book",
+      "name": "Princess Yonaga and Mimio",
+      "alternateName": "夜長姫と耳男",
+      "author": {
+        "@type": "Person",
+        "name": "Ango Sakaguchi"
+      },
+      "translator": {
+        "@type": "Person",
+        "name": "Jackie Sorin"
+      },
+      "publisher": {
+        "@id": "https://jackie-sorin.github.io/#publisher"
+      },
+      "inLanguage": "en",
+      "bookFormat": "https://schema.org/EBook",
+      "image": "https://jackie-sorin.github.io/assets/cover-princess-yonaga-en.jpg",
+      "url": "https://jackie-sorin.github.io/samples/princess-yonaga-en.html",
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "url": "https://www.amazon.co.uk/dp/B0HTKFDGHD"
+      },
+      "@id": "https://jackie-sorin.github.io/samples/princess-yonaga-en.html#book"
+    },
+    {
+      "@type": "Book",
+      "name": "מעבר הבודהיסטווה הגדול: מגילת קוגן איטו־ריו",
+      "alternateName": "Daibosatsu Tōge: Kōgen Ittō-ryū no Maki",
+      "author": {
+        "@type": "Person",
+        "name": "Kaizan Nakazato"
+      },
+      "translator": {
+        "@type": "Person",
+        "name": "ג'קי סורין"
+      },
+      "publisher": {
+        "@id": "https://jackie-sorin.github.io/#publisher"
+      },
+      "inLanguage": "he",
+      "bookFormat": "https://schema.org/EBook",
+      "datePublished": "2026-12-10",
+      "numberOfPages": 140,
+      "image": "https://jackie-sorin.github.io/assets/cover-daibosatsu-toge-01-he.jpg",
+      "url": "https://jackie-sorin.github.io/samples/daibosatsu-toge-01-he.html",
+      "sameAs": [
+        "https://www.goodreads.com/book/show/269724721"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "7.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://sorinlit.gumroad.com/l/great-bodhisattva-pass-book1-he"
+      },
+      "@id": "https://jackie-sorin.github.io/samples/daibosatsu-toge-01-he.html#book",
+      "isPartOf": {
+        "@id": "https://jackie-sorin.github.io/#series-daibosatsu-he"
+      },
+      "position": 1
+    },
+    {
+      "@type": "Book",
+      "name": "The Great Bodhisattva Pass: Book I: Scroll of the Kōgen Ittō-ryū",
+      "alternateName": "Daibosatsu Tōge: Kōgen Ittō-ryū no Maki",
+      "author": {
+        "@type": "Person",
+        "name": "Kaizan Nakazato"
+      },
+      "translator": {
+        "@type": "Person",
+        "name": "Jackie Sorin"
+      },
+      "publisher": {
+        "@id": "https://jackie-sorin.github.io/#publisher"
+      },
+      "inLanguage": "en",
+      "bookFormat": "https://schema.org/EBook",
+      "datePublished": "2026-12-10",
+      "numberOfPages": 145,
+      "image": "https://jackie-sorin.github.io/assets/cover-daibosatsu-toge-01-en.jpg",
+      "url": "https://jackie-sorin.github.io/samples/daibosatsu-toge-01-en.html",
+      "sameAs": [
+        "https://www.goodreads.com/book/show/268864504"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "url": "https://www.amazon.com/dp/B0HVFQ3ZSD"
+      },
+      "@id": "https://jackie-sorin.github.io/samples/daibosatsu-toge-01-en.html#book",
+      "isPartOf": {
+        "@id": "https://jackie-sorin.github.io/#series-daibosatsu-en"
+      },
+      "position": 1
+    },
+    {
+      "@type": "Book",
+      "name": "מעבר הבודהיסטווה הגדול: מגילת הר סוזוקה",
+      "alternateName": "Daibosatsu Tōge: Suzukayama no Maki",
+      "author": {
+        "@type": "Person",
+        "name": "Kaizan Nakazato"
+      },
+      "translator": {
+        "@type": "Person",
+        "name": "ג'קי סורין"
+      },
+      "publisher": {
+        "@id": "https://jackie-sorin.github.io/#publisher"
+      },
+      "inLanguage": "he",
+      "bookFormat": "https://schema.org/EBook",
+      "datePublished": "2026-12-20",
+      "numberOfPages": 85,
+      "image": "https://jackie-sorin.github.io/assets/cover-daibosatsu-toge-02-he.jpg",
+      "url": "https://jackie-sorin.github.io/samples/daibosatsu-toge-02-he.html",
+      "sameAs": [
+        "https://www.goodreads.com/book/show/270343993"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "5.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://sorinlit.gumroad.com/l/great-bodhisattva-pass-book2-he"
+      },
+      "@id": "https://jackie-sorin.github.io/samples/daibosatsu-toge-02-he.html#book",
+      "isPartOf": {
+        "@id": "https://jackie-sorin.github.io/#series-daibosatsu-he"
+      },
+      "position": 2
+    },
+    {
+      "@type": "Book",
+      "name": "מעבר הבודהיסטווה הגדול: מגילת מיבו ושימאברה",
+      "alternateName": "Daibosatsu Tōge: Mibu to Shimabara no Maki",
+      "author": {
+        "@type": "Person",
+        "name": "Kaizan Nakazato"
+      },
+      "translator": {
+        "@type": "Person",
+        "name": "ג'קי סורין"
+      },
+      "publisher": {
+        "@id": "https://jackie-sorin.github.io/#publisher"
+      },
+      "inLanguage": "he",
+      "bookFormat": "https://schema.org/EBook",
+      "datePublished": "2026-12-20",
+      "numberOfPages": 112,
+      "image": "https://jackie-sorin.github.io/assets/cover-daibosatsu-toge-03-he.jpg",
+      "url": "https://jackie-sorin.github.io/samples/daibosatsu-toge-03-he.html",
+      "sameAs": [
+        "https://www.goodreads.com/book/show/270344321"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "7.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://sorinlit.gumroad.com/l/great-bodhisattva-pass-book3-he"
+      },
+      "@id": "https://jackie-sorin.github.io/samples/daibosatsu-toge-03-he.html#book",
+      "isPartOf": {
+        "@id": "https://jackie-sorin.github.io/#series-daibosatsu-he"
+      },
+      "position": 3
+    },
+    {
+      "@type": "Book",
+      "name": "The Great Bodhisattva Pass: Book II: Scroll of Mount Suzuka",
+      "alternateName": "Daibosatsu Tōge: Suzukayama no Maki",
+      "author": {
+        "@type": "Person",
+        "name": "Kaizan Nakazato"
+      },
+      "translator": {
+        "@type": "Person",
+        "name": "Jackie Sorin"
+      },
+      "publisher": {
+        "@id": "https://jackie-sorin.github.io/#publisher"
+      },
+      "inLanguage": "en",
+      "bookFormat": "https://schema.org/EBook",
+      "datePublished": "2026-12-21",
+      "image": "https://jackie-sorin.github.io/assets/cover-daibosatsu-toge-02-en.jpg",
+      "url": "https://jackie-sorin.github.io/samples/daibosatsu-toge-02-en.html",
+      "sameAs": [
+        "https://www.goodreads.com/book/show/270239410"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "url": "https://www.amazon.com/dp/B0HX5NBSFY"
+      },
+      "@id": "https://jackie-sorin.github.io/samples/daibosatsu-toge-02-en.html#book",
+      "isPartOf": {
+        "@id": "https://jackie-sorin.github.io/#series-daibosatsu-en"
+      },
+      "position": 2
+    },
+    {
+      "@type": "Book",
+      "name": "The Great Bodhisattva Pass: Book III: Scroll of Mibu and Shimabara",
+      "alternateName": "Daibosatsu Tōge: Mibu to Shimabara no Maki",
+      "author": {
+        "@type": "Person",
+        "name": "Kaizan Nakazato"
+      },
+      "translator": {
+        "@type": "Person",
+        "name": "Jackie Sorin"
+      },
+      "publisher": {
+        "@id": "https://jackie-sorin.github.io/#publisher"
+      },
+      "inLanguage": "en",
+      "bookFormat": "https://schema.org/EBook",
+      "datePublished": "2026-12-21",
+      "image": "https://jackie-sorin.github.io/assets/cover-daibosatsu-toge-03-en.jpg",
+      "url": "https://jackie-sorin.github.io/samples/daibosatsu-toge-03-en.html",
+      "sameAs": [
+        "https://www.goodreads.com/book/show/270237062"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "url": "https://www.amazon.com/dp/B0HX5NDRDL"
+      },
+      "@id": "https://jackie-sorin.github.io/samples/daibosatsu-toge-03-en.html#book",
+      "isPartOf": {
+        "@id": "https://jackie-sorin.github.io/#series-daibosatsu-en"
+      },
+      "position": 3
+    }
+  ]
+}
+  </script>
+
+  <script>try{var t=localStorage.getItem("ctp_theme");if(t==="washi"||t==="sepia")document.documentElement.setAttribute("data-theme","washi");else if(t==="lacquer"||t==="night")document.documentElement.setAttribute("data-theme","lacquer");}catch(e){}</script>
+  <style>
+    :root, [data-theme="lacquer"] {
+      --bg: #090A10;
+      --surface: #11131C;
+      --surface-elevated: #171A26;
+      --topbar-bg: rgba(11, 12, 18, 0.86);
+      --ink: #F4EDE0;
+      --muted: #B8AA95;
+      --gold: #D5B77E;
+      --gold-dim: rgba(213, 183, 126, 0.24);
+      --gold-faint: rgba(213, 183, 126, 0.10);
+      --crimson: #B82337;
+      --crimson-deep: #8E1728;
+      --crimson-glow: rgba(184, 35, 55, 0.28);
+      --crimson-line: rgba(184, 35, 55, 0.42);
+      --btn-ink: #FAF4E8;
+      --shadow: 0 24px 56px rgba(0, 0, 0, 0.62);
+      --cover-shadow: 0 26px 52px rgba(0, 0, 0, 0.72), 0 0 42px rgba(184, 35, 55, 0.22);
+    }
+
+    [data-theme="washi"] {
+      --bg: #F6EFE2;
+      --surface: #FDF9F1;
+      --surface-elevated: #F1E7D5;
+      --topbar-bg: rgba(253, 249, 241, 0.90);
+      --ink: #1B1614;
+      --muted: #6A5849;
+      --gold: #7A5C2A;
+      --gold-dim: rgba(158, 123, 66, 0.30);
+      --gold-faint: rgba(158, 123, 66, 0.11);
+      --crimson: #9B1B2E;
+      --crimson-deep: #781221;
+      --crimson-glow: rgba(155, 27, 46, 0.14);
+      --crimson-line: rgba(155, 27, 46, 0.28);
+      --btn-ink: #FDF9F1;
+      --shadow: 0 18px 42px rgba(27, 22, 20, 0.09);
+      --cover-shadow: 0 22px 44px rgba(27, 22, 20, 0.24), 0 0 26px rgba(155, 27, 46, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
+    section[id], footer[id] { scroll-margin-top: 84px; }
+
+    body {
+      margin: 0;
+      position: relative;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'IBM Plex Sans Hebrew', system-ui, -apple-system, sans-serif;
+      font-size: 17px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: clip;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    /* Atmospheric subtle grain + ambient crimson-moon glow */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-image:
+        radial-gradient(ellipse 68% 42% at 50% 8%, var(--crimson-glow), transparent 72%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.026'/%3E%3C/svg%3E");
+    }
+
+    header, main, footer { position: relative; z-index: 1; }
+    h1, h2, h3, .serif { font-family: 'David Libre', Georgia, serif; }
+    a { color: var(--gold); }
+
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Topbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--topbar-bg);
+      border-bottom: 1px solid var(--gold-dim);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .topbar-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 13px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      text-decoration: none;
+      color: var(--ink);
+      flex-shrink: 0;
+    }
+    .brand-title {
+      font-family: 'David Libre', Georgia, serif;
+      font-size: 21px;
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: 0;
+    }
+    .brand-sub {
+      font-size: 11.5px;
+      color: var(--gold);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 14.5px;
+      font-weight: 500;
+      white-space: nowrap;
+      transition: color 0.15s ease;
+    }
+    .nav-links a:hover { color: var(--gold); }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+    .lang-btn, .theme-btn {
+      background: var(--gold-faint);
+      border: 1px solid var(--gold-dim);
+      color: var(--gold);
+      padding: 7px 14px;
+      border-radius: 7px;
+      cursor: pointer;
+      font-family: 'IBM Plex Sans Hebrew', system-ui, sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0;
+      text-decoration: none;
+      line-height: 1.3;
+      white-space: nowrap;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+    .lang-btn:hover, .theme-btn:hover {
+      background: rgba(213, 183, 126, 0.18);
+      border-color: var(--gold);
+    }
+    .theme-label-short { display: none; }
+    .bidi-keep { unicode-bidi: isolate; white-space: nowrap; }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      padding: 64px 0 52px;
+      text-align: center;
+      border-bottom: 1px solid var(--gold-dim);
+      overflow: hidden;
+    }
+    .jp-watermark {
+      position: absolute;
+      left: 38px;
+      top: 50%;
+      transform: translateY(-50%);
+      writing-mode: vertical-rl;
+      font-family: 'Noto Serif JP', serif;
+      font-size: 62px;
+      font-weight: 700;
+      letter-spacing: 0.24em;
+      color: var(--gold);
+      opacity: 0.055;
+      pointer-events: none;
+      user-select: none;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--gold);
+      border: 1px solid var(--gold-dim);
+      background: var(--gold-faint);
+      padding: 5px 18px;
+      border-radius: 999px;
+      letter-spacing: 0;
+      margin-bottom: 22px;
+    }
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(2.55rem, 5.2vw, 4.05rem);
+      line-height: 1.08;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+    .hero-latin {
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+    .thread-knot {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      max-width: 300px;
+      margin: 0 auto 26px;
+    }
+    .thread-knot::before,
+    .thread-knot::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(to left, transparent, var(--crimson), var(--gold-dim), transparent);
+    }
+    .knot-diamond {
+      width: 8px;
+      height: 8px;
+      background: var(--gold);
+      transform: rotate(45deg);
+      box-shadow: 0 0 12px var(--crimson-glow);
+    }
+    .hero-lead {
+      max-width: 690px;
+      margin: 0 auto 34px;
+      font-family: 'IBM Plex Sans Hebrew', system-ui, -apple-system, sans-serif;
+      font-size: clamp(1.12rem, 2vw, 1.3rem);
+      line-height: 1.78;
+      color: var(--ink);
+    }
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn-crimson, .btn-gold-outline {
+      display: inline-block;
+      text-decoration: none;
+      padding: 13px 28px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 15.5px;
+      font-family: inherit;
+      letter-spacing: 0;
+      cursor: pointer;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
+    }
+    .btn-crimson {
+      background: linear-gradient(135deg, var(--crimson) 0%, var(--crimson-deep) 100%);
+      color: var(--btn-ink);
+      border: 1px solid rgba(213, 183, 126, 0.42);
+      box-shadow: 0 10px 26px var(--crimson-glow);
+    }
+    .btn-crimson:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px rgba(184, 35, 55, 0.42);
+      border-color: var(--gold);
+    }
+    .btn-gold-outline {
+      background: transparent;
+      color: var(--gold);
+      border: 1px solid var(--gold-dim);
+    }
+    .btn-gold-outline:hover {
+      background: var(--gold-faint);
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    /* Section Headers */
+    section { padding: 44px 0; }
+    .sec-head { margin-bottom: 22px; }
+    .sec-kicker {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0;
+      color: #E25B6D;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    [data-theme="washi"] .sec-kicker { color: var(--crimson); }
+    .start-here-badge {
+      display: inline-block;
+      margin-inline-start: 6px;
+      padding: 2px 9px;
+      border-radius: 99px;
+      font-size: 11px;
+      font-weight: 700;
+      background: var(--crimson);
+      color: #fff;
+      vertical-align: middle;
+    }
+    .subscribe-privacy {
+      width: 100%;
+      margin: 6px 0 0;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .sec-head h2 {
+      margin: 0 0 8px;
+      font-size: clamp(1.75rem, 3vw, 2.25rem);
+      line-height: 1.18;
+      color: var(--ink);
+    }
+    .sec-head p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15.5px;
+    }
+
+    /* Featured Exhibition Book Card */
+    .exhibition-card {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--gold-dim);
+      border-radius: 14px;
+      padding: 28px 34px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 210px 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+    .exhibition-card::before {
+      content: "";
+      position: absolute;
+      inset: 10px;
+      border: 1px solid var(--crimson-line);
+      border-radius: 8px;
+      pointer-events: none;
+    }
+    .cover-stage {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 1;
+    }
+    .cover-stage::before {
+      content: "";
+      position: absolute;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--crimson-glow) 0%, transparent 72%);
+      filter: blur(18px);
+      z-index: 0;
+    }
+    .book-cover {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 205px;
+      height: auto;
+      border-radius: 6px;
+      border: 1px solid rgba(213, 183, 126, 0.52);
+      box-shadow: var(--cover-shadow);
+      display: block;
+      transition: transform 0.28s ease;
+    }
+    .exhibition-card:hover .book-cover {
+      transform: translateY(-4px);
+    }
+
+    .exhibition-card + .exhibition-card {
+      margin-top: 22px;
+    }
+
+    .book-info { position: relative; z-index: 1; }
+    .badge-edition {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0;
+      color: var(--gold);
+      border: 1px solid var(--gold-dim);
+      background: var(--gold-faint);
+      padding: 4px 13px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .badge-wip {
+      color: #F4EDE0;
+      background: var(--crimson-glow);
+      border-color: var(--crimson-line);
+    }
+    [data-theme="washi"] .badge-wip {
+      color: var(--crimson-deep);
+    }
+    .wip-notice {
+      background: var(--crimson-glow);
+      border: 1px solid var(--crimson-line);
+      border-right: 3px solid var(--crimson);
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: var(--ink);
+    }
+    .foreword-details {
+      background: var(--surface-elevated);
+      border: 1px solid var(--gold-dim);
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+    }
+    .foreword-details summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 14.5px;
+      color: var(--gold);
+      list-style-position: inside;
+    }
+    .foreword-details[open] summary {
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--gold-dim);
+    }
+    .foreword-details p {
+      font-family: 'IBM Plex Sans Hebrew', system-ui, -apple-system, sans-serif;
+      font-size: 0.98rem;
+      line-height: 1.78;
+      color: var(--ink);
+      margin: 0 0 10px;
+    }
+    .foreword-details p:last-child { margin-bottom: 0; }
+    .book-info-ltr {
+      text-align: left;
+    }
+    .book-info-ltr .wip-notice {
+      border-right: 1px solid var(--crimson-line);
+      border-left: 3px solid var(--crimson);
+    }
+    .book-info-ltr .spec-item {
+      padding-left: 0;
+      margin-left: 0;
+      border-left: none;
+      padding-right: 14px;
+      margin-right: 14px;
+      border-right: 1px solid var(--gold-dim);
+    }
+    .book-info-ltr .spec-item:last-child {
+      padding-right: 0;
+      margin-right: 0;
+      border-right: none;
+    }
+    .book-info-ltr .book-blurb,
+    .book-info-ltr .foreword-details p {
+      font-family: Georgia, 'Times New Roman', serif;
+    }
+    .book-info h3 {
+      margin: 0 0 6px;
+      font-size: clamp(1.9rem, 3.2vw, 2.45rem);
+      line-height: 1.12;
+      color: var(--ink);
+    }
+    .book-meta {
+      color: var(--muted);
+      font-size: 15.5px;
+      margin-bottom: 18px;
+    }
+    .book-meta strong { color: var(--gold); font-weight: 600; }
+    .jp-tag { font-family: 'Noto Serif JP', serif; font-weight: 600; color: var(--gold); }
+    .book-blurb {
+      font-family: 'IBM Plex Sans Hebrew', system-ui, -apple-system, sans-serif;
+      font-size: 1.04rem;
+      line-height: 1.8;
+      color: var(--ink);
+      margin: 0 0 22px;
+    }
+
+    .spec-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 0;
+      padding: 12px 0;
+      margin-bottom: 24px;
+      border-top: 1px solid var(--gold-dim);
+      border-bottom: 1px solid var(--gold-dim);
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .spec-item {
+      padding-left: 14px;
+      margin-left: 14px;
+      border-left: 1px solid var(--gold-dim);
+    }
+    .spec-item:last-child {
+      padding-left: 0;
+      margin-left: 0;
+      border-left: none;
+    }
+
+    .book-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    /* Upcoming Series Bar */
+    .upcoming-band {
+      margin-top: 24px;
+      background: var(--surface);
+      border: 1px dashed var(--gold-dim);
+      border-radius: 12px;
+      padding: 20px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .upcoming-band strong { color: var(--gold); }
+
+    /* Translation Workshop (Works in Progress + Voting) */
+    .workshop-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+    .workshop-card {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--gold-dim);
+      border-top: 3px solid var(--crimson);
+      border-radius: 12px;
+      padding: 26px 26px 22px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .stage-pill {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0;
+      color: var(--gold);
+      background: var(--gold-faint);
+      border: 1px solid var(--gold-dim);
+      padding: 3px 11px;
+      border-radius: 999px;
+    }
+    .workshop-card h3 {
+      margin: 2px 0 0;
+      font-size: 1.48rem;
+      line-height: 1.22;
+      color: var(--ink);
+    }
+    .workshop-head-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .workshop-cover {
+      width: 78px;
+      flex-shrink: 0;
+      border-radius: 6px;
+      border: 1px solid var(--gold-dim);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+      display: block;
+    }
+    .workshop-head-txt {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .workshop-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .workshop-sample-link {
+      display: inline-flex;
+      align-items: center;
+      padding: 9px 15px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      background: linear-gradient(135deg, var(--crimson) 0%, var(--crimson-deep) 100%);
+      color: var(--btn-ink);
+      border: 1px solid rgba(213, 183, 126, 0.35);
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+    .workshop-sample-link:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px var(--crimson-glow);
+    }
+    .workshop-sub {
+      font-size: 14px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .workshop-meta {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .workshop-pitch {
+      margin: 4px 0 6px;
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--ink);
+      flex: 1;
+    }
+    .workshop-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--gold-dim);
+    }
+    .vote-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: var(--gold-faint);
+      color: var(--gold);
+      border: 1px solid var(--gold-dim);
+      padding: 9px 16px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.16s ease, background-color 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease, color 0.16s ease;
+    }
+    .vote-btn:hover:not(:disabled) {
+      transform: translateY(-1px);
+      border-color: var(--gold);
+      background: rgba(213, 183, 126, 0.18);
+    }
+    .vote-btn.is-voted {
+      background: linear-gradient(135deg, var(--crimson) 0%, var(--crimson-deep) 100%);
+      color: var(--btn-ink);
+      border-color: rgba(213, 183, 126, 0.48);
+      box-shadow: 0 8px 20px var(--crimson-glow);
+    }
+    .vote-btn.is-voted:hover:not(:disabled) { border-color: var(--gold); }
+    .vote-btn:disabled { opacity: 0.68; cursor: wait; }
+    .vote-heart { font-size: 15px; line-height: 1; }
+    .vote-count:empty { display: none; }
+    .vote-count {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 24px;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.22);
+      font-size: 13px;
+      font-variant-numeric: tabular-nums;
+    }
+    [data-theme="washi"] .vote-btn:not(.is-voted) .vote-count {
+      background: rgba(158, 123, 66, 0.14);
+    }
+    .vote-hint {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    /* Pull-Quote Interlude */
+    .quote-interlude {
+      position: relative;
+      padding: 40px 24px;
+      text-align: center;
+      background: linear-gradient(180deg, transparent 0%, var(--surface) 22%, var(--surface) 78%, transparent 100%);
+      border-top: 1px solid var(--gold-dim);
+      border-bottom: 1px solid var(--gold-dim);
+    }
+    .quote-jp-bg {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 20px;
+      letter-spacing: 0.45em;
+      color: var(--crimson);
+      opacity: 0.72;
+      margin-bottom: 18px;
+    }
+    .quote-text {
+      max-width: 740px;
+      margin: 0 auto 18px;
+      font-family: 'David Libre', Georgia, serif;
+      font-size: clamp(1.32rem, 2.5vw, 1.68rem);
+      line-height: 1.75;
+      color: var(--ink);
+      font-weight: 500;
+    }
+    .quote-cite {
+      font-size: 14px;
+      color: var(--gold);
+      letter-spacing: 0;
+    }
+
+    /* Craft Cards */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .craft-card {
+      background: var(--surface);
+      border: 1px solid var(--gold-dim);
+      border-top: 3px solid var(--crimson);
+      border-radius: 12px;
+      padding: 28px 26px;
+      box-shadow: var(--shadow);
+    }
+    .kanji-num {
+      display: inline-block;
+      font-family: 'Noto Serif JP', serif;
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+    .craft-card h3 {
+      margin: 0 0 10px;
+      font-size: 1.38rem;
+      color: var(--ink);
+    }
+    .craft-card p {
+      margin: 0;
+      font-size: 15px;
+      color: var(--muted);
+      line-height: 1.72;
+    }
+
+    /* Colophon & About */
+    .colophon-card {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--gold-dim);
+      border-radius: 14px;
+      padding: 40px 38px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+    .colophon-seal {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 22px;
+    }
+    .colophon-card p {
+      max-width: 820px;
+      margin: 0 auto 14px;
+      font-family: 'IBM Plex Sans Hebrew', system-ui, -apple-system, sans-serif;
+      font-size: 1.06rem;
+      line-height: 1.82;
+      text-align: center;
+    }
+    .colophon-card p:last-child { margin-bottom: 0; }
+    .colophon-card strong { color: var(--gold); }
+
+    .en-card {
+      background: var(--surface-elevated);
+      border: 1px solid var(--gold-dim);
+      border-left: 3px solid var(--crimson);
+      border-radius: 12px;
+      padding: 26px 30px;
+      text-align: left;
+    }
+    .en-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.24rem;
+      color: var(--gold);
+    }
+    .en-card p {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+
+    /* Contact Card */
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--gold-dim);
+      border-top: 3px solid var(--crimson);
+      border-radius: 14px;
+      padding: 36px 32px;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+    .contact-card h2 {
+      margin: 0 0 10px;
+      font-size: clamp(1.65rem, 2.8vw, 2.05rem);
+      color: var(--ink);
+    }
+    .contact-card p {
+      max-width: 620px;
+      margin: 0 auto 18px;
+      color: var(--muted);
+      font-size: 15.5px;
+    }
+    .contact-email {
+      display: inline-block;
+      margin-bottom: 22px;
+      padding: 8px 18px;
+      border-radius: 8px;
+      background: var(--gold-faint);
+      border: 1px solid var(--gold-dim);
+      color: var(--gold);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 15px;
+      font-weight: 600;
+    }
+    .contact-actions {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--gold-dim);
+      background: var(--surface);
+      padding: 42px 0;
+      text-align: center;
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .footer-links a {
+      color: var(--gold);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .footer-links a:hover { text-decoration: underline; }
+
+    @media (max-width: 960px) {
+      .nav-links { display: none; }
+    }
+    @media (max-width: 900px) {
+      .jp-watermark { display: none; }
+      .exhibition-card {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 28px 22px;
+        gap: 28px;
+      }
+      .spec-line, .book-cta-row { justify-content: center; }
+      .grid-3, .workshop-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 680px) {
+      .topbar-inner { padding: 10px 14px; gap: 8px; }
+      .brand { gap: 9px; min-width: 0; flex-shrink: 1; }
+      .brand svg { width: 34px; height: 34px; flex-shrink: 0; }
+      .brand-title { font-size: 16.5px; white-space: nowrap; }
+      .brand-sub { display: none; }
+      .topbar-actions { gap: 6px; }
+      .lang-btn, .theme-btn { padding: 6px 10px; font-size: 12px; }
+      .theme-label-full { display: none; }
+      .theme-label-short { display: inline; }
+      .hero { padding: 62px 0 50px; }
+      .hero-latin { font-size: 11px; letter-spacing: 0.12em; }
+      .colophon-card, .contact-card { padding: 30px 22px; }
+      .workshop-card { padding: 22px 18px 18px; }
+      .workshop-cover { width: 68px; }
+      .spec-item { border-left: none; padding-left: 0; margin-left: 0; width: 100%; }
+      .book-info-ltr .spec-item { border-right: none; padding-right: 0; margin-right: 0; }
+      .footer-links { gap: 10px 16px; }
+      .footer-sep { display: none; }
+      .promo-strip-inner { flex-direction: column; text-align: center; gap: 8px; }
+    }
+
+    .promo-strip {
+      background: linear-gradient(90deg, rgba(142, 23, 40, 0.22) 0%, rgba(184, 35, 55, 0.16) 50%, rgba(142, 23, 40, 0.22) 100%);
+      border-bottom: 1px solid var(--crimson-line);
+      padding: 10px 16px;
+      font-size: 14.5px;
+      color: var(--ink);
+    }
+    [data-theme="washi"] .promo-strip {
+      background: rgba(158, 31, 50, 0.08);
+    }
+    .promo-strip-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+      line-height: 1.5;
+    }
+    .promo-strip strong { color: var(--gold); }
+    [data-theme="washi"] .promo-strip strong { color: var(--crimson); }
+    .promo-strip-btn {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: var(--crimson);
+      color: var(--btn-ink);
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 700;
+      border: 1px solid rgba(213, 183, 126, 0.4);
+      white-space: nowrap;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .promo-strip-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px var(--crimson-glow);
+    }
+
+    /* Mood Reading Compass (#start-here) */
+    .compass-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .compass-card {
+      display: flex;
+      flex-direction: column;
+      background: var(--surface);
+      border: 1px solid var(--gold-dim);
+      border-top: 3px solid var(--crimson);
+      border-radius: 12px;
+      padding: 20px 18px;
+      text-decoration: none;
+      color: var(--ink);
+      box-shadow: var(--shadow);
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+    .compass-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--gold);
+    }
+    .compass-tag {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+    .compass-card h3 {
+      margin: 0 0 6px;
+      font-size: 1.26rem;
+      line-height: 1.28;
+      color: var(--ink);
+    }
+    .compass-card p {
+      margin: 0 0 14px;
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--muted);
+      flex: 1;
+    }
+    .compass-cta {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--crimson);
+    }
+    [data-theme="lacquer"] .compass-cta { color: var(--gold); }
+
+    /* Catalog Filter Pills */
+    .catalog-filters {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 9px;
+      margin: -10px auto 26px;
+    }
+    .filter-pill {
+      background: var(--surface);
+      border: 1px solid var(--gold-dim);
+      color: var(--muted);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+    .filter-pill:hover {
+      border-color: var(--gold);
+      color: var(--ink);
+    }
+    .filter-pill[aria-pressed="true"] {
+      background: linear-gradient(135deg, var(--crimson) 0%, var(--crimson-deep) 100%);
+      border-color: rgba(213, 183, 126, 0.45);
+      color: var(--btn-ink);
+    }
+    .exhibition-card.is-hidden { display: none; }
+
+    /* Collapsible EPUB Guide */
+    .epub-guide-box {
+      margin-top: 22px;
+      background: var(--surface);
+      border: 1px solid var(--gold-dim);
+      border-radius: 12px;
+      padding: 16px 22px;
+      box-shadow: var(--shadow);
+    }
+    .epub-guide-box > summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 15.5px;
+      color: var(--gold);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    [data-theme="washi"] .epub-guide-box > summary { color: var(--crimson); }
+    .epub-guide-box > summary::-webkit-details-marker { display: none; }
+    .epub-guide-box > summary::after {
+      content: "\25BE";
+      font-size: 14px;
+      opacity: 0.75;
+      transition: transform 0.18s ease;
+    }
+    .epub-guide-box[open] > summary::after { transform: rotate(180deg); }
+    .epub-guide-grid {
+      margin: 14px 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px 18px;
+      font-size: 14.5px;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+    .epub-guide-grid li strong { color: var(--ink); }
+
+    /* 3-Column Sticky Editorial Catalog Layout (#catalog) */
+    .catalog-wide {
+      max-width: 1580px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+    .catalog-3col {
+      display: grid;
+      grid-template-columns: 296px minmax(0, 1fr) 296px;
+      gap: 16px;
+      align-items: start;
+    }
+    @media (min-width: 1380px) {
+      .catalog-wide { padding: 0 22px; }
+      .catalog-3col {
+        grid-template-columns: 332px minmax(0, 1fr) 332px;
+        gap: 20px;
+      }
+    }
+    @media (min-width: 1540px) {
+      .catalog-3col {
+        grid-template-columns: 356px minmax(0, 1fr) 356px;
+        gap: 24px;
+      }
+    }
+    .catalog-side {
+      position: sticky;
+      top: 82px;
+      max-height: calc(100vh - 96px);
+      overflow-y: auto;
+      scrollbar-width: thin;
+      scrollbar-color: var(--gold-dim) transparent;
+    }
+    .catalog-side::-webkit-scrollbar { width: 5px; }
+    .catalog-side::-webkit-scrollbar-thumb {
+      background: var(--gold-dim);
+      border-radius: 999px;
+    }
+    .catalog-main { min-width: 0; }
+    .catalog-main .exhibition-card {
+      grid-template-columns: 150px 1fr;
+      gap: 20px;
+      padding: 20px 22px;
+    }
+    .catalog-main .book-cover { max-width: 150px; }
+    .catalog-main .book-info h3 { font-size: clamp(1.42rem, 2vw, 1.82rem); }
+    .catalog-main .book-meta { font-size: 13.5px; margin-bottom: 11px; }
+    .catalog-main .book-blurb { font-size: 0.96rem; line-height: 1.68; margin-bottom: 13px; }
+    .catalog-main .foreword-details { padding: 10px 14px; margin-bottom: 13px; }
+    .catalog-main .spec-line { font-size: 12.5px; padding: 8px 0; margin-bottom: 14px; }
+    .catalog-main .book-cta-row { gap: 10px; }
+    .catalog-main .book-cta-row .btn-crimson,
+    .catalog-main .book-cta-row .btn-gold-outline {
+      padding: 10px 16px;
+      font-size: 14px;
+    }
+    @media (min-width: 1380px) {
+      .catalog-main .exhibition-card {
+        grid-template-columns: 168px 1fr;
+        gap: 24px;
+        padding: 24px 26px;
+      }
+      .catalog-main .book-cover { max-width: 168px; }
+    }
+
+    /* Vertical Sticky Timeline Sidebar (#timeline) */
+    .tl-shell {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      background:
+        radial-gradient(ellipse 90% 36% at 50% 0%, var(--crimson-glow), transparent 72%),
+        var(--surface);
+      border: 1px solid var(--gold-dim);
+      border-top: 3px solid var(--crimson);
+      border-radius: 16px;
+      padding: 11px 13px 10px;
+      box-shadow: var(--shadow);
+    }
+    .tl-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      margin-bottom: 6px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--gold-dim);
+    }
+    .tl-controls-right {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 2px 8px;
+    }
+    .tl-controls-left {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .tl-head-kicker {
+      display: none;
+    }
+    .tl-head-title {
+      margin: 0;
+      font-family: 'David Libre', Georgia, serif;
+      font-size: 1.38rem;
+      line-height: 1.12;
+      color: var(--ink);
+    }
+    .tl-rail-label {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--gold);
+    }
+    [data-theme="washi"] .tl-rail-label { color: var(--crimson); }
+    .tl-ctrl-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--gold-faint);
+      border: 1px solid var(--gold-dim);
+      color: var(--gold);
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+    }
+    .tl-ctrl-btn:hover {
+      border-color: var(--gold);
+      background: rgba(213, 183, 126, 0.18);
+    }
+    [data-theme="washi"] .tl-ctrl-btn { color: var(--crimson); }
+    .tl-counter {
+      font-size: 12.5px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .tl-rail-wrap {
+      position: relative;
+      margin: 0 0 7px;
+    }
+    .tl-rail {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+    }
+    .tl-line {
+      position: absolute;
+      top: 18px;
+      bottom: 18px;
+      right: 13px;
+      width: 2px;
+      background: linear-gradient(180deg, rgba(213, 183, 126, 0.25) 0%, var(--gold) 20%, var(--crimson) 55%, var(--gold) 85%, rgba(213, 183, 126, 0.25) 100%);
+      pointer-events: none;
+    }
+    .tl-node {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      width: 100%;
+      padding: 2px 7px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--ink);
+      font-family: inherit;
+      text-align: start;
+      cursor: pointer;
+      transition: background-color 0.18s ease, border-color 0.18s ease;
+    }
+    .tl-node:hover {
+      background: rgba(213, 183, 126, 0.08);
+      border-color: var(--gold-dim);
+    }
+    .tl-node.is-active {
+      background: rgba(184, 35, 55, 0.12);
+      border-color: var(--gold-dim);
+    }
+    .tl-dot {
+      width: 12px;
+      height: 12px;
+      flex-shrink: 0;
+      margin: 0;
+      border-radius: 50%;
+      background: var(--surface);
+      border: 2px solid var(--gold);
+      transition: transform 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .tl-node.is-active .tl-dot {
+      background: var(--crimson);
+      border-color: var(--gold);
+      transform: scale(1.22);
+      box-shadow: 0 0 0 3px var(--crimson-glow);
+    }
+    .tl-thumb-frame {
+      width: 26px;
+      height: 38px;
+      flex-shrink: 0;
+      border-radius: 3px;
+      overflow: hidden;
+      border: 1px solid var(--gold-dim);
+      background: var(--bg);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.45);
+    }
+    .tl-thumb-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .tl-node.is-active .tl-thumb-frame {
+      border-color: var(--gold);
+      box-shadow: 0 7px 16px rgba(0, 0, 0, 0.58), 0 0 12px var(--crimson-glow);
+    }
+    .tl-node-text {
+      min-width: 0;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+    .tl-node-era {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--gold);
+      line-height: 1.15;
+    }
+    [data-theme="washi"] .tl-node-era { color: var(--crimson); }
+    .tl-node-title {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.2;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .tl-node-book {
+      font-size: 10.5px;
+      font-weight: 500;
+      color: var(--gold);
+      opacity: 0.92;
+      line-height: 1.15;
+    }
+    [data-theme="washi"] .tl-node-book { color: var(--crimson); }
+
+    /* Compact Vertical Spotlight Detail Card */
+    .tl-stage {
+      background: var(--surface-elevated);
+      border: 1px solid var(--gold-dim);
+      border-top: 2px solid var(--crimson);
+      border-radius: 12px;
+      padding: 11px 12px 11px;
+      transition: opacity 0.2s ease;
+    }
+    .tl-stage.is-changing { opacity: 0.35; }
+    .tl-stage-top {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      margin-bottom: 4px;
+    }
+    .tl-stage-cover-link {
+      width: 60px;
+      flex-shrink: 0;
+      display: block;
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.5);
+      transition: transform 0.2s ease;
+    }
+    .tl-stage-cover-link:hover { transform: scale(1.04); }
+    .tl-stage-cover {
+      width: 100%;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      display: block;
+    }
+    .tl-stage-top-text {
+      min-width: 0;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 5px;
+    }
+    .tl-pill-era {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 600;
+      line-height: 1.3;
+      background: linear-gradient(135deg, var(--crimson) 0%, var(--crimson-deep) 100%);
+      color: var(--btn-ink);
+      border: 1px solid rgba(213, 183, 126, 0.42);
+    }
+    .tl-pill-loc {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--gold);
+      line-height: 1.4;
+      margin-bottom: 3px;
+    }
+    [data-theme="washi"] .tl-pill-loc { color: #6B4F22; }
+    .tl-pill-book {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 600;
+      line-height: 1.3;
+      background: rgba(184, 35, 55, 0.14);
+      color: var(--ink);
+      border: 1px solid rgba(213, 183, 126, 0.45);
+      text-decoration: none;
+      transition: border-color 0.16s ease, background-color 0.16s ease;
+    }
+    .tl-pill-book:hover {
+      border-color: var(--gold);
+      background: rgba(184, 35, 55, 0.24);
+    }
+    .tl-pill-book[hidden] { display: none; }
+    [data-theme="washi"] .tl-pill-book {
+      background: rgba(158, 27, 45, 0.08);
+      color: var(--crimson-deep);
+      border-color: rgba(158, 27, 45, 0.35);
+    }
+    .tl-stage-title {
+      margin: 0;
+      font-family: 'David Libre', Georgia, serif;
+      font-size: 1.22rem;
+      color: var(--ink);
+      line-height: 1.16;
+    }
+    .tl-stage-meta {
+      font-size: 11.5px;
+      color: var(--muted);
+      line-height: 1.3;
+      margin-bottom: 4px;
+    }
+    .tl-stage-desc {
+      margin: 0 0 7px;
+      font-size: 13.5px;
+      line-height: 1.46;
+      color: var(--ink);
+      opacity: 0.94;
+    }
+    .tl-stage-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .tl-stage-actions .btn-crimson,
+    .tl-stage-actions .btn-gold-outline {
+      padding: 7px 10px;
+      font-size: 12px;
+      border-radius: 7px;
+      text-align: center;
+    }
+    .tl-stage-actions .btn-crimson { flex: 1 1 auto; }
+    .tl-stage-actions .btn-gold-outline { flex: 1 1 auto; }
+
+    /* Vertical Sticky Cultural Notes Sidebar (#cultural-notes) */
+    .note-deck-card {
+      display: flex;
+      flex-direction: column;
+      background:
+        radial-gradient(ellipse 90% 36% at 50% 0%, var(--crimson-glow), transparent 72%),
+        var(--surface);
+      border: 1px solid var(--gold-dim);
+      border-top: 3px solid var(--crimson);
+      border-radius: 16px;
+      padding: 18px 16px 16px;
+      box-shadow: var(--shadow);
+    }
+    .note-deck-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--gold-dim);
+    }
+    .note-deck-head h2 {
+      margin: 2px 0 0;
+      font-family: 'David Libre', Georgia, serif;
+      font-size: 1.44rem;
+      line-height: 1.15;
+      color: var(--ink);
+    }
+    .note-counter {
+      font-size: 13px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      padding-top: 3px;
+    }
+    .note-item {
+      background: var(--surface-elevated);
+      border: 1px solid var(--gold-dim);
+      border-radius: 12px;
+      padding: 16px 15px 14px;
+      margin-top: 12px;
+    }
+    .note-source-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 11px;
+      border-radius: 999px;
+      background: var(--gold-faint);
+      border: 1px solid var(--gold-dim);
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 9px;
+      line-height: 1.3;
+    }
+    [data-theme="washi"] .note-source-pill { color: var(--crimson); }
+    .note-term {
+      margin: 0 0 8px;
+      font-family: 'David Libre', Georgia, serif;
+      font-size: 1.32rem;
+      color: var(--ink);
+      line-height: 1.24;
+    }
+    .note-body {
+      margin: 0 0 11px;
+      font-size: 15px;
+      line-height: 1.68;
+      color: var(--ink);
+      opacity: 0.94;
+    }
+    .note-sample-link {
+      display: inline-block;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--gold);
+      text-decoration: none;
+    }
+    [data-theme="washi"] .note-sample-link { color: var(--crimson); }
+    .note-sample-link:hover { text-decoration: underline; }
+    .note-deck-actions {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--gold-dim);
+    }
+    .note-next-btn {
+      width: 100%;
+      background: var(--gold-faint);
+      border: 1px solid var(--gold-dim);
+      color: var(--gold);
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+    .note-next-btn:hover {
+      border-color: var(--gold);
+      background: rgba(213, 183, 126, 0.18);
+    }
+    [data-theme="washi"] .note-next-btn { color: var(--crimson); }
+
+    @media (max-width: 1180px) {
+      .catalog-wide { max-width: 1060px; padding: 0 24px; }
+      .catalog-3col { grid-template-columns: 1fr; gap: 24px; }
+      .catalog-main { order: 1; }
+      .catalog-side-timeline { order: 2; }
+      .catalog-side-notes { order: 3; }
+      .catalog-side {
+        position: static;
+        top: auto;
+        max-height: none;
+        overflow-y: visible;
+      }
+      .catalog-main .exhibition-card {
+        grid-template-columns: 205px 1fr;
+        gap: 28px;
+        padding: 26px 28px;
+      }
+      .catalog-main .book-cover { max-width: 205px; }
+    }
+    @media (max-width: 900px) {
+      .catalog-main .exhibition-card {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 24px 20px;
+        gap: 22px;
+      }
+      .catalog-main .book-cover { margin: 0 auto; }
+    }
+    @media (max-width: 680px) {
+      .catalog-wide { padding: 0 14px; }
+    }
+
+    /* Paired Band 2: About + Editorial Craft */
+    .about-craft-grid {
+      display: grid;
+      grid-template-columns: 1.12fr 1fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+    .about-craft-grid .colophon-card {
+      padding: 28px 28px 24px;
+      margin-bottom: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-top: 3px solid var(--crimson);
+    }
+    .colophon-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+    .colophon-head h2 {
+      margin: 2px 0 0;
+      font-family: 'David Libre', Georgia, serif;
+      font-size: 1.48rem;
+      line-height: 1.15;
+      color: var(--ink);
+    }
+    .about-craft-grid .colophon-card p {
+      max-width: none;
+      margin: 0 0 12px;
+      font-size: 0.98rem;
+      line-height: 1.74;
+      text-align: start;
+    }
+    .about-craft-grid .colophon-card p:last-child { margin-bottom: 0; }
+    .bilingual-strip {
+      border-top: 1px solid var(--gold-dim);
+      margin-top: 16px;
+      padding-top: 14px;
+      font-size: 13.5px;
+      line-height: 1.62;
+      color: var(--muted);
+      text-align: left;
+    }
+    .bilingual-strip strong { color: var(--gold); }
+    .bilingual-strip a { color: var(--gold); font-weight: 500; }
+    .craft-panel {
+      background: var(--surface);
+      border: 1px solid var(--gold-dim);
+      border-top: 3px solid var(--crimson);
+      border-radius: 14px;
+      padding: 28px 26px 24px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+    }
+    .craft-panel h2 {
+      margin: 2px 0 16px;
+      font-family: 'David Libre', Georgia, serif;
+      font-size: 1.48rem;
+      line-height: 1.15;
+      color: var(--ink);
+    }
+    .craft-list {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .craft-item {
+      display: grid;
+      grid-template-columns: 34px 1fr;
+      gap: 12px;
+      align-items: start;
+      padding: 12px 0;
+      border-top: 1px solid var(--gold-dim);
+    }
+    .craft-item:last-child { padding-bottom: 0; }
+    .craft-item .kanji-num {
+      font-size: 22px;
+      line-height: 1.2;
+      margin-bottom: 0;
+    }
+    .craft-item h3 {
+      margin: 0 0 4px;
+      font-size: 1.12rem;
+      line-height: 1.25;
+      color: var(--ink);
+    }
+    .craft-item p {
+      margin: 0;
+      font-size: 14.2px;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    /* Paired Band 3: Release Alerts (#subscribe) + Contact */
+    .connect-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+    .subscribe-card {
+      background: var(--surface);
+      border: 1px solid var(--gold-dim);
+      border-top: 3px solid var(--crimson);
+      border-radius: 14px;
+      padding: 26px 26px 22px;
+      text-align: start;
+      box-shadow: var(--shadow);
+      margin-bottom: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .subscribe-card h2 {
+      margin: 2px 0 8px;
+      font-size: clamp(1.38rem, 2vw, 1.62rem);
+      line-height: 1.2;
+      color: var(--ink);
+    }
+    .subscribe-card p {
+      max-width: none;
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.62;
+      color: var(--muted);
+    }
+    .subscribe-form {
+      display: flex;
+      justify-content: flex-start;
+      align-items: stretch;
+      gap: 10px;
+      flex-wrap: wrap;
+      max-width: none;
+      margin: 14px 0 0;
+    }
+    .subscribe-form input[type="email"] {
+      flex: 1 1 210px;
+      min-width: 0;
+      padding: 11px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--gold-dim);
+      background: var(--bg);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 14.5px;
+    }
+    .subscribe-form .btn-crimson {
+      padding: 11px 22px;
+      font-size: 14.5px;
+    }
+    .subscribe-form input[type="email"]:focus {
+      outline: 2px solid var(--gold);
+      outline-offset: 1px;
+    }
+    .subscribe-status {
+      width: 100%;
+      margin-top: 2px;
+      font-size: 13.5px;
+      min-height: 18px;
+      color: var(--gold);
+      font-weight: 600;
+    }
+    .subscribe-status.is-error { color: #e25b6d; }
+
+    .connect-grid .contact-card {
+      text-align: start;
+      padding: 26px 26px 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .connect-grid .contact-card h2 {
+      margin: 2px 0 8px;
+      font-size: clamp(1.38rem, 2vw, 1.62rem);
+      line-height: 1.2;
+    }
+    .connect-grid .contact-card p {
+      max-width: none;
+      margin: 0 0 14px;
+      font-size: 14.5px;
+      line-height: 1.62;
+    }
+    .connect-grid .contact-email {
+      margin-bottom: 12px;
+      padding: 6px 14px;
+      font-size: 14px;
+    }
+    .connect-grid .contact-actions {
+      justify-content: flex-start;
+      gap: 10px;
+    }
+    .connect-grid .contact-actions .btn-crimson,
+    .connect-grid .contact-actions .btn-gold-outline {
+      padding: 10px 20px;
+      font-size: 14.5px;
+    }
+
+    @media (max-width: 960px) {
+      .compass-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 900px) {
+      .about-craft-grid, .connect-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 680px) {
+      .compass-grid, .epub-guide-grid { grid-template-columns: 1fr; }
+      .note-deck-card, .subscribe-card, .craft-panel, .about-craft-grid .colophon-card, .connect-grid .contact-card { padding: 22px 18px; }
+    }
+
+    /* Featured Navigation Link & Three Kingdoms Place-of-Honor Showcase */
+    .nav-links a.nav-link-featured {
+      color: var(--gold);
+      font-weight: 600;
+    }
+    [data-theme="washi"] .nav-links a.nav-link-featured {
+      color: var(--crimson);
+    }
+    .tk-spotlight-section {
+      padding: 28px 0 6px;
+    }
+    .tk-banner {
+      position: relative;
+      background:
+        radial-gradient(ellipse 68% 72% at 88% 20%, var(--crimson-glow), transparent 72%),
+        var(--surface);
+      border: 1px solid var(--gold);
+      border-right: 4px solid var(--crimson);
+      border-radius: 16px;
+      padding: 24px 28px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 152px 1fr;
+      gap: 26px;
+      align-items: center;
+    }
+    .tk-watermark {
+      position: absolute;
+      left: 22px;
+      bottom: -8px;
+      font-family: 'Noto Serif JP', serif;
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      opacity: 0.055;
+      pointer-events: none;
+      user-select: none;
+      line-height: 1;
+    }
+    .tk-cover-link {
+      position: relative;
+      z-index: 1;
+      display: block;
+      transition: transform 0.22s ease;
+    }
+    .tk-cover-link:hover { transform: translateY(-3px) scale(1.02); }
+    .tk-cover {
+      width: 100%; height: auto;
+      border-radius: 7px;
+      border: 1px solid rgba(213, 183, 126, 0.58);
+      box-shadow: var(--cover-shadow);
+      display: block;
+    }
+    .tk-content {
+      position: relative;
+      z-index: 1;
+      min-width: 0;
+    }
+    .tk-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: #F4EDE0;
+      background: linear-gradient(135deg, rgba(184, 35, 55, 0.36) 0%, rgba(142, 23, 40, 0.28) 100%);
+      border: 1px solid rgba(213, 183, 126, 0.45);
+      padding: 4px 13px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    [data-theme="washi"] .tk-badge {
+      color: var(--crimson-deep);
+      background: rgba(155, 27, 46, 0.09);
+      border-color: rgba(155, 27, 46, 0.36);
+    }
+    .tk-content h2 {
+      margin: 0 0 4px;
+      font-family: 'David Libre', Georgia, serif;
+      font-size: clamp(1.7rem, 2.7vw, 2.15rem);
+      line-height: 1.15;
+      color: var(--ink);
+    }
+    .tk-sub {
+      font-size: 0.62em;
+      font-weight: 500;
+      color: var(--gold);
+      margin-inline-start: 8px;
+    }
+    [data-theme="washi"] .tk-sub { color: var(--crimson); }
+    .tk-meta {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    .tk-meta strong { color: var(--gold); font-weight: 600; }
+    [data-theme="washi"] .tk-meta strong { color: var(--crimson); }
+    .tk-pitch {
+      margin: 0 0 13px;
+      font-size: 15px;
+      line-height: 1.66;
+      color: var(--ink);
+      max-width: 780px;
+    }
+    .tk-chapters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 15px;
+    }
+    .tk-ch-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: border-color 0.16s ease, background-color 0.16s ease, transform 0.16s ease;
+    }
+    .tk-ch-pill.is-live {
+      background: rgba(213, 183, 126, 0.13);
+      border: 1px solid rgba(213, 183, 126, 0.48);
+      color: var(--gold);
+    }
+    .tk-ch-pill.is-live:hover {
+      background: rgba(213, 183, 126, 0.22);
+      border-color: var(--gold);
+      transform: translateY(-1px);
+    }
+    [data-theme="washi"] .tk-ch-pill.is-live {
+      color: var(--crimson-deep);
+      background: rgba(155, 27, 46, 0.08);
+      border-color: rgba(155, 27, 46, 0.34);
+    }
+    .tk-ch-pill.is-next {
+      background: var(--surface-elevated);
+      border: 1px dashed var(--gold-dim);
+      color: var(--muted);
+    }
+    .tk-ch-pill.is-next:hover {
+      border-color: var(--gold);
+      color: var(--ink);
+    }
+    .tk-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+    .tk-actions .btn-crimson,
+    .tk-actions .btn-gold-outline {
+      padding: 10px 20px;
+      font-size: 14.5px;
+    }
+    .tk-vote-link {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--gold);
+      text-decoration: none;
+      padding: 4px 2px;
+    }
+    [data-theme="washi"] .tk-vote-link { color: var(--crimson); }
+    .tk-vote-link:hover { text-decoration: underline; }
+    @media (max-width: 780px) {
+      .tk-banner {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 22px 18px;
+        gap: 18px;
+      }
+      .tk-cover-link { max-width: 148px; margin: 0 auto; }
+      .tk-sub { display: block; margin-inline-start: 0; margin-top: 3px; font-size: 0.68em; }
+      .tk-chapters, .tk-actions { justify-content: center; }
+      .tk-watermark { display: none; }
+    }
+    .skip-link { position:absolute; inset-inline-start:12px; top:-100px; z-index:999; background:var(--crimson); color:#fff; padding:10px 16px; border-radius:8px; font-weight:700; text-decoration:none; }
+    .skip-link:focus { top:12px; }
+    .mobile-quick-nav { display:none; }
+    .tl-ctrl-btn, .lang-btn, .theme-btn, .filter-pill { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+    .book-stores a { padding: 8px 10px; display: inline-flex; align-items: center; min-height: 38px; }
+    @media (max-width: 960px) {
+      .mobile-quick-nav {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding: 8px 14px;
+        background: var(--topbar-bg);
+        border-bottom: 1px solid var(--gold-dim);
+        white-space: nowrap;
+      }
+      .mobile-quick-nav::-webkit-scrollbar { display: none; }
+      .mobile-quick-nav a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 36px;
+        padding: 4px 12px;
+        border-radius: 999px;
+        border: 1px solid var(--gold-dim);
+        color: var(--gold);
+        text-decoration: none;
+        font-size: 13px;
+        font-weight: 600;
+        flex-shrink: 0;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">דלגו לתוכן הראשי</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#">
+        <svg viewBox="0 0 100 100" width="42" height="42" aria-hidden="true">
+          <rect x="4" y="4" width="92" height="92" rx="10" fill="#AE1E2E" stroke="#F8EEDC" stroke-width="2.5"/>
+          <rect x="11" y="11" width="78" height="78" fill="none" stroke="#F8EEDC" stroke-opacity="0.72" stroke-width="1.2"/>
+          <line x1="50" y1="16" x2="50" y2="84" stroke="#F8EEDC" stroke-opacity="0.35" stroke-width="1"/>
+          <line x1="16" y1="50" x2="84" y2="50" stroke="#F8EEDC" stroke-opacity="0.35" stroke-width="1"/>
+          <text x="68" y="41" text-anchor="middle" fill="#F8EEDC" font-family="'Noto Serif JP','Yu Mincho',serif" font-size="26" font-weight="700">緋</text>
+          <text x="68" y="79" text-anchor="middle" fill="#F8EEDC" font-family="'Noto Serif JP','Yu Mincho',serif" font-size="26" font-weight="700">糸</text>
+          <text x="32" y="41" text-anchor="middle" fill="#F8EEDC" font-family="'Noto Serif JP','Yu Mincho',serif" font-size="26" font-weight="700">文</text>
+          <text x="32" y="79" text-anchor="middle" fill="#F8EEDC" font-family="'Noto Serif JP','Yu Mincho',serif" font-size="26" font-weight="700">庫</text>
+        </svg>
+        <div>
+          <div class="brand-title">הוצאת חוט הארגמן</div>
+          <div class="brand-sub">Crimson Thread Press • ג'קי סורין</div>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="ניווט ראשי">
+        <a href="#three-kingdoms" class="nav-link-featured">שלוש הממלכות (חינם)</a>
+        <a href="#catalog">הקטלוג</a>
+        <a href="#workshop">בעבודה</a>
+        <a href="#craft">אומנות ההוצאה</a>
+        <a href="#about">על ההוצאה</a>
+        <a href="#contact">יצירת קשר</a>
+      </nav>
+      <div class="topbar-actions">
+        <a class="lang-btn" id="langSwitch" data-set-lang="en" href="en/" hreflang="en" lang="en" aria-label="EN: switch to English">EN</a>
+        <button class="theme-btn" id="themeToggle" type="button"><span class="theme-label-full">נייר יפני / לכה כהה</span><span class="theme-label-short">לילה/נייר</span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- PROMO_TRILOGY_START -->
+  <div class="promo-strip" role="region" aria-label="מבצע השקת הטרילוגיה עד 4.1">
+    <div class="promo-strip-inner">
+      <span><strong>מבצע השקת הטרילוגיה (עד 4.1):</strong> "מעבר הבודהיסטווה הגדול • ספר א׳" בעברית להורדה חינם ב־Gumroad (במקום $7, ללא כרטיס אשראי)</span>
+      <a class="promo-strip-btn" href="https://sorinlit.gumroad.com/l/great-bodhisattva-pass-book1-he/TRILOGY" target="_blank" rel="noopener">להורדת ספר א׳ חינם</a>
+    </div>
+  </div>
+  <!-- PROMO_TRILOGY_END -->
+
+  <nav class="mobile-quick-nav" aria-label="ניווט מהיר">
+    <a href="#three-kingdoms">שלוש הממלכות</a>
+    <a href="#catalog">הקטלוג</a>
+    <a href="#workshop">בעבודה</a>
+    <a href="#subscribe">עדכונים</a>
+  </nav>
+  <main id="main">
+    <section class="hero">
+      <div class="jp-watermark" aria-hidden="true">緋糸文庫</div>
+      <div class="container">
+        <span class="eyebrow">ספרים דיגיטליים בעברית • מיפנית ומסינית קלאסית</span>
+        <h1>הוצאת חוט הארגמן</h1>
+        <div class="hero-latin">Crimson Thread Press • Jackie Sorin</div>
+        <div class="thread-knot" aria-hidden="true"><span class="knot-diamond"></span></div>
+        <p class="hero-lead">
+          ספרות יפנית וסינית קלאסית בתרגום ישיר מן המקור לעברית. לכל ספר הערות תרבות ואחרית דבר, כקובץ EPUB ללא DRM. הפרקים הראשונים פתוחים לקריאה באתר.
+        </p>
+        <div class="hero-actions">
+          <a class="btn-crimson" href="samples/daibosatsu-toge-01-he.html">לקריאת הפרקים הראשונים של מעבר הבודהיסטווה א׳</a>
+          <a class="btn-gold-outline" href="samples/three-kingdoms-ch01-he.html">שלוש הממלכות: פרק א׳ חינם</a>
+          <a class="btn-gold-outline" href="#catalog">לכל הספרים</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="three-kingdoms" class="tk-spotlight-section" aria-label="רומן שלוש הממלכות: קריאה חופשית בהמשכים">
+      <div class="container">
+        <div class="tk-banner">
+          <span class="tk-watermark" lang="zh-Hant" aria-hidden="true">三國演義</span>
+          <a class="tk-cover-link" href="samples/three-kingdoms-ch01-he.html" aria-label="לקריאת פרק א׳ של רומן שלוש הממלכות חינם">
+            <img class="tk-cover" src="assets/cover-three-kingdoms-01-he-410.jpg" srcset="assets/cover-three-kingdoms-01-he-410.jpg 410w, assets/cover-three-kingdoms-01-he.jpg 800w" sizes="(max-width: 900px) 180px, 210px" width="410" height="615" fetchpriority="high" alt="כריכת רומן שלוש הממלכות: שבועת גן האפרסקים בתרגום ישיר מסינית קלאסית מאת ג'קי סורין, הוצאת חוט הארגמן" />
+          </a>
+          <div class="tk-content">
+            <span class="tk-badge">פרויקט בהמשכים • קריאה חופשית ובלעדית באתר • מסינית קלאסית</span>
+            <h2>רומן שלוש הממלכות <span class="tk-sub">שבועת גן האפרסקים • תרגום עברי ישיר בהמשכים</span></h2>
+            <div class="tk-meta">
+              לואו גואנג'ונג (<span class="jp-tag" lang="zh-Hant">三國演義</span>, המאה ה־14) • מסינית קלאסית, ניקוד, הערות ומקרא דמויות: <strong>ג'קי סורין</strong>
+            </div>
+            <p class="tk-pitch">
+              האפוס הקלאסי של סין העתיקה מתפרסם כאן חינם ובהמשכים, בלעדית באתר ההוצאה. פרק א׳ פתוח כעת במלואו עם ניקוד מדויק, 11 הערות שוליים קופצות, מקרא דמויות ומידות ללא ספוילרים וחותמות אבן מקוריות.
+            </p>
+            <div class="tk-chapters" aria-label="פרקי הסדרה">
+              <a class="tk-ch-pill is-live" href="samples/three-kingdoms-ch01-he.html">&#10003; פרק א׳: שבועת גן האפרסקים (פתוח לקריאה)</a>
+              <a class="tk-ch-pill is-next" href="#subscribe">פרק ב׳ • בעבודה (הרשמה לעדכון)</a>
+            </div>
+            <div class="tk-actions">
+              <a class="btn-crimson" href="samples/three-kingdoms-ch01-he.html">קריאת פרק א׳ חינם באתר</a>
+              <a class="btn-gold-outline" href="#subscribe">עדכנו אותי כשפרק ב׳ עולה</a>
+              <a class="tk-vote-link" href="#workshop">הצביעו לקידום פרק ב׳ &larr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="start-here" style="padding-top: 34px; padding-bottom: 12px;">
+      <div class="container">
+        <div class="sec-head" style="margin-bottom: 28px;">
+          <div class="sec-kicker">מאיפה להתחיל?</div>
+          <h2>בחרו קריאה לפי מצב הרוח</h2>
+        </div>
+        <div class="compass-grid">
+          <a class="compass-card" href="samples/ten-nights-he.html">
+            <span class="compass-tag">כ־30 דקות • חלומי ומכושף</span>
+            <h3>עשרה לילות של חלומות</h3>
+            <p>עשרה חלומות קצרים, מסתוריים ומהפנטים לערב קריאה אחד.</p>
+            <span class="compass-cta">לפרק הראשון &larr;</span>
+          </a>
+          <a class="compass-card" href="samples/daibosatsu-toge-01-he.html">
+            <span class="compass-tag">אפוס סמוראים • 3 כרכים</span>
+            <h3>מעבר הבודהיסטווה הגדול א׳</h3>
+            <p>סייף אפל, מסע נקמה ו־34 איורי סומי־אה ושין־הנגה.</p>
+            <span class="compass-cta">לפרקים א׳–ג׳ &larr;</span>
+          </a>
+          <a class="compass-card" href="samples/moon-over-the-mountain-he.html">
+            <span class="compass-tag">פילוסופיה ואומנות • מלאה חינם</span>
+            <h3>ירח מעל ההר</h3>
+            <p>משורר ההופך לטיגריס ביערות הלילה ונובלה על שלמות בקשת.</p>
+            <span class="compass-cta">לקריאה מלאה חינם &larr;</span>
+          </a>
+          <a class="compass-card" href="samples/under-the-cherry-blossoms-he.html">
+            <span class="compass-tag">מעשייה אפלה • מהפנטת</span>
+            <h3>תחת פריחת עצי הדובדבן</h3>
+            <p>שתי נובלות של אנגו סאקאגוצ'י בהרי יפן: שודד דרכים ביער דובדבן פורח ופסל עץ שנשלח לפסל נסיכה.</p>
+            <span class="compass-cta">למבוא ולטעימה &larr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">הקטלוג</div>
+          <h2>מהדורות הוצאת חוט הארגמן</h2>
+          <p>קובצי <code>EPUB 3.0</code> תקניים, נטולי DRM ומעומדים בעברית ספרותית מימין לשמאל.</p>
+        </div>
+        <div class="catalog-filters" role="group" aria-label="סינון קטלוג">
+          <button class="filter-pill" type="button" data-filter="all" aria-pressed="true">הכול (10)</button>
+          <button class="filter-pill" type="button" data-filter="daibosatsu" aria-pressed="false">מעבר הבודהיסטווה (3)</button>
+          <button class="filter-pill" type="button" data-filter="short" aria-pressed="false">קלאסיקה קצרה (3)</button>
+          <button class="filter-pill" type="button" data-filter="english" aria-pressed="false">English Kindle (4)</button>
+        </div>
+      </div>
+
+      <div class="catalog-wide">
+        <div class="catalog-3col">
+          <aside class="catalog-side catalog-side-timeline" id="timeline" aria-label="ציר הזמן של הספרייה">
+            <div class="tl-shell">
+              <div class="tl-controls">
+                <div class="tl-controls-right">
+                  <span class="tl-head-kicker">מסע בזמן ובמרחב</span>
+                  <h2 class="tl-head-title">ציר הזמן של הספרייה</h2>
+                  <span class="tl-rail-label">כ־2,300 שנה • 7 תחנות</span>
+                </div>
+                <div class="tl-controls-left">
+                  <button class="tl-ctrl-btn" id="tlPrevBtn" type="button" aria-label="התחנה הקודמת">&#9650; הקודם</button>
+                  <span class="tl-counter" id="tlCounter" dir="ltr">1 / 7</span>
+                  <button class="tl-ctrl-btn" id="tlNextBtn" type="button" aria-label="התחנה הבאה">הבא &#9660;</button>
+                </div>
+              </div>
+
+              <div class="tl-rail-wrap" id="tlRailWrap" role="region" aria-label="ציר זמן אנכי אינטראקטיבי">
+                <div class="tl-rail" id="tlRail">
+                  <div class="tl-line" aria-hidden="true"></div>
+
+                  <button class="tl-node is-active" type="button" data-tl-idx="0" aria-current="true">
+                    <span class="tl-dot" aria-hidden="true"></span>
+                    <span class="tl-thumb-frame"><img src="assets/cover-master-archer-he.jpg" alt="אמן הקשת" loading="lazy" width="26" height="42" /></span>
+                    <span class="tl-node-text">
+                      <span class="tl-node-era">המאה ה־4 לפנה"ס</span>
+                      <span class="tl-node-title">אמן הקשת</span>
+                      <span class="tl-node-book">מתוך "ירח מעל ההר"</span>
+                    </span>
+                  </button>
+
+                  <button class="tl-node" type="button" data-tl-idx="1">
+                    <span class="tl-dot" aria-hidden="true"></span>
+                    <span class="tl-thumb-frame"><img src="assets/cover-li-ling-he.jpg" alt="לי לינג" loading="lazy" width="26" height="42" /></span>
+                    <span class="tl-node-text">
+                      <span class="tl-node-era">99 לפנה"ס</span>
+                      <span class="tl-node-title">לי לינג</span>
+                      <span class="tl-node-book">מתוך "ירח מעל ההר"</span>
+                    </span>
+                  </button>
+
+                  <button class="tl-node" type="button" data-tl-idx="2">
+                    <span class="tl-dot" aria-hidden="true"></span>
+                    <span class="tl-thumb-frame"><img src="assets/cover-three-kingdoms-01-he.jpg" alt="רומן שלוש הממלכות" loading="lazy" width="26" height="42" /></span>
+                    <span class="tl-node-text">
+                      <span class="tl-node-era">184 לספירה</span>
+                      <span class="tl-node-title">שלוש הממלכות</span>
+                    </span>
+                  </button>
+
+                  <button class="tl-node" type="button" data-tl-idx="3">
+                    <span class="tl-dot" aria-hidden="true"></span>
+                    <span class="tl-thumb-frame"><img src="assets/cover-moon-over-the-mountain-he.jpg" alt="ירח מעל ההר" loading="lazy" width="26" height="42" /></span>
+                    <span class="tl-node-text">
+                      <span class="tl-node-era">המאה ה־8</span>
+                      <span class="tl-node-title">ירח מעל ההר</span>
+                    </span>
+                  </button>
+
+                  <button class="tl-node" type="button" data-tl-idx="4">
+                    <span class="tl-dot" aria-hidden="true"></span>
+                    <span class="tl-thumb-frame"><img src="assets/cover-under-the-cherry-blossoms-he.jpg" alt="תחת פריחת עצי הדובדבן" loading="lazy" width="26" height="42" /></span>
+                    <span class="tl-node-text">
+                      <span class="tl-node-era">יפן הקדומה</span>
+                      <span class="tl-node-title">פריחת הדובדבן</span>
+                    </span>
+                  </button>
+
+                  <button class="tl-node" type="button" data-tl-idx="5">
+                    <span class="tl-dot" aria-hidden="true"></span>
+                    <span class="tl-thumb-frame"><img src="assets/cover-daibosatsu-toge-01-he.jpg" alt="מעבר הבודהיסטווה הגדול" loading="lazy" width="26" height="42" /></span>
+                    <span class="tl-node-text">
+                      <span class="tl-node-era"><bdi dir="ltr">1860–1863</bdi></span>
+                      <span class="tl-node-title">מעבר הבודהיסטווה</span>
+                    </span>
+                  </button>
+
+                  <button class="tl-node" type="button" data-tl-idx="6">
+                    <span class="tl-dot" aria-hidden="true"></span>
+                    <span class="tl-thumb-frame"><img src="assets/cover-ten-nights-he.jpg" alt="עשרה לילות של חלומות" loading="lazy" width="26" height="42" /></span>
+                    <span class="tl-node-text">
+                      <span class="tl-node-era">1908</span>
+                      <span class="tl-node-title">עשרה לילות</span>
+                    </span>
+                  </button>
+                </div>
+              </div>
+
+              <article class="tl-stage" id="tlStage" aria-live="polite">
+                <div class="tl-stage-top">
+                  <a class="tl-stage-cover-link" id="tlStageCoverLink" href="samples/moon-over-the-mountain-he.html" aria-label="לקריאת הטעימה של היצירה הנבחרת">
+                    <img class="tl-stage-cover" id="tlStageImg" src="assets/cover-master-archer-he.jpg" alt="כריכת הנובלה אמן הקשת מתוך הספר ירח מעל ההר" />
+                  </a>
+                  <div class="tl-stage-top-text">
+                    <span class="tl-pill-era" id="tlStageEra">תקופת המדינות הלוחמות • המאות ה־4 עד ה־3 לפנה"ס</span>
+                    <h3 class="tl-stage-title" id="tlStageTitle">אמן הקשת (מתוך "ירח מעל ההר")</h3>
+                    <a class="tl-pill-book" id="tlStageBook" href="#book-03">כלול בכרך: ירח מעל ההר</a>
+                  </div>
+                </div>
+                <span class="tl-pill-loc" id="tlStageLoc">האנדאן בירת ממלכת ג'או והר חואו ברכס טאיחאנג (סין)</span>
+                <div class="tl-stage-meta" id="tlStageMeta">נכתב ב־1942 • אטסושי נאקאג'ימה • בתרגום ישיר מיפנית מאת ג'קי סורין</div>
+                <p class="tl-stage-desc" id="tlStageDesc">משל דאואיסטי מושחז על ג'י צ'אנג, קשת חדור שאפתנות מן העיר האנדאן, שיוצא אל פסגות רכס טאיחאנג בחיפוש אחר שלמות הירייה ומגלה לבסוף את הירייה שבאי־הירייה.</p>
+                <div class="tl-stage-actions">
+                  <a class="btn-crimson" id="tlStageSample" href="samples/moon-over-the-mountain-he.html">לקריאת הטעימה</a>
+                  <a class="btn-gold-outline" id="tlStageCatalog" href="#book-03">ל"ירח מעל ההר" בקטלוג</a>
+                </div>
+              </article>
+            </div>
+          </aside>
+
+          <div class="catalog-main">
+        <article class="exhibition-card" id="book-04" data-cat="daibosatsu">
+          <div class="cover-stage">
+            <img class="book-cover" src="assets/cover-daibosatsu-toge-01-he-410.jpg" srcset="assets/cover-daibosatsu-toge-01-he-410.jpg 410w, assets/cover-daibosatsu-toge-01-he.jpg 800w" sizes="(max-width: 900px) 180px, 205px" alt="כריכת הספר מגילת קוגן איטו־ריו מאת קאיזאן נאקאזאטו בהוצאת חוט הארגמן" loading="lazy" width="410" height="656" />
+          </div>
+          <div class="book-info">
+            <span class="badge-edition">כותר מס' 4 • מהדורה עברית מוערת ומאוירת • זמין כעת לרכישה <span class="start-here-badge">התחילו כאן</span></span>
+            <h3>מעבר הבודהיסטווה הגדול <span style="display:block;font-size:0.6em;font-weight:500;color:var(--muted);margin-top:4px">ספר א׳: מגילת קוגן איטו־ריו</span></h3>
+            <div class="book-meta">
+              קאיזאן נאקאזאטו (<span class="jp-tag" lang="ja">大菩薩峠</span>, 1913) • מיפנית, הערות ואחרית דבר: <strong>ג'קי סורין</strong>
+            </div>
+            <p class="book-blurb">
+              סייף צעיר מטפס לבדו אל מעבר דאיבוסאצו. ליד המקדש שבפסגה נחים עולה רגל זקן ונכדתו. מה שקורה שם פותח מסע נקמה שנמשך אל אדו ואל קיוטו. ספר א׳ של הרומן שקאיזאן נאקאזאטו החל לפרסם בעיתון ב־1913, בתרגום ישיר מיפנית. 32 פרקים, 34 איורים ו־57 הערות תרבות.
+            </p>
+            <details class="foreword-details">
+              <summary>קריאת פתח הדבר כאן (על הספר והמחבר)</summary>
+              <p>בשנת 1913 החל העיתון הטוקיואי "מיאקו שינבון" לפרסם בהמשכים רומן היסטורי מאת סופר צעיר ולא מוכר במיוחד, קאיזאן נאקאזאטו (1885–1944). הפרסום נמשך כמעט שלושים שנה והתרחב לארבעים ואחד כרכים, אחד הרומנים הארוכים ביותר בספרות היפנית. היצירה נחשבת לאחד ממקורותיה של מסורת סיפורי הסמוראים האפלים, שהשפיעה לימים על הקולנוע היפני ועל המנגה, והרומן עצמו עובד לקולנוע פעמים רבות.</p>
+              <p>עלילת <em>מעבר הבודהיסטווה הגדול</em> נפתחת בשלהי תקופת אדו, כשהסדר השלטוני של השוגונים מתחיל להתערער. על פסגת מעבר הרים שטוף רוח אביבית מופיע ריונוסוקה צוקואה, סייף צעיר וחסר רחמים. הוא אינו גיבור מוסרי במובן המקובל. די במפגש אקראי איתו כדי להפוך את חייהם של אחרים על פיהם ולהצית שרשרת של נקמות ונדודים.</p>
+              <p>ספר א׳, <em>מגילת קוגן איטו־ריו</em>, נקרא על שם ענף מקומי של "אסכולת החרב האחת" שבה צמחו הסייפים שבמרכז העלילה. מהדורה עברית מוערת ראשונה זו תורגמה ישירות מן המקור היפני בליווי הערות תרבות קצרות.</p>
+            </details>
+            <div class="spec-line">
+              <span class="spec-item">EPUB 3.0 ללא DRM</span>
+              <span class="spec-item">32 פרקים (ספר א׳)</span>
+              <span class="spec-item">34 איורי סומי־אה ושין־הנגה</span>
+              <span class="spec-item">57 הערות תרבות ואחרית דבר</span>
+              <span class="spec-item">הוצאת חוט הארגמן • דצמבר 2026 • 140 עמודים</span>
+            </div>
+            <div class="book-cta-row">
+              <!-- PROMO_TRILOGY_START --><a class="btn-crimson" href="https://sorinlit.gumroad.com/l/great-bodhisattva-pass-book1-he/TRILOGY" target="_blank" rel="noopener">להורדה חינם עד 4.1 (במקום $7)</a><!-- PROMO_TRILOGY_END -->
+              <a class="btn-gold-outline" href="samples/daibosatsu-toge-01-he.html">קריאת פרקים א׳–ג׳ חינם</a>
+              <a class="btn-gold-outline" href="https://www.goodreads.com/book/show/269724721" target="_blank" rel="noopener">עמוד הספר ב־Goodreads</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="exhibition-card" id="book-05" data-cat="daibosatsu">
+          <div class="cover-stage">
+            <img class="book-cover" src="assets/cover-daibosatsu-toge-02-he-410.jpg" srcset="assets/cover-daibosatsu-toge-02-he-410.jpg 410w, assets/cover-daibosatsu-toge-02-he.jpg 800w" sizes="(max-width: 900px) 180px, 205px" alt="כריכת הספר מגילת הר סוזוקה (ספר ב׳) מאת קאיזאן נאקאזאטו בהוצאת חוט הארגמן" loading="lazy" width="410" height="656" />
+          </div>
+          <div class="book-info">
+            <span class="badge-edition">כותר מס' 5 • מהדורה עברית מוערת ומאוירת • זמין כעת לרכישה</span>
+            <h3>מעבר הבודהיסטווה הגדול <span style="display:block;font-size:0.6em;font-weight:500;color:var(--muted);margin-top:4px">ספר ב׳: מגילת הר סוזוקה</span></h3>
+            <div class="book-meta">
+              קאיזאן נאקאזאטו (<span class="jp-tag" lang="ja">鈴鹿山の巻</span>, 1913–1914) • מיפנית, הערות ואחרית דבר: <strong>ג'קי סורין</strong>
+            </div>
+            <p class="book-blurb">
+              ההמשך הישיר לספר א׳ של הרומן ההיסטורי מאת קאיזאן נאקאזאטו בתרגום עברי ראשון ומוער ישירות מן המקור היפני. שלג חורפי מכסה את סמטאות שינסנזה באדו, זיכרון המפגש עם הסייף טוראנוסוקה שימאדה רודף את ריונוסוקה צוקואה, אומאצו ויוהאצ'י נמלטים אל סמטאות העוני והדרך נפתחת מערבה לאורך טוקאידו אל גשם הדמעות של מעבר הר סוזוקה. מהדורה מלאה ב־17 פרקים עם 19 איורים (סומי־אה ושין־הנגה) ו־34 הערות תרבות.
+            </p>
+            <details class="foreword-details">
+              <summary>קריאת פתח הדבר כאן (על הספר והמחבר)</summary>
+              <p><em>מגילת הר סוזוקה</em> היא ספר ב׳ של <em>מעבר הבודהיסטווה הגדול</em>, הרומן ההיסטורי רחב היריעה שפרסם קאיזאן נאקאזאטו (1885–1944) בהמשכים בעיתונות היפנית משנת 1913 ואילך. היצירה, שגדלה על פני קרוב לשלושים שנה לארבעים ואחד כרכים, עיצבה במידה רבה את דמות הסמוראי הבודד והקודר בספרות, בקולנוע ובמנגה של יפן.</p>
+              <p>עלילת הכרך נפתחת למחרת אירועי הסיום של ספר א׳, <em>מגילת קוגן איטו־ריו</em>. שלג חורפי כבד יורד על אדו, וריונוסוקה צוקואה מסתתר בשכונת שינסנזה תחת השם הבדוי ריוטארו יושידה עם אוהאמה ובנם הפעוט איקוטארו, כשמחשבותיו עדיין נתונות למפגש המטלטל עם הסייף טוראנוסוקה שימאדה. במקביל משרתים אומאצו ויוהאצ'י בבית ההאטאמוטו קאמיו, והיומה אוצוקי ממשיך לחפש את רוצח אחיו ברחובות העיר. מן החדר הסגור מפני השלג ומן הסמטאות הדחוסות של אדו יוצאת העלילה אל הדרכים הראשיות ואל גשמי המעבר ההררי.</p>
+              <p>שמו של הכרך לקוח מהר סוזוקה, מעבר הרים גשום ותלול בדרך טוקאידו המחברת בין אדו לקיוטו, שנקשר מאז ימי הביניים לשירי נוודים, לאגדות עם ולפיוטי פרישה מן העולם. מהדורה עברית מוערת ראשונה זו תורגמה ישירות מן המקור היפני בליווי הערות תרבות קצרות.</p>
+            </details>
+            <div class="spec-line">
+              <span class="spec-item">EPUB 3.0 ללא DRM</span>
+              <span class="spec-item">17 פרקים (ספר ב׳)</span>
+              <span class="spec-item">19 איורי סומי־אה ושין־הנגה</span>
+              <span class="spec-item">34 הערות תרבות ואחרית דבר</span>
+              <span class="spec-item">הוצאת חוט הארגמן • דצמבר 2026</span>
+            </div>
+            <div class="book-cta-row">
+              <a class="btn-crimson" href="https://sorinlit.gumroad.com/l/great-bodhisattva-pass-book2-he" target="_blank" rel="noopener">לרכישת המהדורה הדיגיטלית ($5)</a>
+              <a class="btn-gold-outline" href="samples/daibosatsu-toge-02-he.html">קריאת פרקים א׳–ב׳ חינם</a>
+              <a class="btn-gold-outline" href="https://www.goodreads.com/book/show/270343993" target="_blank" rel="noopener">עמוד הספר ב־Goodreads</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="exhibition-card" id="book-06" data-cat="daibosatsu">
+          <div class="cover-stage">
+            <img class="book-cover" src="assets/cover-daibosatsu-toge-03-he-410.jpg" srcset="assets/cover-daibosatsu-toge-03-he-410.jpg 410w, assets/cover-daibosatsu-toge-03-he.jpg 800w" sizes="(max-width: 900px) 180px, 205px" alt="כריכת הספר מגילת מיבו ושימאברה (ספר ג׳) מאת קאיזאן נאקאזאטו בהוצאת חוט הארגמן" loading="lazy" width="410" height="656" />
+          </div>
+          <div class="book-info">
+            <span class="badge-edition">כותר מס' 6 • מהדורה עברית מוערת ומאוירת • זמין כעת לרכישה</span>
+            <h3>מעבר הבודהיסטווה הגדול <span style="display:block;font-size:0.6em;font-weight:500;color:var(--muted);margin-top:4px">ספר ג׳: מגילת מיבו ושימאברה</span></h3>
+            <div class="book-meta">
+              קאיזאן נאקאזאטו (<span class="jp-tag" lang="ja">壬生と島原の巻</span>, 1914) • מיפנית, הערות ואחרית דבר: <strong>ג'קי סורין</strong>
+            </div>
+            <p class="book-blurb">
+              ספר ג׳ החותם את הטרילוגיה הפותחת של הרומן ההיסטורי מאת קאיזאן נאקאזאטו בתרגום עברי ראשון ומוער ישירות מן המקור היפני. מן השקט של פונדק באוצו חוצה ריונוסוקה צוקואה אל קיוטו של שנת 1863, בין מחנה הלוחמים של השינסנגומי בכפר מיבו לבין הפנסים העתיקים של רובע שימאברה ובית סומיה, עד לדרכי יאמאטו. מהדורה מלאה ב־17 פרקים עם 19 איורי פנים (סומי־אה ושין־הנגה) ו־67 הערות תרבות.
+            </p>
+            <details class="foreword-details">
+              <summary>קריאת פתח הדבר כאן (על הספר והמחבר)</summary>
+              <p><em>מגילת מיבו ושימאברה</em> היא ספר ג׳ של <em>מעבר הבודהיסטווה הגדול</em>, הרומן ההיסטורי רחב היריעה שפרסם קאיזאן נאקאזאטו (1885–1944) בהמשכים בעיתונות היפנית החל משנת 1913. ספר זה חותם את הטרילוגיה הפותחת של היצירה, שנמשכה כמעט שלושים שנה ועיצבה את דמות הסמוראי הנווד והקודר בספרות ובקולנוע של יפן.</p>
+              <p>עלילת הכרך נפתחת בעיירת האגם אוצו, שלושה רי בלבד משערי קיוטו, מיד לאחר סיום <em>מגילת הר סוזוקה</em>. על רקע שנת בונקיו השלישית (1863), כאשר הבירה הקיסרית מוצפת לוחמים יריבים ומתנקשים, חוצה ריונוסוקה צוקואה את הדרך אל קיוטו. במקביל מצטלבים שוב נתיביהם של היומה אוצוקי, אומאצו, שיצ'יביי מאוראג'וקו ויוהאצ'י סביב שני מוקדים סמוכים אך הפוכים זה לזה: מחנה הלוחמים בכפר מיבו ופנסיו של רובע השעשועים העתיק שימאברה.</p>
+              <p>מהדורה עברית מוערת ראשונה זו תורגמה ישירות מן המקור היפני בליווי הערות תרבות קצרות.</p>
+            </details>
+            <div class="spec-line">
+              <span class="spec-item">EPUB 3.0 ללא DRM</span>
+              <span class="spec-item">17 פרקים (ספר ג׳)</span>
+              <span class="spec-item">19 איורי סומי־אה ושין־הנגה</span>
+              <span class="spec-item">67 הערות תרבות ואחרית דבר</span>
+              <span class="spec-item">הוצאת חוט הארגמן • דצמבר 2026</span>
+            </div>
+            <div class="book-cta-row">
+              <a class="btn-crimson" href="https://sorinlit.gumroad.com/l/great-bodhisattva-pass-book3-he" target="_blank" rel="noopener">לרכישת המהדורה הדיגיטלית ($7)</a>
+              <a class="btn-gold-outline" href="samples/daibosatsu-toge-03-he.html">קריאת פרקים א׳–ב׳ חינם</a>
+              <a class="btn-gold-outline" href="https://www.goodreads.com/book/show/270344321" target="_blank" rel="noopener">עמוד הספר ב־Goodreads</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="exhibition-card" id="book-03" data-cat="short">
+          <div class="cover-stage">
+            <img class="book-cover" src="assets/cover-moon-over-the-mountain-he-410.jpg" srcset="assets/cover-moon-over-the-mountain-he-410.jpg 410w, assets/cover-moon-over-the-mountain-he.jpg 800w" sizes="(max-width: 900px) 180px, 205px" alt="כריכת הספר ירח מעל ההר מאת אטסושי נאקאג'ימה בהוצאת חוט הארגמן" loading="lazy" width="410" height="656" />
+          </div>
+          <div class="book-info">
+            <span class="badge-edition">כותר מס' 3 • מהדורה עברית מוערת ומאוירת • זמין כעת לרכישה</span>
+            <h3>ירח מעל ההר <span style="display:block;font-size:0.6em;font-weight:500;color:var(--muted);margin-top:4px">אמן הקשת • לי לינג • שלוש נובלות בכרך אחד</span></h3>
+            <div class="book-meta">
+              אטסושי נאקאג'ימה (<span class="jp-tag" lang="ja">山月記・名人伝・李陵</span>, 1942–1943) • מיפנית, הערות ואחרית דבר: <strong>ג'קי סורין</strong>
+            </div>
+            <p class="book-blurb">
+              משורר נעלם ביער, וידיד ותיק מזהה את קולו מפיו של טיגריס. קשת מתאמן שנים, עד שהוא שוכח מהי קשת. המצביא לי לינג נלחם בשולי מדבר גובי, ובחצר הקיסר דנים בגורלו. שלוש נובלות של אטסושי נאקאג'ימה (1942–1943) בתרגום ישיר מיפנית, עם 23 הערות תרבות ואחרית דבר.
+            </p>
+            <details class="foreword-details">
+              <summary>קריאת פתח הדבר כאן (על הספר והמחבר)</summary>
+              <p>אטסושי נאקאג'ימה (1909–1942) חי חיים קצרים להכאיב, ומת מאסתמה קשה בגיל שלושים ושלוש בלבד, בסוף השנה שבה ראו אור רוב יצירותיו הגדולות. אף שגוף יצירתו מצומצם בהיקפו, הוא נמנה עם עמודי התווך של הספרות היפנית המודרנית, בזכות דיוק לשוני נדיר ומבט פילוסופי חד אל תהומות הגאווה והנפש.</p>
+              <p>הכרך שלפנינו מאגד בכרך עברי מוער ראשון את שלוש יצירות המופת הקנוניות שלו, המתרחשות כולן בסין העתיקה ונבחנות מבעד לעין יפנית מודרנית. ב"ירח מעל ההר" (1942), מפקח קיסרי פוגש בחשכת היער טיגריס המדבר בקולו של ידידו המשורר שנעלם ואיבד את אנושיותו בשל גאוותו הפחדנית. ב"אמן הקשת" (1942), קשת צעיר מקדיש חיים שלמים לליטוש אומנותו לכדי שלמות נטולת פשרות, עד שהוא מגיע אל מעבר לקשת עצמה. ובנובלה "לי לינג" (שפורסמה ב־1943, לאחר מותו), מצביא אבוד, היסטוריון מושפל ושליח עיקש מעמידים למבחן את מושגי הכבוד, הבגידה והנאמנות בשולי מדבר גובי.</p>
+              <p>שלוש היצירות מוגשות כאן בתרגום ישיר מן המקור היפני, בליווי הערות תרבות קצרות ואחרית דבר בסוף הספר.</p>
+            </details>
+            <div class="spec-line">
+              <span class="spec-item">EPUB 3.0 ללא DRM</span>
+              <span class="spec-item">שלוש נובלות בכרך אחד</span>
+              <span class="spec-item">3 איורי סומי־אה ומפת מערכה</span>
+              <span class="spec-item">23 הערות תרבות ואחרית דבר</span>
+              <span class="spec-item">הוצאת חוט הארגמן • דצמבר 2026 • 67 עמודים</span>
+            </div>
+            <div class="book-cta-row">
+              <a class="btn-crimson" href="https://sorinlit.gumroad.com/l/moon-over-the-mountain-he" target="_blank" rel="noopener">לרכישת המהדורה הדיגיטלית ($3.99)</a>
+              <a class="btn-gold-outline" href="samples/moon-over-the-mountain-he.html">קריאת "ירח מעל ההר" חינם</a>
+              <a class="btn-gold-outline" href="samples/moon-over-the-mountain-he.html#li-ling">טעימת קרב מ"לי לינג"</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="exhibition-card" id="book-02" data-cat="short">
+          <div class="cover-stage">
+            <img class="book-cover" src="assets/cover-under-the-cherry-blossoms-he-410.jpg" srcset="assets/cover-under-the-cherry-blossoms-he-410.jpg 410w, assets/cover-under-the-cherry-blossoms-he.jpg 800w" sizes="(max-width: 900px) 180px, 205px" alt="כריכת הספר תחת פריחת עצי הדובדבן מאת אנגו סאקאגוצ'י בהוצאת חוט הארגמן" loading="lazy" width="410" height="656" />
+          </div>
+          <div class="book-info">
+            <span class="badge-edition badge-wip">כותר מס' 2 • מהדורה עברית מוערת • בקרוב בחנויות בישראל</span>
+            <h3>תחת פריחת עצי הדובדבן <span style="display:block;font-size:0.6em;font-weight:500;color:var(--muted);margin-top:4px">כולל הנובלה "הנסיכה יונאגה ומימיו"</span></h3>
+            <div class="book-meta">
+              אנגו סאקאגוצ'י (<span class="jp-tag" lang="ja">桜の森の満開の下・夜長姫と耳男</span>, 1947–1952) • מיפנית, הערות ואחרית דבר: <strong>ג'קי סורין</strong>
+            </div>
+            <p class="book-blurb">
+              שתי מעשיות אפלות ומצמררות מאת אנגו סאקאגוצ'י, מן הקולות החריפים והחתרניים של ספרות יפן המודרנית: שודד הרים המתעמת עם אימת יער הדובדבנים הפורח ועם גחמותיה הקטלניות של האישה שחטף, וגלף עץ צעיר מהרי הידה הנשאב אל עולמה האכזר של נסיכה שחיוכה התמים מסתיר תהום. מהדורה עברית מוערת ראשונה בתרגום ישיר מיפנית.
+            </p>
+            <div class="wip-notice" role="note">
+              <strong>בקרוב בחנויות הספרים בישראל:</strong> התרגום המוער של שתי הנובלות, 17 הערות התרבות ואחרית הדבר הושלם, והמהדורה אינה זמינה לרכישה בחנויות עדיין. ניתן לקרוא כעת את המבוא וטעימת פתיחה מתוך הנובלה הראשונה.
+            </div>
+            <details class="foreword-details">
+              <summary>קריאת פתח הדבר כאן (אחרי האפר)</summary>
+              <p>באפריל 1946, כשערים שלמות ביפן עדיין שכבו באפר הפצצות, פרסם אנגו סאקאגוצ'י (1906–1955) את המסה הקצרה "על ההתדרדרות", "דאראקורון". מול מדינה מוכה והמומה הוא ביקש בקול בוטה לוותר על הקדושה המאולצת של השלטון הקיסרי, להפסיק לעשות מגיבורי המלחמה ומאלמנותיה סמלים טהורים של הקרבה, ולחזור אל מה שנותר באמת: בשר ודם, תשוקה, פחד וחולשה אנושית. המסה טלטלה את יפן שאחרי המלחמה והפכה בן־לילה למניפסט של דור שלם שמאס בנימוס הרשמי ובאשליות.</p>
+              <p>אבל סאקאגוצ'י לא הסתפק בוויכוח עיתונאי. בשנים הבאות הוא לקח את הסמלים המקודשים ביותר של התרבות היפנית ופירק אותם מבפנים. פריחת עצי הדובדבן, שהייתה בתקופת אדו זירה לפיקניקים שמחים של סאקה ודנגו, והפכה במלחמה לסמל תעמולה של הקרבה אצילית וטייסי קמיקאזה, מקבלת אצלו פנים אחרות לגמרי: כשמסלקים את ההמון מתחת לענפים, היופי הפורח הופך לאימה קרה וגופנית. באותה רוח הוא מעלה הד של האגדה היפנית העתיקה על הנסיכה הזוהרת מ"מעשה חותך הבמבוק", והופך אותה על פיה, בלי מוסר השכל ובלי תמימות שמבטיחה גאולה.</p>
+              <p>הכרך שלפנינו מפגיש שתי נובלות אפלות שנולדו מן המהלך הזה ונכתבו בהפרש של חמש שנים. ב"תחת פריחת עצי הדובדבן" (1947), שודד הרים ממעבר סוזוקה לוקח על גבו אישה יפה מן הבירה, ומגלה עד מהרה שגחמותיה ושקט היער הפורח מטילים עליו פחד גדול בהרבה מכל צרה שידע בהרים. ב"הנסיכה יונאגה ומימיו" (1952), גלף עץ צעיר וגאוותן מהרי הידה נקרא לאחוזתו של אדון עשיר כדי לגלף פסל קדוש לנסיכה בת שלוש־עשרה, שחיוכה התמים מעורר בו חרדה שאינו מצליח להסביר.</p>
+              <p>שתי היצירות מובאות כאן לראשונה בעברית בתרגום ישיר מן המקור היפני, לצד הערות תרבות קצרות ואחרית דבר בסוף הספר על דמותו הסוערת של אנגו סאקאגוצ'י.</p>
+            </details>
+            <div class="spec-line">
+              <span class="spec-item">שתי נובלות אפלות בקובץ אחד</span>
+              <span class="spec-item">17 הערות תרבות ואחרית דבר</span>
+              <span class="spec-item">בקרוב בחנויות בישראל</span>
+            </div>
+            <div class="book-cta-row">
+              <a class="btn-crimson" href="samples/under-the-cherry-blossoms-he.html">קריאת המבוא וטעימת פתיחה</a>
+              <a class="btn-gold-outline" href="#subscribe">עדכנו אותי כשהספר ייצא</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="exhibition-card" id="book-01" data-cat="short">
+          <div class="cover-stage">
+            <img class="book-cover" src="assets/cover-ten-nights-he-410.jpg" srcset="assets/cover-ten-nights-he-410.jpg 410w, assets/cover-ten-nights-he.jpg 800w" sizes="(max-width: 900px) 180px, 205px" alt="כריכת הספר עשרה לילות של חלומות מאת נאטסומה סוסקי בהוצאת חוט הארגמן" loading="lazy" width="410" height="656" />
+          </div>
+          <div class="book-info">
+            <span class="badge-edition">כותר מס' 1 • זמין כעת לרכישה</span>
+            <h3>עשרה לילות של חלומות</h3>
+            <div class="book-meta">
+              נאטסומה סוסקי (<span class="jp-tag" lang="ja">夢十夜</span>, 1908) • מיפנית, הערות ואחרית דבר: <strong>ג'קי סורין</strong>
+            </div>
+            <p class="book-blurb">
+              בקיץ 1908 הפתיע אבי הספרות היפנית המודרנית את קוראי העיתון "אסאהי שימבון" בעשרה חלומות קצרים, מסתוריים ומהפנטים: מאה שנות המתנה לצד קבר שנכרה בצדף אם פנינה, סמוראי הנאבק בחידת זן בחשכת המנזר, ופסל החושף מתוך העץ את אלי השער החבויים בו.
+            </p>
+            <div class="spec-line">
+              <span class="spec-item">EPUB 3.0 ללא DRM</span>
+              <span class="spec-item">26 הערות תרבות ואחרית דבר</span>
+              <span class="spec-item">Kindle, Apple Books &amp; BOOX</span>
+              <span class="spec-item">הוצאת חוט הארגמן • נובמבר 2026 • 30 עמודים</span>
+            </div>
+            <div class="book-cta-row">
+              <a class="btn-crimson" href="https://sorinlit.gumroad.com/l/ten-nights-he" target="_blank" rel="noopener">לרכישת המהדורה הדיגיטלית ($3.99)</a>
+              <a class="btn-gold-outline" href="samples/ten-nights-he.html">קריאת פרק ראשון חינם</a>
+              <a class="btn-gold-outline" href="https://simania.co.il/bookdetails.php?item_id=1029440" target="_blank" rel="noopener">עמוד הספר בסימניה</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="exhibition-card" id="book-04-en" dir="ltr" lang="en" data-cat="english">
+          <div class="cover-stage">
+            <img class="book-cover" src="assets/cover-daibosatsu-toge-01-en-410.jpg" srcset="assets/cover-daibosatsu-toge-01-en-410.jpg 410w, assets/cover-daibosatsu-toge-01-en.jpg 800w" sizes="(max-width: 900px) 180px, 205px" alt="Cover of The Great Bodhisattva Pass Book I: Scroll of the Kōgen Ittō-ryū by Kaizan Nakazato, Crimson Thread Press" loading="lazy" width="410" height="656" />
+          </div>
+          <div class="book-info book-info-ltr">
+            <span class="badge-edition">Book #4 • English Annotated Edition • Available Now on Kindle <span class="start-here-badge">Start here</span></span>
+            <h3>The Great Bodhisattva Pass <span style="display:block;font-size:0.58em;font-weight:500;color:var(--muted);margin-top:4px">Book I: Scroll of the Kōgen Ittō-ryū</span></h3>
+            <div class="book-meta">
+              Kaizan Nakazato (<span class="jp-tag" lang="ja">大菩薩峠</span>, 1913) • Translated from the Japanese, Notes &amp; Afterword: <strong>Jackie Sorin</strong>
+            </div>
+            <p class="book-blurb">
+              A young swordsman climbs Daibosatsu Pass alone. At the summit shrine, an old pilgrim is resting with his granddaughter. What happens there starts a vendetta that runs through Edo and on to Kyoto. This is Book I of the novel Kaizan Nakazato began serializing in 1913, translated directly from the Japanese by Jackie Sorin. 32 chapters, 34 illustrations, 50 cultural notes.
+            </p>
+            <details class="foreword-details">
+              <summary>Read Foreword Here (About the Book and Author)</summary>
+              <p>In 1913, the Tokyo newspaper <em>Miyako Shimbun</em> began serializing a historical novel by Kaizan Nakazato (1885–1944). The serial ran for nearly thirty years and reached forty-one volumes, one of the longest novels in Japanese literature, shaping darker samurai cinema and manga including Kihachi Okamoto's <em>The Sword of Doom</em> (1966).</p>
+              <p><em>The Great Bodhisattva Pass</em> opens in the twilight of the Edo period, when Tokugawa rule was beginning to fray. High on a windswept mountain pass appears Ryūnosuke Tsukue, a quiet, merciless young swordsman: a single chance encounter with him overturns other lives and sets off a chain of vendetta and wandering.</p>
+              <p>Book I, <em>Scroll of the Kōgen Ittō-ryū</em>, stands on its own as an unabridged opening volume, translated directly from Japanese and accompanied by brief cultural notes.</p>
+            </details>
+            <div class="spec-line">
+              <span class="spec-item">Kindle eBook, included with Kindle+</span>
+              <span class="spec-item">32 Chapters (Book I)</span>
+              <span class="spec-item">34 Illustrations (Sumi-e &amp; Shin-hanga)</span>
+              <span class="spec-item">50 Cultural Notes &amp; Afterword</span>
+              <span class="spec-item">Worldwide Release</span>
+            </div>
+            <div class="book-cta-row">
+              <a class="btn-crimson" href="https://www.amazon.com/dp/B0HVFQ3ZSD" target="_blank" rel="noopener">Buy on Amazon Kindle</a>
+              <a class="btn-gold-outline" href="samples/daibosatsu-toge-01-en.html">Read Chapters I–III Free</a>
+            </div>
+            <p class="book-stores" style="margin:10px 0 0;font-size:13px;color:var(--muted)">
+              Other Kindle stores:
+              <a href="https://www.amazon.co.uk/dp/B0HVFQ3ZSD" target="_blank" rel="noopener">UK</a> &middot;
+              <a href="https://www.amazon.ca/dp/B0HVFQ3ZSD" target="_blank" rel="noopener">Canada</a> &middot;
+              <a href="https://www.amazon.com.au/dp/B0HVFQ3ZSD" target="_blank" rel="noopener">Australia</a> &middot;
+              <a href="https://www.amazon.de/dp/B0HVFQ3ZSD" target="_blank" rel="noopener">EU (DE)</a> &middot;
+              <a href="https://www.amazon.co.jp/dp/B0HVFQ3ZSD" target="_blank" rel="noopener">Japan</a> &middot;
+              <a href="https://www.amazon.in/dp/B0HVFQ3ZSD" target="_blank" rel="noopener">India</a> &middot;
+              <a href="https://www.amazon.com/dp/B0HVDN6GZY" target="_blank" rel="noopener">Full Series (Books I–III)</a> &middot;
+              <a href="https://www.goodreads.com/book/show/268864504" target="_blank" rel="noopener">Goodreads</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="exhibition-card" id="book-05-en" dir="ltr" lang="en" data-cat="english">
+          <div class="cover-stage">
+            <img class="book-cover" src="assets/cover-daibosatsu-toge-02-en-410.jpg" srcset="assets/cover-daibosatsu-toge-02-en-410.jpg 410w, assets/cover-daibosatsu-toge-02-en.jpg 800w" sizes="(max-width: 900px) 180px, 205px" alt="Cover of The Great Bodhisattva Pass Book II: Scroll of Mount Suzuka by Kaizan Nakazato, Crimson Thread Press" loading="lazy" width="410" height="656" />
+          </div>
+          <div class="book-info book-info-ltr">
+            <span class="badge-edition">Book #5 • English Annotated Edition • Available Now on Kindle</span>
+            <h3>The Great Bodhisattva Pass <span style="display:block;font-size:0.58em;font-weight:500;color:var(--muted);margin-top:4px">Book II: Scroll of Mount Suzuka</span></h3>
+            <div class="book-meta">
+              Kaizan Nakazato (<span class="jp-tag" lang="ja">鈴鹿山の巻</span>, 1913–1914) • Translated from the Japanese, Notes &amp; Afterword: <strong>Jackie Sorin</strong>
+            </div>
+            <p class="book-blurb">
+              Direct continuation of Book I in a new unabridged English translation directly from the Japanese by Jackie Sorin. Opening the morning after <em>Scroll of the Kōgen Ittō-ryū</em> in snowbound Edo, Ryūnosuke Tsukue is drawn into the quarrels of the Shinchōgumi while Omatsu and Yohachi flee through the city and cross paths with the eccentric physician Doctor Dōan. Complete 17-chapter volume carrying the story west along the Tōkaidō road to Mount Suzuka, with 19 monochrome sumi-e and Shin-hanga illustrations and 31 cultural notes.
+            </p>
+            <details class="foreword-details">
+              <summary>Read Foreword Here (About the Book and Author)</summary>
+              <p><em>Scroll of Mount Suzuka</em> is Book II of <em>The Great Bodhisattva Pass</em>, the historical novel serialized by Kaizan Nakazato (1885–1944) in the Japanese press beginning in 1913. It grew over nearly thirty years to forty-one volumes and helped shape the figure of the solitary, brooding swordsman in modern Japanese fiction, cinema, and manga.</p>
+              <p>This volume opens on the morning after the closing night of Book I, <em>Scroll of the Kōgen Ittō-ryū</em>. Snow is falling over Edo. Shaken by his encounter with Toranosuke Shimada, Ryūnosuke Tsukue lies low in Shinsenza with Ohama and their infant son Ikutarō under the assumed name Ryūtarō Yoshida. Elsewhere in the city, Omatsu and Yohachi still serve in the bannerman Kamio's mansion, and Hyōma Utsuki hunts for the man who killed his brother. From snowbound rooms and narrow tenements, the story widens onto the highways leading west.</p>
+              <p>The volume takes its title from Mount Suzuka, the steep, rain-prone pass along the Tōkaidō road between Edo and Kyoto, long associated with travelers' ballads and classical verses of renunciation. This edition is translated directly from the Japanese original and accompanied by brief cultural notes.</p>
+            </details>
+            <div class="spec-line">
+              <span class="spec-item">Kindle eBook, included with Kindle+</span>
+              <span class="spec-item">17 Chapters (Book II)</span>
+              <span class="spec-item">19 Illustrations (Sumi-e &amp; Shin-hanga)</span>
+              <span class="spec-item">31 Cultural Notes &amp; Afterword</span>
+              <span class="spec-item">Worldwide Release</span>
+            </div>
+            <div class="book-cta-row">
+              <a class="btn-crimson" href="https://www.amazon.com/dp/B0HX5NBSFY" target="_blank" rel="noopener">Buy on Amazon Kindle</a>
+              <a class="btn-gold-outline" href="samples/daibosatsu-toge-02-en.html">Read Chapter I Free</a>
+            </div>
+            <p class="book-stores" style="margin:10px 0 0;font-size:13px;color:var(--muted)">
+              Other Kindle stores:
+              <a href="https://www.amazon.co.uk/dp/B0HX5NBSFY" target="_blank" rel="noopener">UK</a> &middot;
+              <a href="https://www.amazon.ca/dp/B0HX5NBSFY" target="_blank" rel="noopener">Canada</a> &middot;
+              <a href="https://www.amazon.com.au/dp/B0HX5NBSFY" target="_blank" rel="noopener">Australia</a> &middot;
+              <a href="https://www.amazon.de/dp/B0HX5NBSFY" target="_blank" rel="noopener">EU (DE)</a> &middot;
+              <a href="https://www.amazon.co.jp/dp/B0HX5NBSFY" target="_blank" rel="noopener">Japan</a> &middot;
+              <a href="https://www.amazon.in/dp/B0HX5NBSFY" target="_blank" rel="noopener">India</a> &middot;
+              <a href="https://www.amazon.com/dp/B0HVDN6GZY" target="_blank" rel="noopener">Full Series (Books I–III)</a> &middot;
+              <a href="https://www.goodreads.com/book/show/270239410" target="_blank" rel="noopener">Goodreads</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="exhibition-card" id="book-06-en" dir="ltr" lang="en" data-cat="english">
+          <div class="cover-stage">
+            <img class="book-cover" src="assets/cover-daibosatsu-toge-03-en-410.jpg" srcset="assets/cover-daibosatsu-toge-03-en-410.jpg 410w, assets/cover-daibosatsu-toge-03-en.jpg 800w" sizes="(max-width: 900px) 180px, 205px" alt="Cover of The Great Bodhisattva Pass Book III: Scroll of Mibu and Shimabara by Kaizan Nakazato, Crimson Thread Press" loading="lazy" width="410" height="656" />
+          </div>
+          <div class="book-info book-info-ltr">
+            <span class="badge-edition">Book #6 • English Annotated Edition • Available Now on Kindle</span>
+            <h3>The Great Bodhisattva Pass <span style="display:block;font-size:0.58em;font-weight:500;color:var(--muted);margin-top:4px">Book III: Scroll of Mibu and Shimabara</span></h3>
+            <div class="book-meta">
+              Kaizan Nakazato (<span class="jp-tag" lang="ja">壬生と島原の巻</span>, 1914) • Translated from the Japanese, Notes &amp; Afterword: <strong>Jackie Sorin</strong>
+            </div>
+            <p class="book-blurb">
+              Book III closes the opening trilogy in a new unabridged English translation directly from the Japanese by Jackie Sorin. Opening at a quiet inn in Ōtsu, Ryūnosuke Tsukue enters the turbulent Kyoto of 1863 while Hyōma Utsuki, Omatsu, Shichibē of Urajuku, and Yohachi converge on the divided barracks of Mibu and the old banquet house Sumiya inside Shimabara. Complete 17-chapter volume with 19 monochrome sumi-e and Shin-hanga interior illustrations and 62 cultural notes.
+            </p>
+            <details class="foreword-details">
+              <summary>Read Foreword Here (About the Book and Author)</summary>
+              <p><em>Scroll of Mibu and Shimabara</em> is Book III of <em>The Great Bodhisattva Pass</em>, the historical novel serialized by Kaizan Nakazato (1885–1944) in the Japanese press beginning in 1913. This volume closes the opening trilogy of a work that grew over nearly thirty years to forty-one volumes and helped shape the figure of the solitary, brooding swordsman in modern Japanese fiction and cinema.</p>
+              <p>The story picks up directly after <em>Scroll of Mount Suzuka</em> in the lakeside post-town of Ōtsu, some seven miles from Kyoto. In the turbulent spring of 1863, as rival samurai factions and assassins crowd the imperial capital, Ryūnosuke Tsukue crosses the pass into Kyoto. Around him, the paths of Hyōma Utsuki, Omatsu, Shichibē of Urajuku, and Yohachi converge on two neighboring yet opposite worlds: the barracks of Mibu village and the fading lanterns of the ancient Shimabara pleasure quarter.</p>
+              <p>This edition is translated directly from the Japanese original and accompanied by brief cultural notes.</p>
+            </details>
+            <div class="spec-line">
+              <span class="spec-item">Kindle eBook, included with Kindle+</span>
+              <span class="spec-item">17 Chapters (Book III)</span>
+              <span class="spec-item">19 Illustrations (Sumi-e &amp; Shin-hanga)</span>
+              <span class="spec-item">62 Cultural Notes &amp; Afterword</span>
+              <span class="spec-item">Worldwide Release</span>
+            </div>
+            <div class="book-cta-row">
+              <a class="btn-crimson" href="https://www.amazon.com/dp/B0HX5NDRDL" target="_blank" rel="noopener">Buy on Amazon Kindle</a>
+              <a class="btn-gold-outline" href="samples/daibosatsu-toge-03-en.html">Read Chapters I–II Free</a>
+            </div>
+            <p class="book-stores" style="margin:10px 0 0;font-size:13px;color:var(--muted)">
+              Other Kindle stores:
+              <a href="https://www.amazon.co.uk/dp/B0HX5NDRDL" target="_blank" rel="noopener">UK</a> &middot;
+              <a href="https://www.amazon.ca/dp/B0HX5NDRDL" target="_blank" rel="noopener">Canada</a> &middot;
+              <a href="https://www.amazon.com.au/dp/B0HX5NDRDL" target="_blank" rel="noopener">Australia</a> &middot;
+              <a href="https://www.amazon.de/dp/B0HX5NDRDL" target="_blank" rel="noopener">EU (DE)</a> &middot;
+              <a href="https://www.amazon.co.jp/dp/B0HX5NDRDL" target="_blank" rel="noopener">Japan</a> &middot;
+              <a href="https://www.amazon.in/dp/B0HX5NDRDL" target="_blank" rel="noopener">India</a> &middot;
+              <a href="https://www.amazon.com/dp/B0HVDN6GZY" target="_blank" rel="noopener">Full Series (Books I–III)</a> &middot;
+              <a href="https://www.goodreads.com/book/show/270237062" target="_blank" rel="noopener">Goodreads</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="exhibition-card" id="book-02-en" dir="ltr" lang="en" data-cat="english">
+          <div class="cover-stage">
+            <img class="book-cover" src="assets/cover-princess-yonaga-en-410.jpg" srcset="assets/cover-princess-yonaga-en-410.jpg 410w, assets/cover-princess-yonaga-en.jpg 800w" sizes="(max-width: 900px) 180px, 205px" alt="Cover of Princess Yonaga and Mimio by Ango Sakaguchi, Crimson Thread Press" loading="lazy" width="410" height="656" />
+          </div>
+          <div class="book-info book-info-ltr">
+            <span class="badge-edition">Book #2 • English Annotated Edition • Available Now on Kindle</span>
+            <h3>Princess Yonaga and Mimio</h3>
+            <div class="book-meta">
+              Ango Sakaguchi (<span class="jp-tag" lang="ja">夜長姫と耳男</span>, 1952) • Translated from the Japanese, Notes &amp; Afterword: <strong>Jackie Sorin</strong>
+            </div>
+            <p class="book-blurb">
+              Three master carvers are summoned to a remote mountain estate to carve a sacred Miroku Buddha for Princess Yonaga, a radiant thirteen-year-old said to have been bathed at birth in dew wrung from gold. The youngest, a proud twenty-year-old from Hida mocked for his towering ears, vows to carve not a Buddha but a monster that will wipe the smile from her face. He has no idea what that guileless smile conceals. Ango Sakaguchi's 1952 masterpiece of dark fable, in a new annotated translation made directly from the Japanese by Jackie Sorin.
+            </p>
+            <details class="foreword-details">
+              <summary>Read Introduction Here (About the Author and the Work)</summary>
+              <p>Ango Sakaguchi (1906–1955) was one of the sharpest, most uncompromising voices of postwar Japanese literature. Alongside Osamu Dazai and Sakunosuke Oda, he stood at the forefront of the <em>Buraiha</em> ("Decadent School"), a loose group of writers who stripped away wartime sanctities and aesthetic illusions to confront raw human desire, terror, and artistic obsession.</p>
+              <p>First published in <em>Shinchō</em> in June 1952, <em>Princess Yonaga and Mimio</em> is one of Sakaguchi's best-known postwar fables. A proud, thin-skinned twenty-year-old woodcarver from the mountain province of Hida, mocked for his towering ears and horse-like face, is summoned to carve a sacred Miroku Buddha for a thirteen-year-old princess. Behind the girl's calm smile is a cruelty the carver does not yet know how to shape.</p>
+              <p>Despite its renown in Japan, <em>Princess Yonaga and Mimio</em> remains little known to English-language readers. This Crimson Thread Press edition is translated directly from the Japanese, and is accompanied by brief cultural notes and an afterword.</p>
+            </details>
+            <div class="spec-line">
+              <span class="spec-item">Kindle eBook (EPUB 3.0)</span>
+              <span class="spec-item">12 Cultural Notes &amp; Afterword</span>
+              <span class="spec-item">Available Ex-US (UK, CA, EU, AU, JP, IN &amp; Intl.)</span>
+            </div>
+            <div class="book-cta-row">
+              <a class="btn-crimson" href="https://www.amazon.co.uk/dp/B0HTKFDGHD" target="_blank" rel="noopener">Buy on Amazon Kindle (UK / Intl)</a>
+              <a class="btn-gold-outline" href="samples/princess-yonaga-en.html">Read Free Opening Sample</a>
+            </div>
+            <p class="book-stores" style="margin:10px 0 0;font-size:13px;color:var(--muted)">
+              Other Kindle stores:
+              <a href="https://www.amazon.ca/dp/B0HTKFDGHD" target="_blank" rel="noopener">Canada</a> &middot;
+              <a href="https://www.amazon.com.au/dp/B0HTKFDGHD" target="_blank" rel="noopener">Australia</a> &middot;
+              <a href="https://www.amazon.de/dp/B0HTKFDGHD" target="_blank" rel="noopener">EU (DE)</a> &middot;
+              <a href="https://www.amazon.co.jp/dp/B0HTKFDGHD" target="_blank" rel="noopener">Japan</a> &middot;
+              <a href="https://www.amazon.in/dp/B0HTKFDGHD" target="_blank" rel="noopener">India</a>
+            </p>
+          </div>
+        </article>
+
+        <div class="upcoming-band">
+          <div>
+            <strong>בהמשך בסדרת "קלאסיקה קצרה מיפן":</strong>
+            כותרים נוספים של גדולי הספרות היפנית מתקופות מייג'י, טאישו ושואוואה נמצאים בימים אלה בתרגום ובעריכה.
+          </div>
+          <a class="btn-gold-outline" href="https://sorinlit.gumroad.com" target="_blank" rel="noopener">לחנות Gumroad של ההוצאה</a>
+        </div>
+
+        <details class="epub-guide-box" id="epub-guide">
+          <summary>איך קוראים קובץ EPUB בטלפון, בטאבלט או בקינדל? (מדריך ב־30 שניות)</summary>
+          <ul class="epub-guide-grid">
+            <li><strong>אייפון ואייפד:</strong> לוחצים על הקובץ שירד מ־Gumroad ובוחרים "פתיחה ב־Apple Books" (האפליקציה המובנית).</li>
+            <li><strong>אנדרואיד:</strong> פותחים בקלות באפליקציות החינמיות ReadEra, Lithium או Google Play Books.</li>
+            <li><strong>Amazon Kindle:</strong> מעלים את הקובץ דרך <a href="https://www.amazon.com/sendtokindle" target="_blank" rel="noopener" dir="ltr">amazon.com/sendtokindle</a> והוא מופיע אוטומטית על הקינדל.</li>
+            <li><strong>BOOX, Kobo ומחשב:</strong> מעתיקים ישירות למכשיר או פותחים ב־Calibre. כל הקבצים הם EPUB 3.0 נטולי DRM.</li>
+          </ul>
+        </details>
+          </div>
+
+          <aside class="catalog-side catalog-side-notes" id="cultural-notes" aria-label="כרטיסיות תרבות מתוך המהדורות">
+            <div class="note-deck-card">
+              <div class="note-deck-head">
+                <div>
+                  <div class="tl-head-kicker">הצצה להערות התרבות</div>
+                  <h2>כרטיסיות תרבות</h2>
+                </div>
+                <span class="note-counter" id="noteCounter" dir="ltr">1–2 / 12</span>
+              </div>
+
+              <div class="note-item">
+                <span class="note-source-pill" id="noteSource">מעבר הבודהיסטווה הגדול • ספר א׳</span>
+                <h3 class="note-term" id="noteTerm">קבקבי גטה וכובע קש קלוע</h3>
+                <p class="note-body" id="noteBody">כפכפי עץ מוגבהים בעלי שתי שיניים. העפלה במעבר תלול ברגליים יחפות בתוכם, תחת כובע אמיגאסה עמוק המסתיר את הפנים, היא מראה חריג.</p>
+                <a class="note-sample-link" id="noteLink" href="samples/daibosatsu-toge-01-he.html">לקריאת הטעימה &larr;</a>
+              </div>
+
+              <div class="note-item">
+                <span class="note-source-pill" id="note2Source">מעבר הבודהיסטווה הגדול • ספר א׳</span>
+                <h3 class="note-term" id="note2Term">האקאמה והאורי</h3>
+                <p class="note-body" id="note2Body">מכנסיים רחבים עתירי קפלים הנלבשים מעל הקימונו, לרוב לצד אדרת האורי קצרה. הופעת סמוראי בדרכים בלעדיהם משדרת אדישות מופגנת למוסכמות.</p>
+                <a class="note-sample-link" id="note2Link" href="samples/daibosatsu-toge-01-he.html">לקריאת הטעימה &larr;</a>
+              </div>
+
+              <div class="note-deck-actions">
+                <button class="note-next-btn" id="noteNextBtn" type="button">מושגים נוספים &#8635;</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="workshop" style="padding-top: 8px;">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">בסדנת התרגום</div>
+          <h2>פרויקטים בעבודה: מה תרצו לקרוא קודם?</h2>
+          <p>הצביעו לפרויקטים שתרצו שנאיץ ונקדם ראשונים. ההצבעה אנונימית, בלחיצה אחת וללא הרשמה.</p>
+        </div>
+
+        <div class="workshop-grid">
+          <article class="workshop-card" data-project-card="daibosatsu-toge-he">
+            <div class="workshop-head-row">
+              <a href="#book-04" aria-label="מעבר אל ספרים א׳–ג׳ הזמינים בקטלוג ההוצאה">
+                <img class="workshop-cover" src="assets/cover-daibosatsu-toge-03-he.jpg" alt="כריכת הספר מגילת מיבו ושימאברה (ספר ג׳) מאת קאיזאן נאקאזאטו בהוצאת חוט הארגמן" loading="lazy" />
+              </a>
+              <div class="workshop-head-txt">
+                <span class="stage-pill">בעבודה • ספר ד׳ • המשך הסדרה</span>
+                <h3>מעבר הבודהיסטווה הגדול: ספר ד׳</h3>
+                <div class="workshop-sub">המשך הסאגה אחרי הטרילוגיה הפותחת</div>
+                <div class="workshop-meta">
+                  קאיזאן נאקאזאטו (<span class="jp-tag" lang="ja">大菩薩峠</span>, 1915) • מהדורה עברית מוערת ומאוירת
+                </div>
+              </div>
+            </div>
+            <p class="workshop-pitch">
+              ספרים א׳–ג׳ כבר זמינים במלואם בחנות! כעת בסדנת התרגום: ספר ד׳ הממשיך את נתיביהם של ריונוסוקה צוקואה, שיצ'יביי, אומאצו והיומה אוצוקי אל הפרקים הבאים של האפוס.
+            </p>
+            <div class="workshop-foot">
+              <div class="workshop-actions">
+                <a class="workshop-sample-link" href="#book-04">לספרים א׳–ג׳ בקטלוג</a>
+                <button class="vote-btn" type="button" data-project="daibosatsu-toge-he" aria-pressed="false">
+                  <span class="vote-heart" aria-hidden="true">&#9829;</span>
+                  <span class="vote-label">מעניין אותי</span>
+                  <span class="vote-count" data-count-for="daibosatsu-toge-he"></span>
+                </button>
+              </div>
+              <span class="vote-hint" data-hint-for="daibosatsu-toge-he"></span>
+            </div>
+          </article>
+
+          <article class="workshop-card" data-project-card="three-kingdoms-he">
+            <div class="workshop-head-row">
+              <a href="samples/three-kingdoms-ch01-he.html" aria-label="קריאת פרק א׳ של רומן שלוש הממלכות">
+                <img class="workshop-cover" src="assets/cover-three-kingdoms-01-he.jpg" alt="כריכת רומן שלוש הממלכות: שבועת גן האפרסקים בהוצאת חוט הארגמן" loading="lazy" />
+              </a>
+              <div class="workshop-head-txt">
+                <span class="stage-pill">בעבודה • פרק א׳ פתוח לקריאה</span>
+                <h3>רומן שלוש הממלכות: שבועת גן האפרסקים</h3>
+                <div class="workshop-sub">כרך א׳ • תרגום ישיר מסינית קלאסית</div>
+                <div class="workshop-meta">
+                  לואו גואנג'ונג (<span class="jp-tag" lang="zh-Hant">三國演義</span>, המאה ה־14) • מסינית קלאסית: ג'קי סורין
+                </div>
+              </div>
+            </div>
+            <p class="workshop-pitch">
+              פתיחת האפוס ההיסטורי הקלאסי של סין העתיקה: שקיעת שושלת האן, שבועת האחווה בגן האפרסקים של ליו ביי, גואן יו וג'אנג פיי, וראשית המאבק על הממלכה.
+            </p>
+            <div class="workshop-foot">
+              <div class="workshop-actions">
+                <a class="workshop-sample-link" href="samples/three-kingdoms-ch01-he.html">קריאת פרק א׳ חינם</a>
+                <button class="vote-btn" type="button" data-project="three-kingdoms-he" aria-pressed="false">
+                  <span class="vote-heart" aria-hidden="true">&#9829;</span>
+                  <span class="vote-label">מעניין אותי</span>
+                  <span class="vote-count" data-count-for="three-kingdoms-he"></span>
+                </button>
+              </div>
+              <span class="vote-hint" data-hint-for="three-kingdoms-he"></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="quote-interlude">
+      <div class="container">
+        <div class="quote-jp-bg" id="quoteJp" lang="ja" aria-hidden="true">夢 十 夜</div>
+        <blockquote class="quote-text" id="quoteText">
+          "כשאמות, קבור אותי. חפור לי בור בצדף גדול של אם פנינה. את שבר הכוכב שיצנח מן השמיים הנח למצבה על קברי. ושב לצד הקבר וחכה לי. עוד אשוב לפגוש אותך."
+        </blockquote>
+        <div class="quote-cite" id="quoteCite">מתוך "הלילה הראשון" • עשרה לילות של חלומות • נאטסומה סוסקי (1908)</div>
+      </div>
+    </div>
+
+    <section class="about-craft-section" style="padding-top: 38px; padding-bottom: 16px;">
+      <div class="container">
+        <div class="about-craft-grid">
+          <article class="colophon-card" id="about">
+            <div>
+              <div class="colophon-head">
+                <svg viewBox="0 0 100 100" width="46" height="46" aria-label="חותם הוצאת חוט הארגמן" style="flex-shrink:0">
+                  <rect x="4" y="4" width="92" height="92" rx="10" fill="#AE1E2E" stroke="#F8EEDC" stroke-width="2.5"/>
+                  <rect x="11" y="11" width="78" height="78" fill="none" stroke="#F8EEDC" stroke-opacity="0.72" stroke-width="1.2"/>
+                  <line x1="50" y1="16" x2="50" y2="84" stroke="#F8EEDC" stroke-opacity="0.35" stroke-width="1"/>
+                  <line x1="16" y1="50" x2="84" y2="50" stroke="#F8EEDC" stroke-opacity="0.35" stroke-width="1"/>
+                  <text x="68" y="41" text-anchor="middle" fill="#F8EEDC" font-family="'Noto Serif JP','Yu Mincho',serif" font-size="26" font-weight="700">緋</text>
+                  <text x="68" y="79" text-anchor="middle" fill="#F8EEDC" font-family="'Noto Serif JP','Yu Mincho',serif" font-size="26" font-weight="700">糸</text>
+                  <text x="32" y="41" text-anchor="middle" fill="#F8EEDC" font-family="'Noto Serif JP','Yu Mincho',serif" font-size="26" font-weight="700">文</text>
+                  <text x="32" y="79" text-anchor="middle" fill="#F8EEDC" font-family="'Noto Serif JP','Yu Mincho',serif" font-size="26" font-weight="700">庫</text>
+                </svg>
+                <div>
+                  <div class="sec-kicker" style="margin-bottom:0">על ההוצאה</div>
+                  <h2>הוצאת חוט הארגמן</h2>
+                </div>
+              </div>
+              <p>
+                <strong>הוצאת חוט הארגמן <bdi class="bidi-keep" dir="ltr">(Crimson Thread Press)</bdi></strong> היא הוצאה דיגיטלית עצמאית לספרות יפנית וסינית בעברית. הקטלוג כולל נובלות קצרות ואת הרומן ההיסטורי "מעבר הבודהיסטווה הגדול". "רומן שלוש הממלכות" מתפרסם כאן באתר, פרק אחר פרק.
+              </p>
+              <p>
+                מאחורי התרגום, הערות התרבות ואחרית הדבר: <strong>ג'קי סורין (Jackie Sorin)</strong>, מתוך נאמנות לאיפוק החושי של הטקסט היפני וצלצולה הטבעי של העברית הספרותית.
+              </p>
+            </div>
+            <div class="bilingual-strip" lang="en" dir="ltr">
+              <strong>Crimson Thread Press:</strong> Direct annotated translations of classic Japanese fiction in Hebrew (<a href="https://sorinlit.gumroad.com/l/great-bodhisattva-pass-book1-he" target="_blank" rel="noopener">Book I</a>, <a href="https://sorinlit.gumroad.com/l/great-bodhisattva-pass-book2-he" target="_blank" rel="noopener">Book II</a>, <a href="https://sorinlit.gumroad.com/l/great-bodhisattva-pass-book3-he" target="_blank" rel="noopener">Book III</a>, <a href="https://sorinlit.gumroad.com/l/moon-over-the-mountain-he" target="_blank" rel="noopener">Moon Over the Mountain</a>, <a href="https://sorinlit.gumroad.com/l/ten-nights-he" target="_blank" rel="noopener">Ten Nights</a> on Gumroad) and English (<a href="https://www.amazon.com/dp/B0HVFQ3ZSD" target="_blank" rel="noopener">Kindle I</a>, <a href="https://www.amazon.com/dp/B0HX5NBSFY" target="_blank" rel="noopener">II</a>, <a href="https://www.amazon.com/dp/B0HX5NDRDL" target="_blank" rel="noopener">III</a> Worldwide &amp; <a href="https://www.amazon.co.uk/dp/B0HTKFDGHD" target="_blank" rel="noopener">Princess Yonaga Ex-US</a>). <a href="en/" data-set-lang="en">English catalog &rarr;</a>
+            </div>
+          </article>
+
+          <aside class="craft-panel" id="craft">
+            <div class="sec-kicker" style="margin-bottom:0">שיטת העבודה</div>
+            <h2>אומנות המהדורה</h2>
+            <div class="craft-list">
+              <div class="craft-item">
+                <span class="kanji-num" lang="ja">一</span>
+                <div>
+                  <h3>תרגום ישיר מיפנית</h3>
+                  <p>ללא תיווך של שפות שלישיות. נאמנות ישירה למשקל הלשוני ולרוח היצירה המקורית.</p>
+                </div>
+              </div>
+              <div class="craft-item">
+                <span class="kanji-num" lang="ja">二</span>
+                <div>
+                  <h3>מהדורות מוערות בחוכמה</h3>
+                  <p>פרוזה חיה וצלולה בליווי הערות תרבות תמציתיות על לבוש, אדריכלות, מנהגים ורוחניות.</p>
+                </div>
+              </div>
+              <div class="craft-item">
+                <span class="kanji-num" lang="ja">三</span>
+                <div>
+                  <h3>עימוד דיגיטלי מוקפד</h3>
+                  <p>קובצי EPUB 3.0 נטולי DRM, יישור RTL מלא והערות קופצות הנבדקות בקינדל ובקוראים אלקטרוניים.</p>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="padding-top: 12px; padding-bottom: 48px;">
+      <div class="container">
+        <div class="connect-grid">
+          <div class="subscribe-card" id="subscribe">
+            <div>
+              <div class="sec-kicker">רשימת עדכונים</div>
+              <h2>עדכון רק כשיוצא ספר או פרק חדש</h2>
+              <p>כתובת מייל אחת, בלי ספאם ובלי ניוזלטרים שבועיים. הודעה שקטה רק כשעולה מהדורה חדשה.</p>
+            </div>
+            <form class="subscribe-form" id="subscribeForm" data-lang="he" data-source="home-he" novalidate>
+              <input type="email" name="email" required autocomplete="email" placeholder="name@example.com" dir="ltr" aria-label="כתובת אימייל" />
+              <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;inset-inline-start:-9999px;opacity:0;pointer-events:none" aria-hidden="true" />
+              <button type="submit" class="btn-crimson">הרשמה</button>
+              <div class="subscribe-status" id="subscribeStatus" role="status" aria-live="polite"></div>
+              <p class="subscribe-privacy">הכתובת נשמרת רק לשליחת עדכונים. להסרה כותבים אל jackie.sorin.lit@gmail.com.</p>
+            </form>
+          </div>
+
+          <div class="contact-card">
+            <div>
+              <div class="sec-kicker">יצירת קשר</div>
+              <h2>דברו איתנו</h2>
+              <p>לשאלות על המהדורות, שיתופי פעולה או פניות מחנויות ספרים:</p>
+            </div>
+            <div>
+              <div class="contact-email" dir="ltr">jackie.sorin.lit@gmail.com</div>
+              <div class="contact-actions">
+                <a class="btn-crimson" href="mailto:jackie.sorin.lit@gmail.com?subject=%D7%A4%D7%A0%D7%99%D7%99%D7%94%20%D7%9C%D7%94%D7%95%D7%A6%D7%90%D7%AA%20%D7%97%D7%95%D7%98%20%D7%94%D7%90%D7%A8%D7%92%D7%9E%D7%9F">שליחת אימייל</a>
+                <button class="btn-gold-outline" id="copyEmailBtn" type="button" data-email="jackie.sorin.lit@gmail.com">העתקת כתובת המייל</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a href="mailto:jackie.sorin.lit@gmail.com">jackie.sorin.lit@gmail.com</a>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
+        <a href="https://sorinlit.gumroad.com" target="_blank" rel="noopener">חנות Gumroad הרשמית</a>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
+        <a href="https://simania.co.il/bookdetails.php?item_id=1029440" target="_blank" rel="noopener">סימניה</a>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
+        <a href="https://bsky.app/profile/jackie-sorin.bsky.social" target="_blank" rel="noopener" lang="en" dir="ltr">Bluesky</a>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
+        <a href="https://www.goodreads.com/author/show/74378568.Jackie_Sorin" target="_blank" rel="noopener" lang="en" dir="ltr">Goodreads</a>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
+        <a href="samples/daibosatsu-toge-03-he.html">פרקים א׳–ב׳: מגילת מיבו ושימאברה</a>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
+        <a href="samples/daibosatsu-toge-01-he.html">פרקים א׳–ג׳: מגילת קוגן איטו־ריו</a>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
+        <a href="samples/moon-over-the-mountain-he.html">קריאה מלאה: ירח מעל ההר</a>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
+        <a href="samples/under-the-cherry-blossoms-he.html">טעימה ומבוא: תחת פריחת עצי הדובדבן</a>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
+        <a href="samples/ten-nights-he.html">פרק ראשון: עשרה לילות של חלומות</a>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
+        <a href="samples/three-kingdoms-ch01-he.html">פרק א׳: רומן שלוש הממלכות</a>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
+        <a href="samples/daibosatsu-toge-03-en.html" lang="en" dir="ltr">Sample: The Great Bodhisattva Pass Book III (EN)</a>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
+        <a href="samples/daibosatsu-toge-02-en.html" lang="en" dir="ltr">Sample: The Great Bodhisattva Pass Book II (EN)</a>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
+        <a href="samples/daibosatsu-toge-01-en.html" lang="en" dir="ltr">Sample: The Great Bodhisattva Pass Book I (EN)</a>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
+        <a href="samples/princess-yonaga-en.html" lang="en" dir="ltr">Sample: Princess Yonaga and Mimio (EN)</a>
+        <span class="footer-sep" aria-hidden="true">&#8226;</span>
+        <a data-set-lang="en" href="en/" hreflang="en" lang="en" dir="ltr">English Version</a>
+      </div>
+      <div>&copy; 2026 הוצאת חוט הארגמן <bdi class="bidi-keep" dir="ltr">(Crimson Thread Press)</bdi> <span class="footer-sep" aria-hidden="true">&#8226;</span> <span style="display:inline-block">תרגום מיפנית: ג'קי סורין</span></div>
+    </div>
+  </footer>
+
+  <script>
+    const root = document.documentElement;
+    try {
+      const savedTheme = localStorage.getItem("ctp_theme");
+      if (savedTheme === "washi" || savedTheme === "lacquer") {
+        root.setAttribute("data-theme", savedTheme);
+      }
+    } catch (e) {}
+
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      const next = root.getAttribute("data-theme") === "lacquer" ? "washi" : "lacquer";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("ctp_theme", next); } catch (e) {}
+    });
+
+    document.querySelectorAll("[data-set-lang='en']").forEach(el => {
+      el.addEventListener("click", e => {
+        try { localStorage.setItem("ctp_lang", "en"); } catch (err) {}
+        if (location.protocol === "file:") {
+          e.preventDefault();
+          location.href = "en/index.html";
+        }
+      });
+    });
+
+    const copyEmailBtn = document.getElementById("copyEmailBtn");
+    if (copyEmailBtn) {
+      copyEmailBtn.addEventListener("click", () => {
+        const email = copyEmailBtn.getAttribute("data-email") || "jackie.sorin.lit@gmail.com";
+        const done = () => {
+          copyEmailBtn.textContent = "הכתובת הועתקה ✓";
+          setTimeout(() => { copyEmailBtn.textContent = "העתקת כתובת המייל"; }, 2500);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(done).catch(() => {
+            const ta = document.createElement("textarea");
+            ta.value = email;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            document.body.removeChild(ta);
+            done();
+          });
+        } else {
+          const ta = document.createElement("textarea");
+          ta.value = email;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          document.body.removeChild(ta);
+          done();
+        }
+      });
+    }
+
+    const ctpFetchTimeout = (url, opts, ms = 6000) => {
+      if (typeof AbortSignal !== "undefined" && AbortSignal.timeout) {
+        return fetch(url, Object.assign({}, opts, { signal: AbortSignal.timeout(ms) }));
+      }
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), ms);
+      return fetch(url, Object.assign({}, opts, { signal: ctrl.signal })).finally(() => clearTimeout(timer));
+    };
+    const ctpGetVoterId = () => {
+      try {
+        let id = localStorage.getItem("ctp_voter_id");
+        if (!id || !/^[a-zA-Z0-9\-_]{16,64}$/.test(id)) {
+          const bytes = new Uint8Array(16);
+          crypto.getRandomValues(bytes);
+          id = Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
+          localStorage.setItem("ctp_voter_id", id);
+        }
+        return id;
+      } catch (e) {
+        return "anon-" + Math.random().toString(36).slice(2) + Date.now().toString(36);
+      }
+    };
+    const VOTES_API = "https://votes.crimson-thread.workers.dev";
+    const voteButtons = Array.from(document.querySelectorAll(".vote-btn[data-project]"));
+    if (voteButtons.length) {
+      const readLocalVotes = () => {
+        try {
+          const parsed = JSON.parse(localStorage.getItem("ctp_votes") || "[]");
+          return new Set(Array.isArray(parsed) ? parsed : []);
+        } catch (e) {
+          return new Set();
+        }
+      };
+      const writeLocalVotes = (set) => {
+        try { localStorage.setItem("ctp_votes", JSON.stringify(Array.from(set))); } catch (e) {}
+      };
+      const applyButtonState = (btn, count, isVoted, hintText) => {
+        const pid = btn.getAttribute("data-project");
+        const countEl = btn.querySelector("[data-count-for]");
+        const labelEl = btn.querySelector(".vote-label");
+        const hintEl = document.querySelector(`[data-hint-for="${pid}"]`);
+        if (typeof count === "number" && countEl) countEl.textContent = String(count);
+        btn.classList.toggle("is-voted", !!isVoted);
+        btn.setAttribute("aria-pressed", isVoted ? "true" : "false");
+        if (labelEl) labelEl.textContent = isVoted ? "מחכה לספר" : "מעניין אותי";
+        if (hintEl && hintText !== undefined) hintEl.textContent = hintText;
+      };
+
+      const initialLocal = readLocalVotes();
+      voteButtons.forEach((btn) => {
+        const pid = btn.getAttribute("data-project");
+        applyButtonState(btn, undefined, initialLocal.has(pid));
+      });
+
+      ctpFetchTimeout(`${VOTES_API}/votes?voter=${encodeURIComponent(ctpGetVoterId())}`, { method: "GET" })
+        .then((res) => (res.ok ? res.json() : Promise.reject(new Error(`HTTP ${res.status}`))))
+        .then((data) => {
+          const serverVoted = new Set(Array.isArray(data.voted) ? data.voted : []);
+          const localSet = readLocalVotes();
+          const counts = data.counts || {};
+          voteButtons.forEach((btn) => {
+            const pid = btn.getAttribute("data-project");
+            const voted = serverVoted.has(pid) || localSet.has(pid);
+            if (voted) localSet.add(pid);
+            applyButtonState(btn, Number(counts[pid] ?? 0), voted, serverVoted.has(pid) ? "ההצבעה נרשמה. לחיצה נוספת תבטל." : "");
+          });
+          writeLocalVotes(localSet);
+        })
+        .catch(() => {});
+
+      voteButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const pid = btn.getAttribute("data-project");
+          btn.disabled = true;
+          const wantVote = !btn.classList.contains("is-voted");
+          ctpFetchTimeout(`${VOTES_API}/vote`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ project: pid, vote: wantVote, voter: ctpGetVoterId() }),
+          })
+            .then((res) => (res.ok ? res.json() : Promise.reject(new Error(`HTTP ${res.status}`))))
+            .then((data) => {
+              const localSet = readLocalVotes();
+              if (data.voted) localSet.add(pid);
+              else localSet.delete(pid);
+              writeLocalVotes(localSet);
+              applyButtonState(
+                btn,
+                Number(data.count ?? 0),
+                !!data.voted,
+                data.voted ? "ההצבעה נרשמה. לחיצה נוספת תבטל." : "ההצבעה בוטלה"
+              );
+            })
+            .catch(() => {
+              const hintEl = document.querySelector(`[data-hint-for="${pid}"]`);
+              if (hintEl) hintEl.textContent = "לא ניתן לשמור כרגע. נסו שוב בעוד רגע.";
+            })
+            .finally(() => {
+              btn.disabled = false;
+            });
+        });
+      });
+    }
+
+    (() => {
+      const jpEl = document.getElementById("quoteJp");
+      const textEl = document.getElementById("quoteText");
+      const citeEl = document.getElementById("quoteCite");
+      if (!jpEl || !textEl || !citeEl) return;
+
+      const ROTATING_QUOTES = [
+        {
+          jp: "夢 十 夜",
+          text: "\"כשאמות, קבור אותי. חפור לי בור בצדף גדול של אם פנינה. את שבר הכוכב שיצנח מן השמיים הנח למצבה על קברי. ושב לצד הקבר וחכה לי. עוד אשוב לפגוש אותך.\"",
+          cite: "מתוך \"הלילה הראשון\" • עשרה לילות של חלומות • נאטסומה סוסקי (1908)"
+        },
+        {
+          jp: "夢 十 夜",
+          text: "\"רק הזאטוט הקטן היה צמוד אל גבי, והוא האיר את עברי, את הוויי ואת עתידי עד אחרון הפרטים, מבהיק כראי שאין להעלים ממנו דבר. והוא בני שלי. והוא עיוור. רוחי קצרה בי עד מוות.\"",
+          cite: "מתוך \"הלילה השלישי\" • עשרה לילות של חלומות • נאטסומה סוסקי (1908)"
+        },
+        {
+          jp: "桜 の 森 の 満 開 の 下",
+          text: "\"סוד יער הדובדבנים שבמלוא פריחתו אינו ידוע לאיש גם היום. שמא היה הסוד מה שקרוי 'בדידות'. שכן לא היה לגבר עוד צורך לפחד מן הבדידות. הוא היה הבדידות עצמה.\"",
+          cite: "מתוך \"תחת פריחת עצי הדובדבן\" • אנגו סאקאגוצ'י (1947)"
+        },
+        {
+          jp: "夜 長 姫 と 耳 男",
+          text: "\"מה שאוהבים חייבים לקלל אותו, להרוג אותו או להילחם בו.\"",
+          cite: "מתוך \"הנסיכה יונאגה ומימיו\" • אנגו סאקאגוצ'י (1952)"
+        },
+        {
+          jp: "山 月 記",
+          text: "\"אצלי, אותה בושה יהירה הייתה חיית הטרף. היא הייתה הטיגריס. היא שהרסה אותי, המיטה ייסורים על אשתי וילדיי, פצעה את ידידיי, ולבסוף הטביעה בגופי צורה ההולמת את נפשי.\"",
+          cite: "מתוך \"ירח מעל ההר\" • אטסושי נאקאג'ימה (1942)"
+        },
+        {
+          jp: "名 人 伝",
+          text: "\"'נראה שאתה יודע דבר־מה', חייך הזקן חיוך שליו. 'אבל אחרי הכול זו רק יריית הירייה. ניכר שבחור אמיץ שכמותך עדיין אינו מכיר את הירייה שבלא ירייה.'\"",
+          cite: "מתוך \"אמן הקשת\" • ירח מעל ההר • אטסושי נאקאג'ימה (1942)"
+        },
+        {
+          jp: "大 菩 薩 峠",
+          text: "\"נראה כי עוינות הבריות קשה עוד מתלילותו של שביל ההר. ואל מקום שהאדם מתקשה לטפס אליו מתקשה כנראה גם האביב להעפיל, ועל ראש המעבר פורחים עתה הדובדבנים במלוא הדרם בין העלים הרעננים.\"",
+          cite: "מתוך \"מעבר הבודהיסטווה הגדול: ספר א׳ (מגילת קוגן איטו־ריו)\" • קאיזאן נאקאזאטו (1913)"
+        },
+        {
+          jp: "大 菩 薩 峠",
+          text: "\"בשעה שאדם אוחז בחרב וניצב לקרב, אין אב ואין בן, אין תלמיד ואין מורה. אפילו חבר נפש, משעמד לקרב, הריהו אויב מר שאין עימו פשרה. זוהי נחישותו של ריונוסוקה זה בדרכו של הלוחם.\"",
+          cite: "מתוך \"מעבר הבודהיסטווה הגדול: ספר א׳ (מגילת קוגן איטו־ריו)\" • קאיזאן נאקאזאטו (1913)"
+        },
+        {
+          jp: "大 菩 薩 峠",
+          text: "\"החרב היא הלב. אם אין הלב ישר, אף החרב אינה ישרה. המבקש ללמוד את תורת החרב, ילמד תחילה את הלב.\"",
+          cite: "מתוך \"מעבר הבודהיסטווה הגדול: ספר א׳ (מגילת קוגן איטו־ריו)\" • קאיזאן נאקאזאטו (1913)"
+        },
+        {
+          jp: "鈴 鹿 山 の 巻",
+          text: "\"יחסיהם של בעל ואישה הכבולים בקשר מקולל דומים לשתיית סאקה חזק ללא הרף. כל עוד הם שותים, הם נמסים זה בזו בשיכרון, אך כאשר הוא מתחיל לפוג, פושטת בליבו של כל אחד מהם ריקנות עגומה וקשה מנשוא.\"",
+          cite: "מתוך \"מעבר הבודהיסטווה הגדול: ספר ב׳ (מגילת הר סוזוקה)\" • קאיזאן נאקאזאטו (1913–1914)"
+        },
+        {
+          jp: "三 國 演 義",
+          text: "\"מסופר כי כך דרכו של עולם תחת השמיים: כל השרוי בפירוד ימים רבים סופו להתאחד, וכל השרוי באחדות ימים רבים סופו להתפצל.\"",
+          cite: "מתוך פרק א׳ • רומן שלוש הממלכות • לואו גואנג'ונג (המאה ה־14)"
+        },
+        {
+          jp: "三 國 演 義",
+          text: "\"לא ביקשנו להיוולד באותה שנה, באותו חודש ובאותו יום, רק לזאת נייחל: שנמות באותה שנה, באותו חודש ובאותו יום! שמי ההוד והארץ הריבונה עדים ללבנו זה.\"",
+          cite: "שבועת גן האפרסקים • פרק א׳ • רומן שלוש הממלכות • לואו גואנג'ונג (המאה ה־14)"
+        },
+        {
+          jp: "三 國 演 義",
+          text: "\"שׁוֹצְפִים מֵי הַנָּהָר הָאָרֹךְ וְנוֹהֲרִים מִזְרָחָה, וְקֶצֶף הַגַּלִּים סוֹחֵף וּמוֹחֶה כָּל גִּבּוֹר עַד תֹּם. צֶדֶק וָעָוֶל, נִצָּחוֹן וּמַפָּלָה, כְּהֶרֶף עַיִן הָיוּ לְאַיִן, הֶהָרִים הַיְרֻקִּים עוֹמְדִים כְּבָרִאשׁוֹנָה, כַּמָּה וְכַמָּה שְׁקִיעוֹת הֶאֱדִימוּ מֵעַל.\"",
+          cite: "מתוך שיר הפתיחה של הספר • פרק א׳ • רומן שלוש הממלכות • לואו גואנג'ונג (המאה ה־14)"
+        },
+        {
+          jp: "三 國 演 義",
+          text: "\"שר רב־תושייה אתה בימי סדר, וגיבור נְכָלִים בימי תוהו.\"",
+          cite: "מתוך פרק א׳ (על צאו צאו) • רומן שלוש הממלכות • לואו גואנג'ונג (המאה ה־14)"
+        }
+      ];
+
+      const STORAGE_KEY = "ctp_last_quote_he";
+      let lastIdx = -1;
+      try {
+        const raw = sessionStorage.getItem(STORAGE_KEY);
+        if (raw !== null) {
+          const parsed = Number.parseInt(raw, 10);
+          if (!Number.isNaN(parsed) && parsed >= 0 && parsed < ROTATING_QUOTES.length) {
+            lastIdx = parsed;
+          }
+        }
+      } catch (e) {}
+
+      let nextIdx;
+      if (lastIdx >= 0 && ROTATING_QUOTES.length > 1) {
+        const pick = Math.floor(Math.random() * (ROTATING_QUOTES.length - 1));
+        nextIdx = pick >= lastIdx ? pick + 1 : pick;
+      } else {
+        nextIdx = Math.floor(Math.random() * ROTATING_QUOTES.length);
+      }
+
+      try {
+        sessionStorage.setItem(STORAGE_KEY, String(nextIdx));
+      } catch (e) {}
+
+      const chosen = ROTATING_QUOTES[nextIdx];
+      jpEl.textContent = chosen.jp;
+      textEl.textContent = chosen.text;
+      citeEl.textContent = chosen.cite;
+    })();
+
+    (function () {
+      const pills = Array.from(document.querySelectorAll(".filter-pill[data-filter]"));
+      const cards = Array.from(document.querySelectorAll("#catalog .exhibition-card[data-cat]"));
+      if (!pills.length || !cards.length) return;
+      pills.forEach(btn => {
+        btn.addEventListener("click", () => {
+          const cat = btn.getAttribute("data-filter");
+          pills.forEach(p => p.setAttribute("aria-pressed", p === btn ? "true" : "false"));
+          cards.forEach(card => {
+            const match = cat === "all" || card.getAttribute("data-cat") === cat;
+            card.classList.toggle("is-hidden", !match);
+          });
+        });
+      });
+    })();
+
+    (function () {
+      const nextBtn = document.getElementById("noteNextBtn");
+      const srcEl = document.getElementById("noteSource");
+      const cntEl = document.getElementById("noteCounter");
+      const termEl = document.getElementById("noteTerm");
+      const bodyEl = document.getElementById("noteBody");
+      const linkEl = document.getElementById("noteLink");
+      if (!nextBtn || !srcEl || !cntEl || !termEl || !bodyEl || !linkEl) return;
+
+      const NOTES_DECK = [
+        {
+          source: "מעבר הבודהיסטווה הגדול • ספר א׳",
+          term: "קבקבי גטה וכובע קש קלוע",
+          text: "כפכפי עץ מוגבהים בעלי שתי שיניים. העפלה במעבר תלול ברגליים יחפות בתוכם, תחת כובע אמיגאסה עמוק המסתיר את הפנים, היא מראה חריג.",
+          href: "samples/daibosatsu-toge-01-he.html"
+        },
+        {
+          source: "מעבר הבודהיסטווה הגדול • ספר א׳",
+          term: "האקאמה והאורי",
+          text: "מכנסיים רחבים עתירי קפלים הנלבשים מעל הקימונו, לרוב לצד אדרת האורי קצרה. הופעת סמוראי בדרכים בלעדיהם משדרת אדישות מופגנת למוסכמות.",
+          href: "samples/daibosatsu-toge-01-he.html"
+        },
+        {
+          source: "מעבר הבודהיסטווה הגדול • ספר א׳",
+          term: "שלהי שעת הנאנאצו",
+          text: "בתקופת אדו נספרו השעות בסדר יורד מן הצהריים: תשע, שמונה, שבע. שעת הנאנאצו חלה סביב ארבע אחר הצהריים, ושלהיה נופלים לקראת שקיעה כשהשמש במערב.",
+          href: "samples/daibosatsu-toge-01-he.html"
+        },
+        {
+          source: "מעבר הבודהיסטווה הגדול • ספר א׳",
+          term: "רי",
+          text: "יחידת מרחק יפנית מסורתית השווה לכ־3.9 ק\"מ. שלושים רי הם כ־118 ק\"מ, ושמונה רי כ־31 ק\"מ.",
+          href: "samples/daibosatsu-toge-01-he.html"
+        },
+        {
+          source: "מעבר הבודהיסטווה הגדול • ספר ב׳",
+          term: "קוטאצו",
+          text: "שולחן עץ נמוך המכוסה בשמיכה כבדה שמתחתיו מחמם פחמים. בני בית ביפן של תקופת אדו נהגו להשתרע סביבו בימי חורף קרים ולתחוב תחתיו רגליים וידיים.",
+          href: "samples/daibosatsu-toge-02-he.html"
+        },
+        {
+          source: "מעבר הבודהיסטווה הגדול • ספר ב׳",
+          term: "קומוסו",
+          text: "נזיר נודד מזרם הפוקה של הזן, שהתהלך בכובע נצרים עמוק המסתיר את פניו וניגן בחליל שאקוהאצ'י לשם מדיטציה וקיבוץ נדבות.",
+          href: "samples/daibosatsu-toge-02-he.html"
+        },
+        {
+          source: "מעבר הבודהיסטווה הגדול • ספר ב׳",
+          term: "שינצ'וגומי",
+          text: "כינויו ברומן של חיל הרונינים שגויס באדו בשנת 1863 בחסות השוגונות להגנת השוגון במסעו לקיוטו. מגיוס זה צמחו לימים השינסנגומי שבקיוטו והשינצ'וגומי ההיסטורית שבאדו.",
+          href: "samples/daibosatsu-toge-02-he.html"
+        },
+        {
+          source: "מעבר הבודהיסטווה הגדול • ספר ג׳",
+          term: "יאטאטה",
+          text: "קסת דיו זעירה מארד או מבמבוק המחוברת לנדן מכחול נישא, שהולכי דרך בתקופת אדו נהגו לתחוב באבנט המותניים.",
+          href: "samples/daibosatsu-toge-03-he.html"
+        },
+        {
+          source: "מעבר הבודהיסטווה הגדול • ספר ג׳",
+          term: "שימאברה",
+          text: "רובע השעשועים הרשמי והעתיק של קיוטו, שהועתק במאה השבע עשרה אל שולי מערב הבירה ונודע בחצרותיו ובקורטיזנות רמות הדרגה שלו.",
+          href: "samples/daibosatsu-toge-03-he.html"
+        },
+        {
+          source: "תחת פריחת עצי הדובדבן",
+          term: "דנגו ומנהגי הפריחה של אדו",
+          text: "כופתאות אורז עגולות על שיפוד, הנמכרות לצד סאקה בדוכני הרחוב. רק מתקופת אדו במאה השבע־עשרה הפכה פריחת הדובדבן לבילוי עממי, עליז ורועש, בניגוד גמור לאימת היער הקדום.",
+          href: "samples/under-the-cherry-blossoms-he.html"
+        },
+        {
+          source: "ירח מעל ההר",
+          term: "בחינות הג'ינשה והתעתיק הסיני",
+          text: "תואר הג'ינשה היה הדרגה הגבוהה ביותר בבחינות הקיסריות של סין, שער הכניסה לאצולה הפקידותית. במהדורה זו נקראים השמות הסיניים שביצירה בתעתיק סיני תקני, כגון לי ג'נג ויואן צאן, ולא בקריאתם היפנית.",
+          href: "samples/moon-over-the-mountain-he.html"
+        },
+        {
+          source: "רומן שלוש הממלכות • פרק א׳",
+          term: "שנת גְ'יָה־דְזְה (184 לספירה)",
+          text: "השנה הפותחת במחזור השישים של לוח השנים הסיני, סמל לתמורה ולפתיחת עידן חדש.",
+          href: "samples/three-kingdoms-ch01-he.html"
+        }
+      ];
+
+      const src2El = document.getElementById("note2Source");
+      const term2El = document.getElementById("note2Term");
+      const body2El = document.getElementById("note2Body");
+      const link2El = document.getElementById("note2Link");
+      let idx = 0;
+      nextBtn.addEventListener("click", () => {
+        idx = (idx + 2) % NOTES_DECK.length;
+        const idx2 = (idx + 1) % NOTES_DECK.length;
+        const item = NOTES_DECK[idx];
+        const item2 = NOTES_DECK[idx2];
+        srcEl.textContent = item.source;
+        termEl.textContent = item.term;
+        bodyEl.textContent = item.text;
+        linkEl.setAttribute("href", item.href);
+        if (src2El && term2El && body2El && link2El) {
+          src2El.textContent = item2.source;
+          term2El.textContent = item2.term;
+          body2El.textContent = item2.text;
+          link2El.setAttribute("href", item2.href);
+        }
+        cntEl.textContent = "\u2066" + (idx + 1) + "–" + (idx2 + 1) + " / " + NOTES_DECK.length + "\u2069";
+      });
+    })();
+
+    (function () {
+      const form = document.getElementById("subscribeForm");
+      const statusEl = document.getElementById("subscribeStatus");
+      if (!form || !statusEl) return;
+
+      form.addEventListener("submit", e => {
+        e.preventDefault();
+        const emailInput = form.querySelector("input[name='email']");
+        const hpInput = form.querySelector("input[name='website']");
+        const submitBtn = form.querySelector("button[type='submit']");
+        const email = (emailInput && emailInput.value || "").trim();
+        const website = (hpInput && hpInput.value || "").trim();
+
+        statusEl.classList.remove("is-error");
+        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+          statusEl.classList.add("is-error");
+          statusEl.textContent = "יש להזין כתובת אימייל תקינה.";
+          return;
+        }
+
+        if (submitBtn) submitBtn.disabled = true;
+        statusEl.textContent = "שומר...";
+
+        ctpFetchTimeout("https://votes.crimson-thread.workers.dev/subscribe", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            email: email,
+            lang: form.getAttribute("data-lang") || "he",
+            source: form.getAttribute("data-source") || "home-he",
+            website: website
+          })
+        })
+          .then(res => res.json().then(data => ({ ok: res.ok, status: res.status, data })))
+          .then(r => {
+            if (!r.ok) {
+              statusEl.classList.add("is-error");
+              statusEl.textContent = r.status === 429
+                ? "נרשמו יותר מדי ניסיונות היום. נסו שוב מחר."
+                : "לא ניתן להשלים את ההרשמה כרגע. בדקו את כתובת המייל ונסו שוב.";
+              return;
+            }
+            statusEl.textContent = "הכתובת נשמרה לרשימת העדכונים. נעדכן רק כשייצא כותר או פרק חדש.";
+            form.reset();
+          })
+          .catch(() => {
+            statusEl.classList.add("is-error");
+            statusEl.textContent = "תקלה זמנית בחיבור. אפשר לנסות שוב בעוד רגע.";
+          })
+          .finally(() => {
+            if (submitBtn) submitBtn.disabled = false;
+          });
+      });
+    })();
+  </script>
+  <script src="assets/ctp-track.js" defer></script>
+  <script>
+    (function () {
+      const wrap = document.getElementById("tlRailWrap");
+      const prevBtn = document.getElementById("tlPrevBtn");
+      const nextBtn = document.getElementById("tlNextBtn");
+      const counter = document.getElementById("tlCounter");
+      const stage = document.getElementById("tlStage");
+      const coverLink = document.getElementById("tlStageCoverLink");
+      const nodes = Array.from(document.querySelectorAll(".tl-node[data-tl-idx]"));
+      if (!wrap || !stage || !nodes.length) return;
+
+      const STATIONS = [
+        {
+          era: "תקופת המדינות הלוחמות • המאות ה־4 עד ה־3 לפנה\"ס",
+          loc: "האנדאן בירת ממלכת ג'או והר חואו ברכס טאיחאנג (סין)",
+          title: "אמן הקשת (מתוך \"ירח מעל ההר\")",
+          meta: "נכתב ב־1942 • אטסושי נאקאג'ימה • בתרגום ישיר מיפנית מאת ג'קי סורין",
+          desc: "משל דאואיסטי מושחז על ג'י צ'אנג, קשת חדור שאפתנות מן העיר האנדאן, שיוצא אל פסגות רכס טאיחאנג בחיפוש אחר שלמות הירייה ומגלה לבסוף את הירייה שבאי־הירייה.",
+          img: "assets/cover-master-archer-he.jpg",
+          alt: "כריכת הנובלה אמן הקשת מתוך הספר ירח מעל ההר",
+          bookLabel: "כלול בכרך: ירח מעל ההר",
+          sampleHref: "samples/moon-over-the-mountain-he.html",
+          sampleLabel: "לקריאת הטעימה מן הכרך",
+          catalogHref: "#book-03",
+          catalogLabel: "ל\"ירח מעל ההר\" בקטלוג"
+        },
+        {
+          era: "99 לפנה\"ס • שושלת האן המערבית",
+          loc: "שולי מדבר גובי וערבות השיונגנו, שושלת האן המערבית (סין)",
+          title: "לי לינג (מתוך \"ירח מעל ההר\")",
+          meta: "נכתב ב־1943 • אטסושי נאקאג'ימה • בתרגום ישיר מיפנית מאת ג'קי סורין",
+          desc: "נובלה היסטורית מטלטלת על המצביא האבוד לי לינג, ההיסטוריון סימה צ'יאן והשליח סו וו. מול גבולה הצפוני של סין נבחנים מושגי הכבוד, הבגידה והנאמנות.",
+          img: "assets/cover-li-ling-he.jpg",
+          alt: "כריכת הנובלה לי לינג מתוך הספר ירח מעל ההר",
+          bookLabel: "כלול בכרך: ירח מעל ההר",
+          sampleHref: "samples/moon-over-the-mountain-he.html#li-ling",
+          sampleLabel: "לקריאת קטע מ\"לי לינג\" חינם",
+          catalogHref: "#book-03",
+          catalogLabel: "ל\"ירח מעל ההר\" בקטלוג"
+        },
+        {
+          era: "184 לספירה • מרד הטורבנים הצהובים",
+          loc: "מחוז ג'ואו ומישורי צפון סין, שלהי שושלת האן המזרחית",
+          title: "רומן שלוש הממלכות: שבועת גן האפרסקים",
+          meta: "נכתב במאה ה־14 • לואו גואנג'ונג • מסינית קלאסית מאת ג'קי סורין",
+          desc: "שקיעת בית האן, מפגשם של ליו ביי, גואן יו וג'אנג פיי ושבועת האחווה בגן האפרסקים. פרק א׳ פתוח לקריאה חופשית עם ניקוד ומקרא דמויות.",
+          img: "assets/cover-three-kingdoms-01-he.jpg",
+          alt: "כריכת רומן שלוש הממלכות: שבועת גן האפרסקים",
+          sampleHref: "samples/three-kingdoms-ch01-he.html",
+          sampleLabel: "קריאת פרק א׳ חינם",
+          catalogHref: "#three-kingdoms",
+          catalogLabel: "לעמוד הסדרה באתר"
+        },
+        {
+          era: "המאה ה־8 • שנות טיינבאו",
+          loc: "הרי שאאנשי ותחנת הדרך שאנגיו, שושלת טאנג (סין)",
+          title: "ירח מעל ההר",
+          meta: "נכתב ב־1942 • אטסושי נאקאג'ימה • בתרגום ישיר מיפנית מאת ג'קי סורין",
+          desc: "בתור הזהב המאוחר של שירת טאנג פוגש מפקח קיסרי בחשכת היער טיגריס המדבר בקולו של ידידו המשורר שנעלם. הנובלה הפותחת זמינה לקריאה מלאה חינם.",
+          img: "assets/cover-moon-over-the-mountain-he.jpg",
+          alt: "כריכת הספר ירח מעל ההר",
+          sampleHref: "samples/moon-over-the-mountain-he.html",
+          sampleLabel: "קריאה מלאה חינם",
+          catalogHref: "#book-03",
+          catalogLabel: "לכרטיס הספר בקטלוג"
+        },
+        {
+          era: "יפן הקדומה • אגדה אפלה",
+          loc: "הרי הידה, מעבר סוזוקה והדרך לקיוטו (יפן)",
+          title: "תחת פריחת עצי הדובדבן והנסיכה יונאגה",
+          meta: "נכתבו ב־1947 וב־1952 • אנגו סאקאגוצ'י • בתרגום ישיר מיפנית מאת ג'קי סורין",
+          desc: "שני סיפורי מופת אפלים המתרחשים בנופי היערות וההרים של יפן העתיקה: אימת הדובדבן הפורח במעבר סוזוקה ואמן העץ בהרי הידה.",
+          img: "assets/cover-under-the-cherry-blossoms-he.jpg",
+          alt: "כריכת הספר תחת פריחת עצי הדובדבן",
+          sampleHref: "samples/under-the-cherry-blossoms-he.html",
+          sampleLabel: "קריאת המבוא והטעימה",
+          catalogHref: "#book-02",
+          catalogLabel: "לכרטיס הספר בקטלוג"
+        },
+        {
+          era: "\u20661860–1863\u2069 • שלהי תקופת אדו",
+          loc: "מעבר דאיבוסאצו, אדו, מעבר הר סוזוקה וקיוטו (יפן)",
+          title: "מעבר הבודהיסטווה הגדול (ספרים א׳–ג׳)",
+          meta: "נכתבו ב־\u20661913–1914\u2069 • קאיזאן נאקאזאטו • הטרילוגיה הפותחת זמינה במלואה",
+          desc: "מפגש אקראי על פסגת ההר שבין קאי למוסאשי מצית שרשרת נקמות הנמתחת משלגי אדו ועד מחנה מיבו ורובע שימאברה שבקיוטו.",
+          img: "assets/cover-daibosatsu-toge-01-he.jpg",
+          alt: "כריכת הספר מעבר הבודהיסטווה הגדול ספר א׳",
+          sampleHref: "samples/daibosatsu-toge-01-he.html",
+          sampleLabel: "קריאת פרקים א׳–ג׳ חינם",
+          catalogHref: "#book-04",
+          catalogLabel: "לספר א׳ בקטלוג"
+        },
+        {
+          era: "1908 • תקופת מייג'י",
+          loc: "טוקיו ונופי החלום (יפן)",
+          title: "עשרה לילות של חלומות",
+          meta: "פורסם ב־1908 • נאטסומה סוסקי • בתרגום ישיר מיפנית מאת ג'קי סורין",
+          desc: "עשרה חלומות קצרים, מסתוריים ומהפנטים שפורסמו לראשונה בעיתון אסאהי שימבון בקיץ 1908: ממאה שנות המתנה לצד קבר ועד פסל החושף אלי עץ.",
+          img: "assets/cover-ten-nights-he.jpg",
+          alt: "כריכת הספר עשרה לילות של חלומות",
+          sampleHref: "samples/ten-nights-he.html",
+          sampleLabel: "קריאת פרק ראשון חינם",
+          catalogHref: "#book-01",
+          catalogLabel: "לכרטיס הספר בקטלוג"
+        }
+      ];
+
+      let activeIdx = 0;
+
+      const eraEl = document.getElementById("tlStageEra");
+      const locEl = document.getElementById("tlStageLoc");
+      const bookEl = document.getElementById("tlStageBook");
+      const titleEl = document.getElementById("tlStageTitle");
+      const metaEl = document.getElementById("tlStageMeta");
+      const descEl = document.getElementById("tlStageDesc");
+      const imgEl = document.getElementById("tlStageImg");
+      const sampleEl = document.getElementById("tlStageSample");
+      const catEl = document.getElementById("tlStageCatalog");
+
+      function centerNode(idx) {
+        const node = nodes[idx];
+        if (!node) return;
+        if (wrap.scrollHeight > wrap.clientHeight + 4) {
+          node.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+      }
+
+      function selectStation(idx, scrollRail) {
+        activeIdx = (idx + STATIONS.length) % STATIONS.length;
+        nodes.forEach((n, i) => {
+          const on = i === activeIdx;
+          n.classList.toggle("is-active", on);
+          if (on) n.setAttribute("aria-current", "true");
+          else n.removeAttribute("aria-current");
+        });
+        if (counter) counter.textContent = (activeIdx + 1) + " / " + STATIONS.length;
+        const s = STATIONS[activeIdx];
+        stage.classList.add("is-changing");
+        window.setTimeout(() => {
+          eraEl.textContent = s.era;
+          locEl.textContent = s.loc;
+          if (bookEl) {
+            if (s.bookLabel) {
+              bookEl.textContent = s.bookLabel;
+              bookEl.setAttribute("href", s.catalogHref);
+              bookEl.hidden = false;
+            } else {
+              bookEl.hidden = true;
+            }
+          }
+          titleEl.textContent = s.title;
+          metaEl.textContent = s.meta;
+          descEl.textContent = s.desc;
+          imgEl.src = s.img;
+          imgEl.alt = s.alt;
+          if (coverLink) coverLink.setAttribute("href", s.sampleHref);
+          sampleEl.setAttribute("href", s.sampleHref);
+          sampleEl.textContent = s.sampleLabel;
+          catEl.setAttribute("href", s.catalogHref);
+          catEl.textContent = s.catalogLabel;
+          stage.classList.remove("is-changing");
+        }, 120);
+        if (scrollRail) centerNode(activeIdx);
+      }
+
+      nodes.forEach((node, idx) => {
+        node.addEventListener("click", () => selectStation(idx, true));
+      });
+      if (prevBtn) prevBtn.addEventListener("click", () => selectStation(activeIdx - 1, true));
+      if (nextBtn) nextBtn.addEventListener("click", () => selectStation(activeIdx + 1, true));
+    })();
+  </script>
+</body>
+</html>
