@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" data-theme="warm">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>רומן שלוש הממלכות · פרקים א׳–ג׳ | הוצאת חוט הארגמן</title>
+<meta name="description" content="קריאה חופשית בפרקים א׳ עד ג׳ של רומן שלוש הממלכות (三國演義) בתרגום לעברית ישירות מסינית קלאסית, פרק אחר פרק, מאת ג'קי סורין, הוצאת חוט הארגמן." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=David+Libre:wght@400;500;700&family=Heebo:wght@400;500;600;700&family=Suez+One&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --paper: #faf6ee;
+    --surface: #fffdf8;
+    --surface-soft: #f2ebdc;
+    --ink: #1e1a16;
+    --ink-soft: #3a322a;
+    --muted: #655b50;
+    --crimson: #8b1e24;
+    --crimson-hover: #71161b;
+    --crimson-soft: #f8ebec;
+    --gold: #a67c37;
+    --gold-soft: #f5edd9;
+    --border: #ddd2c0;
+    --shadow-soft: 0 8px 30px rgba(30, 26, 22, 0.06);
+    --shadow-book: 0 14px 32px rgba(24, 18, 12, 0.22);
+    --font-serif: "David Libre", "David", Georgia, serif;
+    --font-display: "Suez One", "David Libre", serif;
+    --font-sans: "Heebo", "Segoe UI", Arial, sans-serif;
+  }
+  html[data-theme="light"] {
+    --paper: #ffffff;
+    --surface: #ffffff;
+    --surface-soft: #f4f4f6;
+    --ink: #18181b;
+    --ink-soft: #33353d;
+    --muted: #5a5e68;
+    --crimson: #8b1e24;
+    --crimson-hover: #71161b;
+    --crimson-soft: #fbeff0;
+    --gold: #9a702e;
+    --gold-soft: #f7f1e3;
+    --border: #e2e2e7;
+    --shadow-soft: 0 8px 26px rgba(0, 0, 0, 0.05);
+    --shadow-book: 0 14px 28px rgba(0, 0, 0, 0.18);
+  }
+  html[data-theme="night"] {
+    --paper: #141210;
+    --surface: #1d1916;
+    --surface-soft: #26211c;
+    --ink: #ece3d4;
+    --ink-soft: #d5cbb9;
+    --muted: #a69a88;
+    --crimson: #d4696f;
+    --crimson-hover: #e18388;
+    --crimson-soft: #332022;
+    --gold: #cf9e4c;
+    --gold-soft: #2b2318;
+    --border: #3a322a;
+    --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.35);
+    --shadow-book: 0 16px 36px rgba(0, 0, 0, 0.55);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: color-mix(in srgb, var(--surface) 94%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .topbar-inner {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .brand-chop {
+    width: 30px;
+    height: 30px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--crimson);
+    color: #fff;
+    border-radius: 6px;
+    font-family: var(--font-serif);
+    font-weight: 700;
+    font-size: 1rem;
+  }
+  .brand-name { font-weight: 700; font-size: 0.96rem; }
+  .ctrl-btn {
+    cursor: pointer;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    padding: 6px 13px;
+    border-radius: 8px;
+    font-size: 0.84rem;
+    font-weight: 600;
+    font-family: var(--font-sans);
+  }
+  .ctrl-btn:hover { border-color: var(--crimson); color: var(--crimson); }
+
+  .wrap {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 26px 20px 44px;
+  }
+  .hero {
+    display: grid;
+    grid-template-columns: 168px minmax(0, 1fr);
+    gap: 26px;
+    align-items: center;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px 28px;
+    box-shadow: var(--shadow-soft);
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 4px;
+    background: linear-gradient(to bottom, var(--crimson), var(--gold));
+  }
+  .cover {
+    width: 168px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    border: 1px solid color-mix(in srgb, var(--gold) 55%, var(--border));
+    box-shadow: var(--shadow-book);
+  }
+  .kicker {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--crimson);
+    margin-bottom: 6px;
+  }
+  h1 {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 2.15rem;
+    line-height: 1.15;
+    font-weight: 400;
+  }
+  .zh-hero {
+    font-size: 1.15rem;
+    color: var(--gold);
+    letter-spacing: 2px;
+    margin-top: 4px;
+  }
+  .subtitle {
+    margin: 8px 0 12px;
+    font-family: var(--font-serif);
+    font-size: 1.2rem;
+    color: var(--ink-soft);
+  }
+  .credit-pill {
+    display: inline-block;
+    background: var(--gold-soft);
+    border: 1px solid color-mix(in srgb, var(--gold) 42%, var(--border));
+    color: var(--ink);
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 99px;
+  }
+
+  .section-label {
+    margin: 26px 0 14px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--muted);
+    letter-spacing: 0.2px;
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .ch-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px 22px;
+    box-shadow: var(--shadow-soft);
+    transition: border-color 0.16s, transform 0.14s, box-shadow 0.16s;
+  }
+  .ch-card:hover, .ch-card:focus-visible {
+    border-color: var(--crimson);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(139, 30, 36, 0.1);
+    outline: none;
+  }
+  .ch-card-top {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .ch-seal {
+    width: 54px;
+    height: 54px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    background: transparent;
+  }
+  .ch-card-head { min-width: 0; flex: 1; }
+  .ch-kicker {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--crimson);
+    margin-bottom: 3px;
+  }
+  .ch-title {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: 1.4rem;
+    line-height: 1.28;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .ch-zh {
+    margin-top: 3px;
+    font-size: 0.82rem;
+    color: var(--gold);
+    letter-spacing: 0.5px;
+  }
+  .ch-summary {
+    margin: 12px 0 14px;
+    font-family: var(--font-serif);
+    font-size: 1.05rem;
+    line-height: 1.72;
+    color: var(--ink-soft);
+  }
+  .ch-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--crimson);
+    color: #fff;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 700;
+  }
+  .ch-card:hover .ch-cta { background: var(--crimson-hover); }
+
+  .footer {
+    margin-top: 34px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    font-size: 0.84rem;
+    color: var(--muted);
+    line-height: 1.75;
+  }
+
+  @media (max-width: 640px) {
+    .wrap { padding: 18px 14px 36px; }
+    .hero {
+      grid-template-columns: 1fr;
+      text-align: center;
+      padding: 20px 18px;
+      gap: 16px;
+    }
+    .cover { margin: 0 auto; width: 146px; }
+    h1 { font-size: 1.75rem; }
+    .ch-card { padding: 18px 16px; }
+    .ch-title { font-size: 1.26rem; }
+    .ch-seal { width: 46px; height: 46px; }
+    .ch-cta { width: 100%; justify-content: center; }
+  }
+  .cover { height: auto; }
+  .skip-link { position: absolute; inset-inline-start: 12px; top: -100px; z-index: 999; background: var(--crimson); color: #fff; padding: 10px 16px; border-radius: 8px; font-weight: 700; text-decoration: none; font-family: var(--font-sans); font-size: 14px; }
+  .skip-link:focus { top: 12px; }
+  .hub-footer-links { margin-top: 10px; display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+  .hub-footer-links a { color: var(--crimson); text-decoration: none; font-weight: 600; }
+  .hub-footer-links a:hover { text-decoration: underline; }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }
+</style>
+<link rel="canonical" href="https://jackie-sorin.github.io/samples/three-kingdoms-he.html" />
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+<meta property="og:type" content="article" />
+<meta property="og:locale" content="he_IL" />
+<meta property="og:site_name" content="הוצאת חוט הארגמן" />
+<meta property="og:url" content="https://jackie-sorin.github.io/samples/three-kingdoms-he.html" />
+<meta property="og:title" content="רומן שלוש הממלכות · פרקים א׳–ג׳ | הוצאת חוט הארגמן" />
+<meta property="og:description" content="קריאה חופשית בפרקים א׳ עד ג׳ של רומן שלוש הממלכות (三國演義) בתרגום לעברית ישירות מסינית קלאסית, פרק אחר פרק, מאת ג'קי סורין, הוצאת חוט הארגמן." />
+<meta property="og:image" content="https://jackie-sorin.github.io/assets/og-three-kingdoms-ch01-he.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="כריכת רומן שלוש הממלכות · כרך א׳: שבועת גן האפרסקים" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="רומן שלוש הממלכות · פרקים א׳–ג׳ | הוצאת חוט הארגמן" />
+<meta name="twitter:description" content="קריאה חופשית בפרקים א׳ עד ג׳ של רומן שלוש הממלכות (三國演義) בתרגום לעברית ישירות מסינית קלאסית, פרק אחר פרק, מאת ג'קי סורין, הוצאת חוט הארגמן." />
+<meta name="twitter:image" content="https://jackie-sorin.github.io/assets/og-three-kingdoms-ch01-he.jpg" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://jackie-sorin.github.io/samples/three-kingdoms-he.html#book",
+  "name": "רומן שלוש הממלכות · פרקים א׳–ג׳",
+  "alternateName": "三國演義",
+  "author": {
+    "@type": "Person",
+    "name": "לואו גואנג'ונג"
+  },
+  "translator": {
+    "@type": "Person",
+    "name": "ג'קי סורין"
+  },
+  "publisher": {
+    "@id": "https://jackie-sorin.github.io/#publisher",
+    "@type": "Organization",
+    "name": "Crimson Thread Press",
+    "url": "https://jackie-sorin.github.io/"
+  },
+  "inLanguage": "he",
+  "bookFormat": "https://schema.org/EBook",
+  "image": "https://jackie-sorin.github.io/assets/cover-three-kingdoms-01-he.jpg",
+  "url": "https://jackie-sorin.github.io/samples/three-kingdoms-he.html"
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#hubMain">דלגו לרשימת הפרקים</a>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../?lang=he" title="חזרה לדף הבית של הוצאת חוט הארגמן">
+      <span class="brand-chop">義</span>
+      <span class="brand-name">הוצאת חוט הארגמן</span>
+    </a>
+    <button type="button" class="ctrl-btn" id="btnTheme" title="החלפת נושא קריאה">נייר חם</button>
+  </div>
+</header>
+
+<main class="wrap" id="hubMain">
+  <section class="hero">
+    <img class="cover" src="../assets/cover-three-kingdoms-01-he.jpg" alt="כריכת רומן שלוש הממלכות · כרך א׳" width="800" height="1200" />
+    <div>
+      <div class="kicker">תרגום לעברית ישירות מסינית קלאסית, פרק אחר פרק</div>
+      <h1>רומן שלוש הממלכות</h1>
+      <div class="zh-hero" lang="zh-Hant">三國演義</div>
+      <div class="subtitle">כרך א׳ · שבועת גן האפרסקים · פרקים א׳–ג׳</div>
+      <span class="credit-pill">מסינית קלאסית: ג'קי סורין</span>
+    </div>
+  </section>
+
+  <div class="section-label">בחרו פרק לקריאה נוחה בנייד או במחשב</div>
+  <section class="cards">
+    <a class="ch-card" href="three-kingdoms-ch01-he.html">  <div class="ch-card-top">    <img class="ch-seal" src="../assets/seal-tk-ch01-open.png" alt="חותם פרח האפרסק" width="180" height="180" />    <div class="ch-card-head">      <div class="ch-kicker">פרק א׳ · כ־23 דקות קריאה · 3,637 מילים</div>      <h2 class="ch-title">שבועת גן האפרסקים · קטל בטורבנים הצהובים</h2>      <div class="ch-zh" lang="zh-Hant">第一回　宴桃園豪傑三結義　斬黃巾英雄首立功</div>    </div>  </div>  <p class="ch-summary">פלישה של מרד הטורבנים הצהובים, מפגש ליו ביי, גואן יו׳ וג׳אנג פיי בגן האפרסקים, טבילת האש הראשונה והופעת צאו צאו ודונג ג׳ואו.</p>  <div class="ch-cta">פתחו לקריאה ←</div></a><a class="ch-card" href="three-kingdoms-ch02-he.html">  <div class="ch-card-top">    <img class="ch-seal" src="../assets/seal-tk-ch02-open.png" alt="חותם שער הארמון" width="180" height="180" />    <div class="ch-card-head">      <div class="ch-kicker">פרק ב׳ · כ־24 דקות קריאה · 3,823 מילים</div>      <h2 class="ch-title">ג׳אנג יי־דה מצליף במפקח הנודד · גיס הקיסר חה</h2>      <div class="ch-zh" lang="zh-Hant">第二回　張翼德怒鞭督郵　何國舅謀誅宦豎</div>    </div>  </div>  <p class="ch-summary">הבסת כשפי ג׳אנג באו, הופעת סון ג׳יין במצור ואן־צ׳נג, סחטנות המפקח הנודד בנפת אן־שי ומות הקיסר לינג בלב מאבקי החצר.</p>  <div class="ch-cta">פתחו לקריאה ←</div></a><a class="ch-card" href="three-kingdoms-ch03-he.html">  <div class="ch-card-top">    <img class="ch-seal" src="../assets/seal-tk-ch03-open.png" alt="חותם הארנב האדום" width="180" height="180" />    <div class="ch-card-head">      <div class="ch-kicker">פרק ג׳ · כ־21 דקות קריאה · 3,311 מילים</div>      <h2 class="ch-title">דונג ג׳ואו נוזף בדינג יו׳אן · לי סו מפתה את לוּ׳ בוּ</h2>      <div class="ch-zh" lang="zh-Hant">第三回　議溫明董卓叱丁原　餽金珠李肅說呂布</div>    </div>  </div>  <p class="ch-summary">נפילת חה ג׳ין במלכודת הסריסים, מנוסת הקיסר הצעיר אל הר ביי־מאנג, כניסת דונג ג׳ואו לבירה ופיתוי לוּ׳ בוּ בארנב האדום.</p>  <div class="ch-cta">פתחו לקריאה ←</div></a>
+  </section>
+
+  <footer class="footer">
+    <strong>רומן שלוש הממלכות (三國演義)</strong> · מסינית קלאסית: <strong>ג'קי סורין (Jackie Sorin)</strong><br />
+    הוצאת חוט הארגמן (Crimson Thread Press) · קריאה חופשית באתר
+    <div class="hub-footer-links"><a href="../?lang=he">דף הבית של ההוצאה</a><span>·</span><a href="../?lang=he#subscribe">עדכון כשפרק ד׳ עולה</a><span>·</span><a href="../?lang=he#workshop">הצביעו לקידום פרק ד׳</a></div>
+  </footer>
+</main>
+
+<script>
+const THEMES = ["warm", "light", "night"];
+const THEME_LABELS = { warm: "נייר חם", light: "בהיר", night: "לילה" };
+function applyTheme(t) {
+  document.documentElement.setAttribute("data-theme", t);
+  document.getElementById("btnTheme").textContent = THEME_LABELS[t] || "נייר חם";
+  try {
+    localStorage.setItem("rotk_web_theme", t);
+    localStorage.setItem("ctp_theme", t === "night" ? "lacquer" : "washi");
+  } catch (_) {}
+}
+document.getElementById("btnTheme").addEventListener("click", () => {
+  const cur = document.documentElement.getAttribute("data-theme") || "warm";
+  applyTheme(THEMES[(THEMES.indexOf(cur) + 1) % THEMES.length]);
+});
+try {
+  const ctpTheme = localStorage.getItem("ctp_theme");
+  const saved = localStorage.getItem("rotk_web_theme");
+  if (ctpTheme === "lacquer" || ctpTheme === "night") {
+    applyTheme("night");
+  } else if (ctpTheme === "washi" || ctpTheme === "sepia") {
+    applyTheme(saved === "light" ? "light" : "warm");
+  } else if (saved && THEMES.includes(saved)) {
+    applyTheme(saved);
+  }
+} catch (_) {}
+</script>
+<script src="../assets/ctp-track.js" defer></script>
+</body>
+</html>
